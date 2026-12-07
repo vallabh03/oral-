@@ -327,5 +327,11 @@ const d: Dictionary = {
     "താഴെയുള്ള എല്ലാ പ്രസ്താവനകളോടും ഞാൻ യോജിക്കുന്നു",
   "Please read them. You can untick any optional one.":
     "ദയവായി അവ വായിക്കുക. ഓപ്ഷണൽ ആയ ഏതും നിങ്ങൾക്ക് ഒഴിവാക്കാം.",
+  "Skip for now":
+    "ഇപ്പോൾ ഒഴിവാക്കുക",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "നിങ്ങൾ ചോദ്യാവലി ഒഴിവാക്കി. പിന്നീട് നിങ്ങളുടെ സ്റ്റാറ്റസ് പേജിൽ നിന്ന് ഇത് പൂർത്തിയാക്കാം, അല്ലെങ്കിൽ ക്യാമ്പിലെ ജീവനക്കാർ നിങ്ങളോട് ചോദ്യങ്ങൾ ചോദിക്കും.",
+  "Registration complete":
+    "രജിസ്ട്രേഷൻ പൂർത്തിയായി",
 };
 export default d;

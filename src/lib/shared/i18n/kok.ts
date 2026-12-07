@@ -327,5 +327,11 @@ const d: Dictionary = {
     "हांव सकयल्या सगळ्या विधानांक मान्यताय दिता",
   "Please read them. You can untick any optional one.":
     "उपकार करून तीं वाचात. खंयचीय ऐच्छीक खूण तुमी काडूंक शकतात.",
+  "Skip for now":
+    "आतां सोडात",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "तुमी प्रस्नावळ सोडल्या. ती उपरांत तुमच्या स्थिती पानावयल्यान पुराय करूं येता, वा शिबिराचे कर्मचारी तुमकां हे प्रस्न विचारतले.",
+  "Registration complete":
+    "नोंदणी पुराय जाली",
 };
 export default d;

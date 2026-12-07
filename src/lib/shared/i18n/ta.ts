@@ -327,5 +327,11 @@ const d: Dictionary = {
     "கீழே உள்ள அனைத்து அறிக்கைகளுக்கும் நான் ஒப்புக்கொள்கிறேன்",
   "Please read them. You can untick any optional one.":
     "தயவுசெய்து அவற்றைப் படியுங்கள். விருப்பத்தேர்வான எதையும் நீங்கள் நீக்கலாம்.",
+  "Skip for now":
+    "இப்போது தவிர்க்கவும்",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "நீங்கள் கேள்வித்தாளைத் தவிர்த்துவிட்டீர்கள். பின்னர் உங்கள் நிலை பக்கத்திலிருந்து அதை முடிக்கலாம், அல்லது முகாம் பணியாளர்கள் உங்களிடம் கேள்விகளைக் கேட்பார்கள்.",
+  "Registration complete":
+    "பதிவு முடிந்தது",
 };
 export default d;

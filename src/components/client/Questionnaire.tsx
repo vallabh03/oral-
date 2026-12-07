@@ -5,12 +5,13 @@ import { newKey, postJson, type ApiError } from "./api";
 import { useToast } from "./Toaster";
 import { useLang } from "./i18n";
 
-type Props = { endpoint: string; initial?: Answers; onCompleted: () => void };
+/** onSkip: participant journey only. Answers so far are saved, and the questionnaire can be finished later. */
+type Props = { endpoint: string; initial?: Answers; onCompleted: () => void; onSkip?: () => void };
 
-export function Questionnaire({ endpoint, initial = {}, onCompleted }: Props) {
+export function Questionnaire({ endpoint, initial = {}, onCompleted, onSkip }: Props) {
   const [answers, setAnswers] = useState<Answers>(initial);
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [busy, setBusy] = useState<"" | "save" | "submit">("");
+  const [busy, setBusy] = useState<"" | "save" | "submit" | "skip">("");
   const key = useRef(newKey());
   const summary = useRef<HTMLDivElement>(null);
   const toast = useToast();
@@ -52,6 +53,15 @@ export function Questionnaire({ endpoint, initial = {}, onCompleted }: Props) {
     }
   };
 
+  const skip = async () => {
+    setBusy("skip");
+    // Keep whatever was answered (best effort); skipping never blocks the participant.
+    const v = validateAnswers(answers, { requireComplete: false });
+    if (v.ok && Object.keys(v.answers).length) await postJson(endpoint, { answers: v.answers, complete: false, idempotencyKey: newKey() }).catch(() => {});
+    setBusy("");
+    onSkip?.();
+  };
+
   const errList = Object.entries(errors);
   return (
     <form onSubmit={(e) => { e.preventDefault(); void send(true); }} noValidate dir={dir} lang={lang}>
@@ -82,7 +92,11 @@ export function Questionnaire({ endpoint, initial = {}, onCompleted }: Props) {
       ))}
       <div className="cluster">
         <button type="submit" className="btn btn-primary" disabled={!!busy}>{busy === "submit" ? <><span className="spinner" aria-hidden="true" /> {t("Submitting…")}</> : t("Submit answers")}</button>
-        <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => send(false)}>{busy === "save" ? t("Saving…") : t("Save and finish later")}</button>
+        {onSkip ? (
+          <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => void skip()}>{busy === "skip" ? t("Saving…") : t("Skip for now")}</button>
+        ) : (
+          <button type="button" className="btn btn-ghost" disabled={!!busy} onClick={() => send(false)}>{busy === "save" ? t("Saving…") : t("Save and finish later")}</button>
+        )}
       </div>
     </form>
   );

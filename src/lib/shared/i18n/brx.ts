@@ -327,5 +327,11 @@ const d: Dictionary = {
     "आं गाहायनि गासै बिथोनफोराव राजि जायो",
   "Please read them. You can untick any optional one.":
     "अननानै बेफोरखौ फरा। नों जायखिजायाबो ऐच्छिक टिकखौ होखारनो हागोन।",
+  "Skip for now":
+    "दानो नागार",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "नों सोंनायफोरखौ नागारबाय। नों उनाव नोंनि थासारि बिलाइनिफ्राय बेखौ जोबनो हागोन, एबा क्याम्पनि हाबफारिसाफोर नोंखौ सोंनायफोरखौ सोंगोन।",
+  "Registration complete":
+    "मुं लिरनाया जोबबाय",
 };
 export default d;

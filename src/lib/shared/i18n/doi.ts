@@ -327,5 +327,11 @@ const d: Dictionary = {
     "मैं हेठ दित्ते गेदे सारे कथनें कन्नै सैहमत आं",
   "Please read them. You can untick any optional one.":
     "किरपा करियै इʼनें गी पढ़ो। तुस कोई बी ऐच्छिक टिक हटाई सकदे ओ।",
+  "Skip for now":
+    "हुनै छोड़ो",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "तुसें प्रश्नावली छोड़ी ऐ। तुस इसगी बाद च अपने स्टेटस पेज थमां पूरा करी सकदे ओ, जां कैंप दा स्टाफ तुंदे कोला एह् सवाल पुच्छग।",
+  "Registration complete":
+    "रजिस्ट्रेशन पूरा होई गेआ",
 };
 export default d;

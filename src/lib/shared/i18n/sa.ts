@@ -327,5 +327,11 @@ const d: Dictionary = {
     "अहम् अधः दत्तेषु सर्वेषु कथनेषु सम्मतः अस्मि",
   "Please read them. You can untick any optional one.":
     "कृपया तानि पठन्तु। भवान् किमपि वैकल्पिकं चिह्नं निष्कासयितुं शक्नोति।",
+  "Skip for now":
+    "अधुना त्यजतु",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "भवता प्रश्नावली त्यक्ता। पश्चात् स्वस्थिति-पृष्ठात् तां पूरयितुं शक्यते, अथवा शिबिर-कर्मचारिणः भवन्तं प्रश्नान् प्रक्ष्यन्ति।",
+  "Registration complete":
+    "पञ्जीकरणं सम्पूर्णम्",
 };
 export default d;

@@ -327,5 +327,11 @@ const d: Dictionary = {
     "আমি নিচের সব বক্তব্যে সম্মত",
   "Please read them. You can untick any optional one.":
     "অনুগ্রহ করে এগুলো পড়ুন। যেকোনো ঐচ্ছিক টিক আপনি তুলে দিতে পারেন।",
+  "Skip for now":
+    "এখন বাদ দিন",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "আপনি প্রশ্নাবলী বাদ দিয়েছেন। পরে আপনার স্ট্যাটাস পেজ থেকে এটি শেষ করতে পারেন, অথবা ক্যাম্পের কর্মীরা আপনাকে প্রশ্নগুলো জিজ্ঞাসা করবেন।",
+  "Registration complete":
+    "নিবন্ধন সম্পূর্ণ হয়েছে",
 };
 export default d;

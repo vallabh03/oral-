@@ -327,5 +327,11 @@ const d: Dictionary = {
     "मैं नीचे दिए गए सभी कथनों से सहमत हूँ",
   "Please read them. You can untick any optional one.":
     "कृपया इन्हें पढ़ें। आप कोई भी वैकल्पिक टिक हटा सकते हैं।",
+  "Skip for now":
+    "अभी छोड़ें",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "आपने प्रश्नावली छोड़ दी है। आप इसे बाद में अपने स्टेटस पेज से पूरा कर सकते हैं, या कैंप स्टाफ़ आपसे ये सवाल पूछेगा।",
+  "Registration complete":
+    "रजिस्ट्रेशन पूरा हुआ",
 };
 export default d;

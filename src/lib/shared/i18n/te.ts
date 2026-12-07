@@ -327,5 +327,11 @@ const d: Dictionary = {
     "కింద ఉన్న అన్ని ప్రకటనలకు నేను అంగీకరిస్తున్నాను",
   "Please read them. You can untick any optional one.":
     "దయచేసి వాటిని చదవండి. ఐచ్ఛికమైన వాటిలో దేనినైనా తీసివేయవచ్చు.",
+  "Skip for now":
+    "ప్రస్తుతానికి దాటవేయండి",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "మీరు ప్రశ్నావళిని దాటవేశారు. మీ స్థితి పేజీ నుండి తర్వాత పూర్తి చేయవచ్చు, లేదా శిబిరం సిబ్బంది మిమ్మల్ని ఆ ప్రశ్నలు అడుగుతారు.",
+  "Registration complete":
+    "నమోదు పూర్తయింది",
 };
 export default d;

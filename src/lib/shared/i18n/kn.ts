@@ -327,5 +327,11 @@ const d: Dictionary = {
     "ಕೆಳಗಿನ ಎಲ್ಲಾ ಹೇಳಿಕೆಗಳಿಗೆ ನಾನು ಒಪ್ಪುತ್ತೇನೆ",
   "Please read them. You can untick any optional one.":
     "ದಯವಿಟ್ಟು ಅವುಗಳನ್ನು ಓದಿ. ಐಚ್ಛಿಕವಾದ ಯಾವುದನ್ನಾದರೂ ನೀವು ತೆಗೆದುಹಾಕಬಹುದು.",
+  "Skip for now":
+    "ಈಗ ಬಿಟ್ಟುಬಿಡಿ",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "ನೀವು ಪ್ರಶ್ನಾವಳಿಯನ್ನು ಬಿಟ್ಟಿದ್ದೀರಿ. ನಂತರ ನಿಮ್ಮ ಸ್ಥಿತಿ ಪುಟದಿಂದ ಅದನ್ನು ಪೂರ್ಣಗೊಳಿಸಬಹುದು, ಅಥವಾ ಶಿಬಿರದ ಸಿಬ್ಬಂದಿ ನಿಮಗೆ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳುತ್ತಾರೆ.",
+  "Registration complete":
+    "ನೋಂದಣಿ ಪೂರ್ಣಗೊಂಡಿದೆ",
 };
 export default d;

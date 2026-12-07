@@ -327,5 +327,11 @@ const d: Dictionary = {
     "بہٕ چھُس بۄنہٕ دِتمتین سارنی بیانن سٕتۍ متفق",
   "Please read them. You can untick any optional one.":
     "مہربٲنی کٔرِتھ پرٛٮ۪ہِو یِم۔ توٚہۍ ہیٚکِو کانٛہہ تہِ اختیٲری نشان ہٹٲوِتھ۔",
+  "Skip for now":
+    "وۄنہِ ترٛٲوِو",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "توٚہۍ ترٛوٲو سوالنامہ۔ توٚہۍ ہیٚکِو یہِ پَتہٕ پننہِ اسٹیٹس صفحہٕ پیٹھٕ مکمل کٔرِتھ، یا کیمپُک عملہ پرٛژھِ توٚہہِ یِم سوال۔",
+  "Registration complete":
+    "رجسٹریشن گۆو مکمل",
 };
 export default d;

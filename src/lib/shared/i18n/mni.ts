@@ -327,5 +327,11 @@ const d: Dictionary = {
     "ꯑꯩꯅ ꯃꯈꯥꯗ ꯌꯥꯑꯣꯔꯤꯕ ꯋꯥꯐꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯌꯥꯅꯤ",
   "Please read them. You can untick any optional one.":
     "ꯆꯥꯅꯕꯤꯗꯨꯅ ꯄꯥꯕꯤꯌꯨ꯫ ꯑꯄꯥꯝꯕ ꯃꯇꯨꯡ ꯏꯟꯅ ꯈꯟꯕ ꯌꯥꯕ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃꯠꯇ ꯂꯧꯊꯣꯛꯄ ꯌꯥꯏ꯫",
+  "Skip for now":
+    "ꯍꯧꯖꯤꯛ ꯊꯥꯗꯣꯛꯎ",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "ꯅꯍꯥꯛꯅ ꯋꯥꯍꯪ ꯂꯤꯁ꯭ꯠ ꯊꯥꯗꯣꯛꯂꯦ꯫ ꯃꯇꯨꯡꯗ ꯅꯍꯥꯛꯀꯤ ꯁ꯭ꯇꯦꯇꯁ ꯄꯦꯖꯗꯒꯤ ꯂꯣꯏꯁꯤꯟꯕ ꯌꯥꯏ, ꯅꯠꯇ꯭ꯔꯒ ꯀꯦꯝꯄꯀꯤ ꯊꯕꯛ ꯃꯤꯁꯤꯡꯅ ꯋꯥꯍꯪꯁꯤꯡ ꯍꯪꯒꯅꯤ꯫",
+  "Registration complete":
+    "ꯃꯤꯡ ꯆꯟꯕ ꯂꯣꯏꯔꯦ",
 };
 export default d;

@@ -327,5 +327,11 @@ const d: Dictionary = {
     "مان هيٺ ڏنل سڀني بيانن سان متفق آهيان",
   "Please read them. You can untick any optional one.":
     "مهرباني ڪري انهن کي پڙهو. توهان ڪنهن به اختياري نشان کي هٽائي سگهو ٿا.",
+  "Skip for now":
+    "هاڻي ڇڏيو",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "توهان سوالنامو ڇڏي ڏنو آهي. توهان ان کي پوءِ پنهنجي اسٽيٽس صفحي تان مڪمل ڪري سگهو ٿا، يا ڪيمپ جو عملو توهان کان اهي سوال پڇندو.",
+  "Registration complete":
+    "رجسٽريشن مڪمل ٿي وئي",
 };
 export default d;
