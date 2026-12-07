@@ -333,5 +333,271 @@ const d: Dictionary = {
     "भवता प्रश्नावली त्यक्ता। पश्चात् स्वस्थिति-पृष्ठात् तां पूरयितुं शक्यते, अथवा शिबिर-कर्मचारिणः भवन्तं प्रश्नान् प्रक्ष्यन्ति।",
   "Registration complete":
     "पञ्जीकरणं सम्पूर्णम्",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "कृपया JPEG, PNG अथवा WebP चित्रम् उपयुङ्क्ताम्। iPhone मध्ये Settings › Camera › Formats इत्यत्र “Most Compatible” (सर्वानुकूलम्) चिनोतु।",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "इदं चित्रं 15 MB तः अधिकम् अस्ति। सामान्य-कैमरा-विन्यासेन पुनः गृह्णातु।",
+  "Loading your photos":
+    "भवतः चित्राणि आनीयन्ते",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "भवतः सत्रं समाप्तम्। अग्रे गन्तुं पुनरारम्भ-लिङ्कम् उद्घाटयतु, अथवा प्रतिभागि-ID मोबाइल-सङ्ख्यया च प्रविशतु।",
+  "We could not load your photos. Check your connection and try again.":
+    "भवतः चित्राणि आनेतुं न अशक्नुम। जाल-सम्पर्कं परीक्ष्य पुनः प्रयतताम्।",
+  "Try again":
+    "पुनः प्रयतताम्",
+  "Thank you. A doctor will review your photos.":
+    "धन्यवादः। वैद्यः भवतः चित्राणि समीक्षिष्यते।",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "चित्र-परीक्षणेन मुखरोगः निराकर्तुं न शक्यते। यदि भवतः व्रणः, ग्रन्थिः, रक्तं श्वेतं वा चिह्नम्, रक्तस्रावः वा द्वाभ्यां सप्ताहाभ्याम् अधिकं कालं तिष्ठति, तर्हि कृपया वैद्यं प्रत्यक्षं पश्यतु। अस्माकं सन्देशं मा प्रतीक्षताम्।",
+  "Photos you sent":
+    "भवता प्रेषितानि चित्राणि",
+  "Your photo: {view}":
+    "भवतः चित्रम्: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "प्रश्नाः सन्ति? {clinic} इत्यनेन सह {phone} इत्यत्र सम्पर्कं करोतु।",
+  "Your progress":
+    "भवतः प्रगतिः",
+  "The doctor needs clearer photos.":
+    "वैद्यस्य स्पष्टतराणि चित्राणि आवश्यकानि।",
+  "Retake the areas marked below, then submit again.":
+    "अधः चिह्नितानां भागानां चित्राणि पुनः गृहीत्वा पुनः प्रेषयतु।",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "चित्र-मार्गदर्शिकां पुनः पश्यतु (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "आरम्भात् पूर्वम्",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "गवाक्षात् आगतं दिवाप्रकाशं तीव्रं प्रकाशं वा उपयुङ्क्ताम्। यदि फ्लैश् चित्रं चाकचिक्ययुक्तं करोति, तर्हि तं मा उपयुङ्क्ताम्।",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "जलेन मुखं प्रक्षालयतु, शक्यं चेत् कृत्रिमदन्तान् निष्कासयतु।",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "प्रत्येकं चित्रं ग्रहीतुं पूर्वं दूरभाषं स्थिरं धारयतु, केन्द्रीकरणाय (focus) पटले स्पृशतु।",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "यथाशक्यं सम्पूर्णं वदनं चित्रे मा आनयतु। केवलं मुखम् आवश्यकम्।",
+  "Who is taking the photos?":
+    "चित्राणि कः गृह्णाति?",
+  "I am (front camera)":
+    "अहम् (अग्र-कैमरा)",
+  "Someone is helping me (back camera, clearer)":
+    "कोऽपि मम साहाय्यं करोति (पृष्ठ-कैमरा, स्पष्टतरम्)",
+  "{done} of {total}":
+    "{total} मध्ये {done}",
+  "recommended photos added":
+    "अनुशंसितानि चित्राणि योजितानि",
+  "you can submit whenever your photos look clear":
+    "यदा चित्राणि स्पष्टानि दृश्यन्ते तदा प्रेषयितुं शक्नोति",
+  "add at least one photo to submit":
+    "प्रेषणाय न्यूनातिन्यूनम् एकं चित्रं योजयतु",
+  "Recommended":
+    "अनुशंसितम्",
+  "Added ✓":
+    "योजितम् ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "वैद्यः अस्य भागस्य स्पष्टतरं चित्रम् अयाचत। कृपया पुनः गृह्णातु।",
+  "Watch how (short video): {view}":
+    "कथम् इति पश्यतु (लघु-वीडियो): {view}",
+  "Remove":
+    "अपनयतु",
+  "New photo, not yet saved: {view}":
+    "नूतनं चित्रम्, अद्यापि न रक्षितम्: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "स्पष्टं दृश्यते। भागः दृश्यते इति परीक्ष्य रक्षतु।",
+  "Uploading {view}":
+    "{view} उपारोप्यते",
+  "Use anyway":
+    "तथापि उपयुङ्क्ताम्",
+  "Save photo":
+    "चित्रं रक्षतु",
+  "Retake":
+    "पुनः गृह्णातु",
+  "Retake photo":
+    "चित्रं पुनः गृह्णातु",
+  "Take photo":
+    "चित्रं गृह्णातु",
+  "Choose from gallery":
+    "सङ्ग्रहात् (gallery) चिनोतु",
+  "Submit for doctor review":
+    "वैद्य-समीक्षार्थं प्रेषयतु",
+  "Need help?":
+    "साहाय्यम् आवश्यकम्?",
+  "Not added yet: {views}.":
+    "अद्यापि न योजितानि: {views}।",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "भवान् तथापि प्रेषयितुं शक्नोति; आवश्यकं चेत् वैद्यः अधिकानि चित्राणि याचिष्यते। यदि एकं चित्रं ग्रहीतुं न शक्नोति, तर्हि “साहाय्यम् आवश्यकम्?” इति चिनोतु।",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "भवतः साहाय्यम् आवश्यकम् इति अस्माभिः अभिलिखितम्। भवान् {clinic} इत्येतत् {phone} इत्यत्र दूरभाषेण अपि सम्पर्कं कर्तुं शक्नोति। इदानीं भवतः समीपे विद्यमानानि चित्राणि प्रेषयितुं शक्नोति।",
+  "Tell us what is difficult (optional)":
+    "किं कठिनम् इति अस्मान् वदतु (ऐच्छिकम्)",
+  "e.g. I cannot photograph under my tongue":
+    "उदा. अहं जिह्वायाः अधः चित्रं ग्रहीतुं न शक्नोमि",
+  "Request help":
+    "साहाय्यं याचतु",
+  "Or call {clinic} at {phone}.":
+    "अथवा {clinic} इत्येतत् {phone} इत्यत्र दूरभाषेण आह्वयतु।",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "सोपानम् 1: चित्र-मार्गदर्शिकां पश्यतु ({seconds} क्षणाः)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "स्वस्य दूरभाषेण पञ्च चित्राणि कथं ग्रहीतव्यानि इति मार्गदर्शिका दर्शयति। भाषां चित्वा पश्यतु, अथवा यदि पूर्वमेव जानाति तर्हि त्यजतु।",
+  "Guide watched":
+    "मार्गदर्शिका दृष्टा",
+  "Guide finished. You can start taking photos.":
+    "मार्गदर्शिका समाप्ता। चित्राणि ग्रहीतुम् आरब्धुं शक्नोति।",
+  "{seconds} of {total} seconds watched":
+    "{total} क्षणेषु {seconds} क्षणाः दृष्टाः",
+  "Read the guide as text":
+    "मार्गदर्शिकां पाठरूपेण पठतु",
+  "Start taking photos":
+    "चित्राणि ग्रहीतुम् आरभताम्",
+  "Skip video":
+    "वीडियो त्यजतु",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "इयं मार्गदर्शिका केवलं चित्राणि कथं ग्रहीतव्यानि इति दर्शयति। इदं सम्मति-पत्रं नास्ति।",
+  "Virtual screening":
+    "आभासी-परीक्षणम्",
+  "Your mouth photos":
+    "भवतः मुखस्य चित्राणि",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "प्रत्येकस्य भागस्य चित्रं गृह्णातु उपारोपयतु वा। वैद्यः तानि भवतः उत्तरैः सह समीक्षिष्यते।",
+  "Front view":
+    "सम्मुख-दृश्यम्",
+  "Face a window or bright light.":
+    "गवाक्षस्य तीव्रप्रकाशस्य वा अभिमुखं तिष्ठतु।",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "मुखं विस्तृतम् उद्घाटयतु येन दन्ताः, दन्तमांसं, जिह्वा च दृश्येरन्।",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "दूरभाषं मुखस्य सम्मुखं ऋजु धारयतु, प्रायः एकहस्त-परिमिते दूरे।",
+  "Left-side view":
+    "वाम-पार्श्व-दृश्यम्",
+  "Open your mouth wide.":
+    "मुखं विस्तृतम् उद्घाटयतु।",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "स्वच्छया अङ्गुल्या चमसेन वा वामं कपोलं बहिः आकर्षतु।",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "कैमरां तस्मिन् पार्श्वे कपोलस्य अन्तर्भागं, दन्तान्, दन्तमांसं च प्रति निर्दिशतु।",
+  "Right-side view":
+    "दक्षिण-पार्श्व-दृश्यम्",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "स्वच्छया अङ्गुल्या चमसेन वा दक्षिणं कपोलं बहिः आकर्षतु।",
+  "Upper mouth view":
+    "मुखस्य ऊर्ध्वभाग-दृश्यम्",
+  "Tilt your head back and open wide.":
+    "शिरः पृष्ठतः नमयित्वा मुखं विस्तृतम् उद्घाटयतु।",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "तालु ऊर्ध्व-दन्तमांसं च दर्शयितुं कैमरां ऊर्ध्वं निर्दिशतु।",
+  "A helper makes this easier.":
+    "सहायकेन एतत् सुकरं भवति।",
+  "Lower mouth view":
+    "मुखस्य अधोभाग-दृश्यम्",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "मुखम् उद्घाट्य जिह्वाग्रं तालुपर्यन्तम् उन्नयतु।",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "जिह्वायाः अधोभागं, मुखस्य तलं, अधो-दन्तमांसं च दर्शयितुं कैमरां अधः निर्दिशतु।",
+  "Only as far as is comfortable.":
+    "यावत् सुखेन शक्यं तावत् एव।",
+  "Any area that worries you":
+    "यः कोऽपि भागः भवन्तं चिन्तयति",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "यदि मुखे कुत्रापि व्रणः, चिह्नम्, ग्रन्थिः, क्षतं वा अस्ति, तर्हि तस्य समीपतः चित्रं गृह्णातु।",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "स्पष्टतां (focus) रक्षतु: चित्रग्रहणात् पूर्वं पटले तस्मिन् भागे स्पृशतु।",
+  "Waiting for photos":
+    "चित्राणि प्रतीक्ष्यन्ते",
+  "Pending Review":
+    "समीक्षा शेषा",
+  "In Review":
+    "समीक्षा प्रचलति",
+  "New photos requested":
+    "नूतनानि चित्राणि याचितानि",
+  "Reviewed":
+    "समीक्षितम्",
+  "Closed":
+    "समापितम्",
+  "Follow-up Required":
+    "अनुवर्तनम् आवश्यकम्",
+  "Unable to Assess":
+    "मूल्याङ्कनं न शक्यम्",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "इदं चित्रम् अतीव अन्धकारमयं दृश्यते। गवाक्षस्य समीपं गच्छतु दीपं वा प्रज्वालयतु, ततः पुनः गृह्णातु।",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "इदं चित्रम् अतीव दीप्तं विवर्णं वा दृश्यते। फ्लैश् प्रकाशं वा साक्षात् कैमरां प्रति मा निर्दिशतु।",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "इदं चित्रम् अस्पष्टं दृश्यते। दूरभाषं स्थिरं धारयतु, केन्द्रीकरणाय पटले स्पृशतु, ततः पुनः गृह्णातु।",
+  "Registered":
+    "पञ्जीकृतम्",
+  "Questionnaire Completed":
+    "प्रश्नावली सम्पन्ना",
+  "Required Consents Recorded":
+    "आवश्यक-सम्मतयः अभिलिखिताः",
+  "Tutorial Skipped":
+    "मार्गदर्शिका त्यक्ता",
+  "Tutorial Completed":
+    "मार्गदर्शिका सम्पन्ना",
+  "Five Photos Captured":
+    "पञ्च चित्राणि गृहीतानि",
+  "Photo Upload Completed":
+    "चित्र-उपारोपणं सम्पन्नम्",
+  "Submitted for Doctor Review":
+    "वैद्य-समीक्षार्थं प्रेषितम्",
+  "Doctor Review Started":
+    "वैद्य-समीक्षा आरब्धा",
+  "Doctor Review Completed":
+    "वैद्य-समीक्षा सम्पन्ना",
+  "Follow-up Notification Sent":
+    "अनुवर्तन-सूचना प्रेषिता",
+  "Not yet":
+    "अद्यापि न",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "कैमरा-अनुमतिः न दत्ता। ब्राउज़र-विन्यासे कैमरा-अनुमतिं ददातु, अथवा विद्यमानं चित्रम् उपारोपयतु।",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "अस्मिन् उपकरणे कैमरा नास्ति। भवान् विद्यमानं चित्रम् उपारोपयितुं शक्नोति।",
+  "Please choose an image file.":
+    "कृपया चित्र-सञ्चिकां चिनोतु।",
+  "That file is too large. Please choose a smaller photo.":
+    "सा सञ्चिका अतीव विशाला अस्ति। कृपया लघुतरं चित्रं चिनोतु।",
+  "That photo could not be read. Please try another one.":
+    "तत् चित्रं पठितुं न शक्यते। कृपया अन्यत् चित्रं चिनोतु।",
+  "Upload failed. Please try again.":
+    "उपारोपणं विफलम्। कृपया पुनः प्रयतताम्।",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "उत्तमे प्रकाशे कैमराभिमुखः भवतु। कृष्णोपनेत्रं शिरस्त्राणं वा अपनयतु।",
+  "Uploading… {progress}%":
+    "उपारोप्यते… {progress}%",
+  "Open camera":
+    "कैमरां उद्घाटयतु",
+  "Upload a photo":
+    "चित्रम् उपारोपयतु",
+  "Starting camera…":
+    "कैमरा आरभ्यते…",
+  "Cancel":
+    "निरस्यताम्",
+  "Use this photo":
+    "इदं चित्रं प्रयुङ्क्ताम्",
+  "Photo saved":
+    "चित्रं रक्षितम्",
+  "Copy":
+    "प्रतिलिपिं करोतु",
+  "{what} copied to clipboard":
+    "{what} प्रतिलिपीकृतम्",
+  "Could not copy automatically — select the text and copy it manually.":
+    "स्वयमेव प्रतिलिपिः न जाता — पाठं चित्वा स्वयं प्रतिलिपिं करोतु।",
+  "Copied":
+    "प्रतिलिपीकृतम्",
+  "Participant ID":
+    "प्रतिभागि-ID",
+  "Resume link":
+    "पुनरारम्भ-लिङ्कः",
+  "Register for virtual oral health screening":
+    "मुखस्वास्थ्यस्य आभासी-परीक्षणार्थं पञ्जीकरणं करोतु",
+  "Register for free oral health screening":
+    "निःशुल्क-मुखस्वास्थ्य-परीक्षणार्थं पञ्जीकरणं करोतु",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "पञ्जीकरणं कृत्वा प्रश्नावल्याः उत्तराणि दत्त्वा, कार्यक्रम-दलं भवता सह दूरभाषेण वा वीडियो-आह्वानेन वा सम्पर्कं करिष्यति। वयं भवता सह वक्तुं शक्नुमः इति कृपया दूरभाष-सङ्ख्यां ददातु। यदि भवान् अधः शिबिरं चिनोति, तर्हि भवतः समीपतमं शिबिरं चिनोतु, येन परीक्षा आवश्यकी चेत् तत्र गन्तुं शक्नुयात्।",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "भवतः चित्राणि दृष्ट्वा वैद्यः परिणामं सन्देशेन न, अपि तु दूरभाष-आह्वानेन वदिष्यति। पञ्जीकरणानन्तरं दर्शितं पुनरारम्भ-लिङ्कं सावधानं रक्षतु: तेन एव भवान् स्वचित्राणि प्रति प्रत्यागन्तुं शक्नोति।",
+  "About one minute to register and two minutes for the questionnaire.":
+    "पञ्जीकरणाय प्रायः एकः निमेषः, प्रश्नावल्यै च द्वौ निमेषौ अपेक्ष्येते।",
+  "Already registered? Use your resume link or":
+    "पूर्वमेव पञ्जीकृतम्? स्वस्य पुनरारम्भ-लिङ्कम् उद्घाटयतु अथवा",
+  "check your status":
+    "स्वस्थितिं पश्यतु",
 };
 export default d;

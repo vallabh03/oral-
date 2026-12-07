@@ -23,11 +23,39 @@ type Status = {
   screeningMode: "in_person" | "virtual"; virtualStatus: VirtualCaseStatus | null;
 };
 
-type JourneyProps = { camps: CampOption[]; screeningMode?: "in_person" | "virtual"; virtualPhotos?: boolean; approved?: readonly LanguageCode[]; drafts?: readonly LanguageCode[]; preview?: boolean };
+type JourneyProps = {
+  camps: CampOption[]; screeningMode?: "in_person" | "virtual"; virtualPhotos?: boolean; approved?: readonly LanguageCode[]; drafts?: readonly LanguageCode[]; preview?: boolean;
+  /** Page heading and introduction, shown above the form in the participant's language. phoneResults: pilot without messages. */
+  intro?: { phoneResults: boolean };
+};
 
 /** Languages: approved (TRANSLATIONS_ENABLED) and drafts shown with safeguards (TRANSLATIONS_DRAFT_LIVE or review preview). */
-export function RegistrationJourney({ approved = [], drafts = [], preview = false, ...props }: JourneyProps) {
-  return <LangProvider approved={approved} drafts={drafts} preview={preview}><Journey {...props} /></LangProvider>;
+export function RegistrationJourney({ approved = [], drafts = [], preview = false, intro, ...props }: JourneyProps) {
+  return (
+    <LangProvider approved={approved} drafts={drafts} preview={preview}>
+      {intro ? (
+        <>
+          <RegisterIntro virtual={props.screeningMode === "virtual"} phoneResults={intro.phoneResults} />
+          <div className="card" style={{ marginTop: 24 }}><Journey {...props} /></div>
+        </>
+      ) : <Journey {...props} />}
+    </LangProvider>
+  );
+}
+
+function RegisterIntro({ virtual, phoneResults }: { virtual: boolean; phoneResults: boolean }) {
+  const { t, dir, lang } = useLang();
+  return (
+    <div dir={dir} lang={lang}>
+      <span className="eyebrow">{virtual ? t("Virtual screening") : "DRIVE SAFE"}</span>
+      <h1>{virtual ? t("Register for virtual oral health screening") : t("Register for free oral health screening")}</h1>
+      {virtual && <p>{t("After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.")}</p>}
+      {virtual && phoneResults && (
+        <p className="callout">{t("A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.")}</p>
+      )}
+      <p className="lede">{t("About one minute to register and two minutes for the questionnaire.")} {t("Already registered? Use your resume link or")} <Link href="/register/status">{t("check your status")}</Link>.</p>
+    </div>
+  );
 }
 
 function Journey({ camps, screeningMode = "in_person", virtualPhotos = false }: JourneyProps) {

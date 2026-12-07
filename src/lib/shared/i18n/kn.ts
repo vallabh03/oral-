@@ -333,5 +333,271 @@ const d: Dictionary = {
     "ನೀವು ಪ್ರಶ್ನಾವಳಿಯನ್ನು ಬಿಟ್ಟಿದ್ದೀರಿ. ನಂತರ ನಿಮ್ಮ ಸ್ಥಿತಿ ಪುಟದಿಂದ ಅದನ್ನು ಪೂರ್ಣಗೊಳಿಸಬಹುದು, ಅಥವಾ ಶಿಬಿರದ ಸಿಬ್ಬಂದಿ ನಿಮಗೆ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳುತ್ತಾರೆ.",
   "Registration complete":
     "ನೋಂದಣಿ ಪೂರ್ಣಗೊಂಡಿದೆ",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "JPEG, PNG ಅಥವಾ WebP ಫೋಟೋ ಬಳಸಿ. iPhone ನಲ್ಲಿ Settings › Camera › Formats ನಲ್ಲಿ “Most Compatible” (ಹೆಚ್ಚು ಹೊಂದಿಕೆಯಾಗುವ) ಆಯ್ಕೆಮಾಡಿ.",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "ಈ ಫೋಟೋ 15 MB ಗಿಂತ ದೊಡ್ಡದಾಗಿದೆ. ಸಾಮಾನ್ಯ ಕ್ಯಾಮೆರಾ ಸೆಟ್ಟಿಂಗ್‌ನಲ್ಲಿ ಮತ್ತೆ ತೆಗೆಯಿರಿ.",
+  "Loading your photos":
+    "ನಿಮ್ಮ ಫೋಟೋಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "ನಿಮ್ಮ ಸೆಷನ್ ಮುಗಿದಿದೆ. ಮುಂದುವರಿಯಲು, ನಿಮ್ಮ ಮುಂದುವರಿಕೆ ಲಿಂಕ್ ತೆರೆಯಿರಿ, ಅಥವಾ ನಿಮ್ಮ ಭಾಗವಹಿಸುವವರ ID ಮತ್ತು ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಲಾಗ್ ಇನ್ ಮಾಡಿ.",
+  "We could not load your photos. Check your connection and try again.":
+    "ನಿಮ್ಮ ಫೋಟೋಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+  "Try again":
+    "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+  "Thank you. A doctor will review your photos.":
+    "ಧನ್ಯವಾದಗಳು. ವೈದ್ಯರು ನಿಮ್ಮ ಫೋಟೋಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "ಫೋಟೋ ತಪಾಸಣೆಯಿಂದ ಬಾಯಿಯ ರೋಗ ಇಲ್ಲ ಎಂದು ಖಚಿತಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಎರಡು ವಾರಕ್ಕಿಂತ ಹೆಚ್ಚು ಕಾಲ ಇರುವ ಹುಣ್ಣು, ಗಡ್ಡೆ, ಕೆಂಪು ಅಥವಾ ಬಿಳಿ ಕಲೆ ಅಥವಾ ರಕ್ತಸ್ರಾವ ಇದ್ದರೆ, ದಯವಿಟ್ಟು ನೇರವಾಗಿ ವೈದ್ಯರನ್ನು ಭೇಟಿ ಮಾಡಿ. ನಮ್ಮ ಸಂದೇಶಕ್ಕಾಗಿ ಕಾಯಬೇಡಿ.",
+  "Photos you sent":
+    "ನೀವು ಕಳುಹಿಸಿದ ಫೋಟೋಗಳು",
+  "Your photo: {view}":
+    "ನಿಮ್ಮ ಫೋಟೋ: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "ಪ್ರಶ್ನೆಗಳಿವೆಯೇ? {clinic} ಅನ್ನು {phone} ಸಂಖ್ಯೆಯಲ್ಲಿ ಸಂಪರ್ಕಿಸಿ.",
+  "Your progress":
+    "ನಿಮ್ಮ ಪ್ರಗತಿ",
+  "The doctor needs clearer photos.":
+    "ವೈದ್ಯರಿಗೆ ಇನ್ನೂ ಸ್ಪಷ್ಟವಾದ ಫೋಟೋಗಳು ಬೇಕು.",
+  "Retake the areas marked below, then submit again.":
+    "ಕೆಳಗೆ ಗುರುತಿಸಿದ ಭಾಗಗಳ ಫೋಟೋ ಮತ್ತೆ ತೆಗೆದು, ನಂತರ ಮತ್ತೆ ಸಲ್ಲಿಸಿ.",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "ಫೋಟೋ ಮಾರ್ಗದರ್ಶಿಯನ್ನು ಮತ್ತೆ ನೋಡಿ (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "ಕಿಟಕಿಯಿಂದ ಬರುವ ಹಗಲು ಬೆಳಕು ಅಥವಾ ಪ್ರಕಾಶಮಾನವಾದ ದೀಪ ಬಳಸಿ. ಫ್ಲ್ಯಾಶ್‌ನಿಂದ ಫೋಟೋ ಹೊಳೆಯುತ್ತಿದ್ದರೆ ಫ್ಲ್ಯಾಶ್ ಬಳಸಬೇಡಿ.",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "ನೀರಿನಿಂದ ಬಾಯಿ ಮುಕ್ಕಳಿಸಿ, ಸಾಧ್ಯವಾದರೆ ಕೃತಕ ಹಲ್ಲುಗಳನ್ನು (ಹಲ್ಲಿನ ಸೆಟ್) ತೆಗೆಯಿರಿ.",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "ಪ್ರತಿ ಫೋಟೋ ತೆಗೆಯುವ ಮೊದಲು ಫೋನ್ ಅಲುಗಾಡದಂತೆ ಹಿಡಿದು, ಫೋಕಸ್ ಮಾಡಲು ಪರದೆಯ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ.",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "ಸಾಧ್ಯವಾದಷ್ಟು ಇಡೀ ಮುಖ ಫೋಟೋದಲ್ಲಿ ಬರದಂತೆ ನೋಡಿಕೊಳ್ಳಿ. ಬಾಯಿ ಮಾತ್ರ ಬೇಕು.",
+  "Who is taking the photos?":
+    "ಫೋಟೋಗಳನ್ನು ಯಾರು ತೆಗೆಯುತ್ತಿದ್ದಾರೆ?",
+  "I am (front camera)":
+    "ನಾನೇ (ಮುಂದಿನ ಕ್ಯಾಮೆರಾ)",
+  "Someone is helping me (back camera, clearer)":
+    "ಯಾರೋ ನನಗೆ ಸಹಾಯ ಮಾಡುತ್ತಿದ್ದಾರೆ (ಹಿಂದಿನ ಕ್ಯಾಮೆರಾ, ಹೆಚ್ಚು ಸ್ಪಷ್ಟ)",
+  "{done} of {total}":
+    "{total} ರಲ್ಲಿ {done}",
+  "recommended photos added":
+    "ಶಿಫಾರಸು ಮಾಡಿದ ಫೋಟೋಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ",
+  "you can submit whenever your photos look clear":
+    "ನಿಮ್ಮ ಫೋಟೋಗಳು ಸ್ಪಷ್ಟವಾಗಿ ಕಂಡರೆ ಯಾವಾಗ ಬೇಕಾದರೂ ಸಲ್ಲಿಸಬಹುದು",
+  "add at least one photo to submit":
+    "ಸಲ್ಲಿಸಲು ಕನಿಷ್ಠ ಒಂದು ಫೋಟೋ ಸೇರಿಸಿ",
+  "Recommended":
+    "ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ",
+  "Added ✓":
+    "ಸೇರಿಸಲಾಗಿದೆ ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "ವೈದ್ಯರು ಈ ಭಾಗದ ಇನ್ನೂ ಸ್ಪಷ್ಟವಾದ ಫೋಟೋ ಕೇಳಿದ್ದಾರೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ತೆಗೆಯಿರಿ.",
+  "Watch how (short video): {view}":
+    "ಹೇಗೆ ಎಂದು ನೋಡಿ (ಚಿಕ್ಕ ವೀಡಿಯೊ): {view}",
+  "Remove":
+    "ತೆಗೆದುಹಾಕಿ",
+  "New photo, not yet saved: {view}":
+    "ಹೊಸ ಫೋಟೋ, ಇನ್ನೂ ಉಳಿಸಿಲ್ಲ: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "ಸ್ಪಷ್ಟವಾಗಿದೆ. ಆ ಭಾಗ ಕಾಣುತ್ತಿದೆಯೇ ನೋಡಿ, ನಂತರ ಉಳಿಸಿ.",
+  "Uploading {view}":
+    "{view} ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ",
+  "Use anyway":
+    "ಇದನ್ನೇ ಬಳಸಿ",
+  "Save photo":
+    "ಫೋಟೋ ಉಳಿಸಿ",
+  "Retake":
+    "ಮತ್ತೆ ತೆಗೆಯಿರಿ",
+  "Retake photo":
+    "ಫೋಟೋ ಮತ್ತೆ ತೆಗೆಯಿರಿ",
+  "Take photo":
+    "ಫೋಟೋ ತೆಗೆಯಿರಿ",
+  "Choose from gallery":
+    "ಗ್ಯಾಲರಿಯಿಂದ ಆಯ್ಕೆಮಾಡಿ",
+  "Submit for doctor review":
+    "ವೈದ್ಯರ ಪರಿಶೀಲನೆಗೆ ಸಲ್ಲಿಸಿ",
+  "Need help?":
+    "ಸಹಾಯ ಬೇಕೇ?",
+  "Not added yet: {views}.":
+    "ಇನ್ನೂ ಸೇರಿಸಿಲ್ಲ: {views}.",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "ನೀವು ಈಗಲೂ ಸಲ್ಲಿಸಬಹುದು; ಅಗತ್ಯವಿದ್ದರೆ ವೈದ್ಯರು ಇನ್ನಷ್ಟು ಫೋಟೋಗಳನ್ನು ಕೇಳುತ್ತಾರೆ. ಯಾವುದಾದರೂ ಫೋಟೋ ತೆಗೆಯಲು ಆಗದಿದ್ದರೆ, “ಸಹಾಯ ಬೇಕೇ?” ಆಯ್ಕೆಮಾಡಿ.",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "ನಿಮಗೆ ಸಹಾಯ ಬೇಕು ಎಂದು ನಾವು ಗುರುತಿಸಿಕೊಂಡಿದ್ದೇವೆ. ನೀವು {clinic} ಗೆ {phone} ಸಂಖ್ಯೆಗೆ ಕರೆ ಕೂಡ ಮಾಡಬಹುದು. ನಿಮ್ಮಲ್ಲಿರುವ ಫೋಟೋಗಳನ್ನು ಈಗ ಸಲ್ಲಿಸಬಹುದು.",
+  "Tell us what is difficult (optional)":
+    "ಏನು ಕಷ್ಟವಾಗುತ್ತಿದೆ ಎಂದು ನಮಗೆ ತಿಳಿಸಿ (ಐಚ್ಛಿಕ)",
+  "e.g. I cannot photograph under my tongue":
+    "ಉದಾ: ನನ್ನ ನಾಲಿಗೆಯ ಕೆಳಭಾಗದ ಫೋಟೋ ತೆಗೆಯಲು ಆಗುತ್ತಿಲ್ಲ",
+  "Request help":
+    "ಸಹಾಯ ಕೇಳಿ",
+  "Or call {clinic} at {phone}.":
+    "ಅಥವಾ {clinic} ಗೆ {phone} ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ.",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "ಹಂತ 1: ಫೋಟೋ ಮಾರ್ಗದರ್ಶಿ ನೋಡಿ ({seconds} ಸೆಕೆಂಡುಗಳು)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "ನಿಮ್ಮ ಸ್ವಂತ ಫೋನ್‌ನಲ್ಲಿ ಐದು ಫೋಟೋಗಳನ್ನು ಹೇಗೆ ತೆಗೆಯುವುದು ಎಂದು ಈ ಮಾರ್ಗದರ್ಶಿ ತೋರಿಸುತ್ತದೆ. ನಿಮ್ಮ ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ ನೋಡಿ, ಅಥವಾ ನಿಮಗೆ ಈಗಾಗಲೇ ಗೊತ್ತಿದ್ದರೆ ಬಿಟ್ಟುಬಿಡಿ.",
+  "Guide watched":
+    "ಮಾರ್ಗದರ್ಶಿ ನೋಡಲಾಗಿದೆ",
+  "Guide finished. You can start taking photos.":
+    "ಮಾರ್ಗದರ್ಶಿ ಮುಗಿದಿದೆ. ನೀವು ಫೋಟೋ ತೆಗೆಯಲು ಪ್ರಾರಂಭಿಸಬಹುದು.",
+  "{seconds} of {total} seconds watched":
+    "{total} ಸೆಕೆಂಡುಗಳಲ್ಲಿ {seconds} ಸೆಕೆಂಡು ನೋಡಲಾಗಿದೆ",
+  "Read the guide as text":
+    "ಮಾರ್ಗದರ್ಶಿಯನ್ನು ಬರಹದಲ್ಲಿ ಓದಿ",
+  "Start taking photos":
+    "ಫೋಟೋ ತೆಗೆಯಲು ಪ್ರಾರಂಭಿಸಿ",
+  "Skip video":
+    "ವೀಡಿಯೊ ಬಿಟ್ಟುಬಿಡಿ",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "ಈ ಮಾರ್ಗದರ್ಶಿ ಫೋಟೋಗಳನ್ನು ಹೇಗೆ ತೆಗೆಯುವುದು ಎಂದು ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ. ಇದು ಸಮ್ಮತಿ ಪತ್ರವಲ್ಲ.",
+  "Virtual screening":
+    "ಆನ್‌ಲೈನ್ ತಪಾಸಣೆ",
+  "Your mouth photos":
+    "ನಿಮ್ಮ ಬಾಯಿಯ ಫೋಟೋಗಳು",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "ಪ್ರತಿಯೊಂದು ಭಾಗದ ಫೋಟೋ ತೆಗೆಯಿರಿ ಅಥವಾ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ. ವೈದ್ಯರು ನಿಮ್ಮ ಉತ್ತರಗಳ ಜೊತೆಗೆ ಅವುಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
+  "Front view":
+    "ಮುಂಭಾಗದ ನೋಟ",
+  "Face a window or bright light.":
+    "ಕಿಟಕಿ ಅಥವಾ ಪ್ರಕಾಶಮಾನವಾದ ಬೆಳಕಿನ ಕಡೆ ಮುಖ ಮಾಡಿ.",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "ನಿಮ್ಮ ಹಲ್ಲುಗಳು, ಒಸಡುಗಳು ಮತ್ತು ನಾಲಿಗೆ ಕಾಣುವಂತೆ ಬಾಯಿಯನ್ನು ಅಗಲವಾಗಿ ತೆರೆಯಿರಿ.",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "ಫೋನ್ ಅನ್ನು ಬಾಯಿಯ ನೇರ ಎದುರು, ಸುಮಾರು ಒಂದು ಗೇಣು ದೂರದಲ್ಲಿ ಹಿಡಿಯಿರಿ.",
+  "Left-side view":
+    "ಎಡಭಾಗದ ನೋಟ",
+  "Open your mouth wide.":
+    "ಬಾಯಿಯನ್ನು ಅಗಲವಾಗಿ ತೆರೆಯಿರಿ.",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "ಸ್ವಚ್ಛವಾದ ಬೆರಳು ಅಥವಾ ಚಮಚದಿಂದ ನಿಮ್ಮ ಎಡ ಕೆನ್ನೆಯನ್ನು ಹೊರಕ್ಕೆ ಎಳೆಯಿರಿ.",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "ಆ ಬದಿಯ ಕೆನ್ನೆಯ ಒಳಭಾಗ, ಹಲ್ಲುಗಳು ಮತ್ತು ಒಸಡುಗಳ ಕಡೆಗೆ ಕ್ಯಾಮೆರಾ ತಿರುಗಿಸಿ.",
+  "Right-side view":
+    "ಬಲಭಾಗದ ನೋಟ",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "ಸ್ವಚ್ಛವಾದ ಬೆರಳು ಅಥವಾ ಚಮಚದಿಂದ ನಿಮ್ಮ ಬಲ ಕೆನ್ನೆಯನ್ನು ಹೊರಕ್ಕೆ ಎಳೆಯಿರಿ.",
+  "Upper mouth view":
+    "ಬಾಯಿಯ ಮೇಲ್ಭಾಗದ ನೋಟ",
+  "Tilt your head back and open wide.":
+    "ತಲೆಯನ್ನು ಹಿಂದಕ್ಕೆ ಬಾಗಿಸಿ, ಬಾಯಿಯನ್ನು ಅಗಲವಾಗಿ ತೆರೆಯಿರಿ.",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "ಬಾಯಿಯ ಮೇಲ್ಭಾಗ (ಅಂಗುಳ) ಮತ್ತು ಮೇಲಿನ ಒಸಡುಗಳು ಕಾಣುವಂತೆ ಕ್ಯಾಮೆರಾವನ್ನು ಮೇಲಕ್ಕೆ ತಿರುಗಿಸಿ.",
+  "A helper makes this easier.":
+    "ಯಾರಾದರೂ ಸಹಾಯ ಮಾಡಿದರೆ ಇದು ಸುಲಭ.",
+  "Lower mouth view":
+    "ಬಾಯಿಯ ಕೆಳಭಾಗದ ನೋಟ",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "ಬಾಯಿ ತೆರೆದು, ನಾಲಿಗೆಯ ತುದಿಯನ್ನು ಬಾಯಿಯ ಮೇಲ್ಭಾಗಕ್ಕೆ (ಅಂಗುಳಕ್ಕೆ) ಎತ್ತಿ.",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "ನಾಲಿಗೆಯ ಕೆಳಭಾಗ, ಬಾಯಿಯ ತಳಭಾಗ ಮತ್ತು ಕೆಳಗಿನ ಒಸಡುಗಳು ಕಾಣುವಂತೆ ಕ್ಯಾಮೆರಾವನ್ನು ಕೆಳಕ್ಕೆ ತಿರುಗಿಸಿ.",
+  "Only as far as is comfortable.":
+    "ನಿಮಗೆ ಆರಾಮವಾಗಿರುವಷ್ಟು ಮಾತ್ರ.",
+  "Any area that worries you":
+    "ನಿಮಗೆ ಚಿಂತೆ ಉಂಟುಮಾಡುವ ಯಾವುದೇ ಭಾಗ",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "ನಿಮ್ಮ ಬಾಯಿಯಲ್ಲಿ ಎಲ್ಲಾದರೂ ಹುಣ್ಣು, ಕಲೆ, ಗಡ್ಡೆ ಅಥವಾ ನೋವಿರುವ ಜಾಗ ಇದ್ದರೆ, ಅದರ ಹತ್ತಿರದಿಂದ ಫೋಟೋ ತೆಗೆಯಿರಿ.",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "ಸ್ಪಷ್ಟವಾಗಿರಲು: ಫೋಟೋ ತೆಗೆಯುವ ಮೊದಲು ಪರದೆಯ ಮೇಲೆ ಆ ಭಾಗವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.",
+  "Waiting for photos":
+    "ಫೋಟೋಗಳಿಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ",
+  "Pending Review":
+    "ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ",
+  "In Review":
+    "ಪರಿಶೀಲನೆಯಲ್ಲಿದೆ",
+  "New photos requested":
+    "ಹೊಸ ಫೋಟೋಗಳನ್ನು ಕೇಳಲಾಗಿದೆ",
+  "Reviewed":
+    "ಪರಿಶೀಲಿಸಲಾಗಿದೆ",
+  "Closed":
+    "ಮುಕ್ತಾಯಗೊಂಡಿದೆ",
+  "Follow-up Required":
+    "ಮುಂದಿನ ಅನುಸರಣೆ ಅಗತ್ಯ",
+  "Unable to Assess":
+    "ಮೌಲ್ಯಮಾಪನ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "ಈ ಫೋಟೋ ತುಂಬಾ ಕತ್ತಲಾಗಿದೆ. ಕಿಟಕಿಯ ಬಳಿ ಹೋಗಿ ಅಥವಾ ದೀಪ ಹಾಕಿ, ನಂತರ ಮತ್ತೆ ತೆಗೆಯಿರಿ.",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "ಈ ಫೋಟೋ ತುಂಬಾ ಪ್ರಕಾಶಮಾನವಾಗಿದೆ ಅಥವಾ ಬಿಳಿಚಿಕೊಂಡಿದೆ. ಫ್ಲ್ಯಾಶ್ ಅಥವಾ ಬೆಳಕನ್ನು ನೇರವಾಗಿ ಕ್ಯಾಮೆರಾದ ಕಡೆಗೆ ತಿರುಗಿಸಬೇಡಿ.",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "ಈ ಫೋಟೋ ಮಸುಕಾಗಿದೆ. ಫೋನ್ ಅಲುಗಾಡದಂತೆ ಹಿಡಿದು, ಫೋಕಸ್ ಮಾಡಲು ಪರದೆಯ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ, ನಂತರ ಮತ್ತೆ ತೆಗೆಯಿರಿ.",
+  "Registered":
+    "ನೋಂದಾಯಿಸಲಾಗಿದೆ",
+  "Questionnaire Completed":
+    "ಪ್ರಶ್ನಾವಳಿ ಪೂರ್ಣಗೊಂಡಿದೆ",
+  "Required Consents Recorded":
+    "ಅಗತ್ಯ ಸಮ್ಮತಿಗಳನ್ನು ದಾಖಲಿಸಲಾಗಿದೆ",
+  "Tutorial Skipped":
+    "ಮಾರ್ಗದರ್ಶಿ ಬಿಡಲಾಗಿದೆ",
+  "Tutorial Completed":
+    "ಮಾರ್ಗದರ್ಶಿ ಪೂರ್ಣಗೊಂಡಿದೆ",
+  "Five Photos Captured":
+    "ಐದು ಫೋಟೋಗಳನ್ನು ತೆಗೆಯಲಾಗಿದೆ",
+  "Photo Upload Completed":
+    "ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಪೂರ್ಣಗೊಂಡಿದೆ",
+  "Submitted for Doctor Review":
+    "ವೈದ್ಯರ ಪರಿಶೀಲನೆಗೆ ಸಲ್ಲಿಸಲಾಗಿದೆ",
+  "Doctor Review Started":
+    "ವೈದ್ಯರ ಪರಿಶೀಲನೆ ಪ್ರಾರಂಭವಾಗಿದೆ",
+  "Doctor Review Completed":
+    "ವೈದ್ಯರ ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಂಡಿದೆ",
+  "Follow-up Notification Sent":
+    "ಅನುಸರಣೆ ಸಂದೇಶ ಕಳುಹಿಸಲಾಗಿದೆ",
+  "Not yet":
+    "ಇನ್ನೂ ಇಲ್ಲ",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "ಕ್ಯಾಮೆರಾ ಬಳಸಲು ಅನುಮತಿ ಸಿಗಲಿಲ್ಲ. ಬ್ರೌಸರ್ ಸೆಟ್ಟಿಂಗ್‌ನಲ್ಲಿ ಕ್ಯಾಮೆರಾಗೆ ಅನುಮತಿ ನೀಡಿ, ಅಥವಾ ಈಗಾಗಲೇ ಇರುವ ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "ಈ ಸಾಧನದಲ್ಲಿ ಕ್ಯಾಮೆರಾ ಇಲ್ಲ. ಈಗಾಗಲೇ ಇರುವ ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಬಹುದು.",
+  "Please choose an image file.":
+    "ದಯವಿಟ್ಟು ಫೋಟೋ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ.",
+  "That file is too large. Please choose a smaller photo.":
+    "ಈ ಫೈಲ್ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ. ದಯವಿಟ್ಟು ಚಿಕ್ಕ ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ.",
+  "That photo could not be read. Please try another one.":
+    "ಈ ಫೋಟೋ ತೆರೆಯಲು ಆಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಬೇರೆ ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ.",
+  "Upload failed. Please try again.":
+    "ಅಪ್‌ಲೋಡ್ ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "ಒಳ್ಳೆಯ ಬೆಳಕಿನಲ್ಲಿ ಕ್ಯಾಮೆರಾ ಕಡೆ ನೋಡಿ. ಕಪ್ಪು ಕನ್ನಡಕ ಅಥವಾ ಹೆಲ್ಮೆಟ್ ತೆಗೆಯಿರಿ.",
+  "Uploading… {progress}%":
+    "ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ… {progress}%",
+  "Open camera":
+    "ಕ್ಯಾಮೆರಾ ತೆರೆಯಿರಿ",
+  "Upload a photo":
+    "ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+  "Starting camera…":
+    "ಕ್ಯಾಮೆರಾ ಆನ್ ಆಗುತ್ತಿದೆ…",
+  "Cancel":
+    "ರದ್ದುಮಾಡಿ",
+  "Use this photo":
+    "ಈ ಫೋಟೋ ಬಳಸಿ",
+  "Photo saved":
+    "ಫೋಟೋ ಉಳಿಸಲಾಗಿದೆ",
+  "Copy":
+    "ನಕಲಿಸಿ",
+  "{what} copied to clipboard":
+    "{what} ನಕಲಿಸಲಾಗಿದೆ",
+  "Could not copy automatically — select the text and copy it manually.":
+    "ತಾನಾಗಿ ನಕಲಿಸಲು ಆಗಲಿಲ್ಲ — ಅಕ್ಷರಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ ನೀವೇ ನಕಲಿಸಿ.",
+  "Copied":
+    "ನಕಲಿಸಲಾಗಿದೆ",
+  "Participant ID":
+    "ಭಾಗವಹಿಸುವವರ ID",
+  "Resume link":
+    "ಮುಂದುವರಿಕೆ ಲಿಂಕ್",
+  "Register for virtual oral health screening":
+    "ಬಾಯಿಯ ಆರೋಗ್ಯದ ಆನ್‌ಲೈನ್ ತಪಾಸಣೆಗೆ ನೋಂದಾಯಿಸಿ",
+  "Register for free oral health screening":
+    "ಉಚಿತ ಬಾಯಿ ಆರೋಗ್ಯ ತಪಾಸಣೆಗೆ ನೋಂದಾಯಿಸಿ",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "ನೀವು ನೋಂದಾಯಿಸಿ ಪ್ರಶ್ನಾವಳಿಗೆ ಉತ್ತರಿಸಿದ ನಂತರ, ಕಾರ್ಯಕ್ರಮದ ತಂಡವು ನಿಮ್ಮನ್ನು ಫೋನ್ ಅಥವಾ ವೀಡಿಯೊ ಕರೆಯ ಮೂಲಕ ಸಂಪರ್ಕಿಸುತ್ತದೆ. ನಾವು ನಿಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡಲು ದಯವಿಟ್ಟು ಫೋನ್ ಸಂಖ್ಯೆ ನೀಡಿ. ಕೆಳಗೆ ಶಿಬಿರವನ್ನು ಆರಿಸಿದರೆ, ಪರೀಕ್ಷೆ ಬೇಕಾದರೆ ಹೋಗಲು ಸುಲಭವಾಗುವಂತೆ ನಿಮಗೆ ಹತ್ತಿರದ ಶಿಬಿರವನ್ನು ಆರಿಸಿ.",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "ನಿಮ್ಮ ಫೋಟೋಗಳನ್ನು ನೋಡಿದ ನಂತರ ವೈದ್ಯರು ಫಲಿತಾಂಶವನ್ನು ಮೆಸೇಜ್ ಮೂಲಕ ಅಲ್ಲ, ಫೋನ್ ಕರೆಯಲ್ಲಿ ತಿಳಿಸುತ್ತಾರೆ. ನೋಂದಣಿಯ ನಂತರ ತೋರಿಸುವ ಮುಂದುವರಿಕೆ ಲಿಂಕ್ ಅನ್ನು ಜೋಪಾನವಾಗಿ ಇಟ್ಟುಕೊಳ್ಳಿ: ಅದರಿಂದಲೇ ನೀವು ನಿಮ್ಮ ಫೋಟೋಗಳಿಗೆ ಮರಳಿ ಬರಬಹುದು.",
+  "About one minute to register and two minutes for the questionnaire.":
+    "ನೋಂದಾಯಿಸಲು ಸುಮಾರು ಒಂದು ನಿಮಿಷ, ಪ್ರಶ್ನಾವಳಿಗೆ ಎರಡು ನಿಮಿಷ ಬೇಕು.",
+  "Already registered? Use your resume link or":
+    "ಈಗಾಗಲೇ ನೋಂದಾಯಿಸಿದ್ದೀರಾ? ನಿಮ್ಮ ಮುಂದುವರಿಕೆ ಲಿಂಕ್ ತೆರೆಯಿರಿ ಅಥವಾ",
+  "check your status":
+    "ನಿಮ್ಮ ಸ್ಥಿತಿ ನೋಡಿ",
 };
 export default d;

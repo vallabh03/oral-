@@ -333,5 +333,271 @@ const d: Dictionary = {
     "آپ نے سوالنامہ چھوڑ دیا ہے۔ آپ اسے بعد میں اپنے اسٹیٹس صفحے سے مکمل کر سکتے ہیں، یا کیمپ کا عملہ آپ سے یہ سوالات پوچھے گا۔",
   "Registration complete":
     "رجسٹریشن مکمل ہو گئی",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "براہ کرم JPEG، PNG یا WebP تصویر استعمال کریں۔ iPhone پر Settings › Camera › Formats کو “Most Compatible” (سب سے زیادہ چلنے والا) پر رکھیں۔",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "یہ تصویر 15 MB سے بڑی ہے۔ کیمرے کی عام سیٹنگ کے ساتھ دوبارہ لیں۔",
+  "Loading your photos":
+    "آپ کی تصویریں لوڈ ہو رہی ہیں",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "آپ کا سیشن ختم ہو گیا ہے۔ جاری رکھنے کے لیے اپنا آگے جاری رکھنے کا لنک کھولیں، یا اپنے شرکت کنندہ ID اور موبائل نمبر کے ساتھ لاگ اِن کریں۔",
+  "We could not load your photos. Check your connection and try again.":
+    "ہم آپ کی تصویریں لوڈ نہیں کر سکے۔ اپنا انٹرنیٹ کنکشن دیکھیں اور دوبارہ کوشش کریں۔",
+  "Try again":
+    "دوبارہ کوشش کریں",
+  "Thank you. A doctor will review your photos.":
+    "شکریہ۔ ایک ڈاکٹر آپ کی تصویروں کا جائزہ لے گا۔",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "تصویروں کے ذریعے معائنہ یہ یقینی نہیں بنا سکتا کہ منہ کی کوئی بیماری نہیں ہے۔ اگر آپ کو کوئی چھالا (زخم)، گانٹھ، سرخ یا سفید دھبہ یا خون آنا دو ہفتوں سے زیادہ عرصے سے ہو تو براہ کرم خود جا کر ڈاکٹر کو دکھائیں۔ ہمارے پیغام کا انتظار نہ کریں۔",
+  "Photos you sent":
+    "آپ کی بھیجی ہوئی تصویریں",
+  "Your photo: {view}":
+    "آپ کی تصویر: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "کوئی سوال؟ {clinic} سے {phone} پر رابطہ کریں۔",
+  "Your progress":
+    "آپ کی پیش رفت",
+  "The doctor needs clearer photos.":
+    "ڈاکٹر کو زیادہ صاف تصویریں چاہییں۔",
+  "Retake the areas marked below, then submit again.":
+    "نیچے نشان لگے حصوں کی تصویریں دوبارہ لیں، پھر دوبارہ بھیجیں۔",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "تصویر لینے کی گائیڈ دوبارہ دیکھیں (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "شروع کرنے سے پہلے",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "کھڑکی سے آنے والی دن کی روشنی یا تیز لائٹ استعمال کریں۔ اگر فلیش سے تصویر چمکتی ہے تو فلیش استعمال نہ کریں۔",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "پانی سے کُلّی کریں اور اگر ہو سکے تو مصنوعی دانت نکال دیں۔",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "فون کو بغیر ہلائے پکڑیں اور ہر تصویر لینے سے پہلے اسکرین کو چھو کر فوکس کریں۔",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "جہاں تک ہو سکے پورا چہرہ تصویر میں نہ آنے دیں۔ صرف منہ کی ضرورت ہے۔",
+  "Who is taking the photos?":
+    "تصویریں کون لے رہا ہے؟",
+  "I am (front camera)":
+    "میں خود (سامنے کا کیمرا)",
+  "Someone is helping me (back camera, clearer)":
+    "کوئی میری مدد کر رہا ہے (پیچھے کا کیمرا، زیادہ صاف)",
+  "{done} of {total}":
+    "{total} میں سے {done}",
+  "recommended photos added":
+    "تجویز کردہ تصویریں شامل ہو گئیں",
+  "you can submit whenever your photos look clear":
+    "جب آپ کی تصویریں صاف نظر آئیں، آپ کسی بھی وقت بھیج سکتے ہیں",
+  "add at least one photo to submit":
+    "بھیجنے کے لیے کم از کم ایک تصویر شامل کریں",
+  "Recommended":
+    "تجویز کردہ",
+  "Added ✓":
+    "شامل ہو گئی ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "ڈاکٹر نے اس حصے کی زیادہ صاف تصویر مانگی ہے۔ براہ کرم دوبارہ لیں۔",
+  "Watch how (short video): {view}":
+    "طریقہ دیکھیں (مختصر ویڈیو): {view}",
+  "Remove":
+    "ہٹائیں",
+  "New photo, not yet saved: {view}":
+    "نئی تصویر، ابھی محفوظ نہیں ہوئی: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "صاف نظر آ رہی ہے۔ دیکھ لیں کہ وہ حصہ نظر آ رہا ہے، پھر محفوظ کریں۔",
+  "Uploading {view}":
+    "{view} اپ لوڈ ہو رہی ہے",
+  "Use anyway":
+    "پھر بھی استعمال کریں",
+  "Save photo":
+    "تصویر محفوظ کریں",
+  "Retake":
+    "دوبارہ لیں",
+  "Retake photo":
+    "تصویر دوبارہ لیں",
+  "Take photo":
+    "تصویر لیں",
+  "Choose from gallery":
+    "گیلری سے چنیں",
+  "Submit for doctor review":
+    "ڈاکٹر کے جائزے کے لیے بھیجیں",
+  "Need help?":
+    "مدد چاہیے؟",
+  "Not added yet: {views}.":
+    "ابھی شامل نہیں ہوئیں: {views}۔",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "آپ پھر بھی بھیج سکتے ہیں؛ ضرورت ہوئی تو ڈاکٹر مزید تصویریں مانگیں گے۔ اگر آپ کوئی تصویر نہیں لے پا رہے تو “مدد چاہیے؟” چنیں۔",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "ہم نے نوٹ کر لیا ہے کہ آپ کو مدد چاہیے۔ آپ {clinic} کو {phone} پر کال بھی کر سکتے ہیں۔ اب آپ اپنے پاس موجود تصویریں بھیج سکتے ہیں۔",
+  "Tell us what is difficult (optional)":
+    "بتائیں کہ کیا مشکل ہے (اختیاری)",
+  "e.g. I cannot photograph under my tongue":
+    "مثلاً: میں اپنی زبان کے نیچے کی تصویر نہیں لے پا رہا/رہی",
+  "Request help":
+    "مدد مانگیں",
+  "Or call {clinic} at {phone}.":
+    "یا {clinic} کو {phone} پر کال کریں۔",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "مرحلہ 1: تصویر لینے کی گائیڈ دیکھیں ({seconds} سیکنڈ)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "یہ گائیڈ دکھاتی ہے کہ اپنے فون سے پانچ تصویریں کیسے لیں۔ اپنی زبان چنیں اور دیکھیں، یا اگر آپ پہلے سے جانتے ہیں تو چھوڑ دیں۔",
+  "Guide watched":
+    "گائیڈ دیکھ لی",
+  "Guide finished. You can start taking photos.":
+    "گائیڈ مکمل ہو گئی۔ اب آپ تصویریں لینا شروع کر سکتے ہیں۔",
+  "{seconds} of {total} seconds watched":
+    "{total} میں سے {seconds} سیکنڈ دیکھے",
+  "Read the guide as text":
+    "گائیڈ کو تحریری شکل میں پڑھیں",
+  "Start taking photos":
+    "تصویریں لینا شروع کریں",
+  "Skip video":
+    "ویڈیو چھوڑیں",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "یہ گائیڈ صرف یہ دکھاتی ہے کہ تصویریں کیسے لیں۔ یہ رضامندی کا فارم نہیں ہے۔",
+  "Virtual screening":
+    "ورچوئل اسکریننگ",
+  "Your mouth photos":
+    "آپ کے منہ کی تصویریں",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "ہر حصے کی تصویر لیں یا اپ لوڈ کریں۔ ایک ڈاکٹر آپ کے جوابات کے ساتھ ان کا جائزہ لے گا۔",
+  "Front view":
+    "سامنے سے",
+  "Face a window or bright light.":
+    "کھڑکی یا تیز روشنی کی طرف منہ کریں۔",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "منہ پورا کھولیں تاکہ آپ کے دانت، مسوڑھے اور زبان نظر آئیں۔",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "فون کو اپنے منہ کے بالکل سامنے سیدھا پکڑیں، تقریباً ایک ہاتھ کے فاصلے پر۔",
+  "Left-side view":
+    "بائیں طرف سے",
+  "Open your mouth wide.":
+    "منہ پورا کھولیں۔",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "صاف انگلی یا چمچ سے اپنا بایاں گال باہر کی طرف کھینچیں۔",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "کیمرا اس طرف کے گال کے اندر، دانتوں اور مسوڑھوں کی طرف کریں۔",
+  "Right-side view":
+    "دائیں طرف سے",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "صاف انگلی یا چمچ سے اپنا دایاں گال باہر کی طرف کھینچیں۔",
+  "Upper mouth view":
+    "منہ کا اوپری حصہ",
+  "Tilt your head back and open wide.":
+    "سر پیچھے جھکائیں اور منہ پورا کھولیں۔",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "کیمرا اوپر کی طرف کریں تاکہ منہ کی چھت (تالو) اور اوپر کے مسوڑھے نظر آئیں۔",
+  "A helper makes this easier.":
+    "کوئی مدد کرے تو یہ آسان ہو جاتا ہے۔",
+  "Lower mouth view":
+    "منہ کا نچلا حصہ",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "منہ کھولیں اور زبان کی نوک کو منہ کی چھت (تالو) تک اٹھائیں۔",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "کیمرا نیچے کی طرف کریں تاکہ زبان کے نیچے کا حصہ، منہ کا نچلا فرش اور نیچے کے مسوڑھے نظر آئیں۔",
+  "Only as far as is comfortable.":
+    "صرف اتنا ہی جتنا آرام سے ہو سکے۔",
+  "Any area that worries you":
+    "کوئی بھی حصہ جس کی آپ کو فکر ہو",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "اگر آپ کے منہ میں کہیں بھی چھالا، دھبہ، گانٹھ یا زخم ہو تو اس کی قریب سے تصویر لیں۔",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "فوکس میں رکھیں: تصویر لینے سے پہلے اسکرین پر اس حصے کو چھوئیں۔",
+  "Waiting for photos":
+    "تصویروں کا انتظار",
+  "Pending Review":
+    "جائزے کا انتظار",
+  "In Review":
+    "جائزہ جاری ہے",
+  "New photos requested":
+    "نئی تصویریں مانگی گئی ہیں",
+  "Reviewed":
+    "جائزہ مکمل",
+  "Closed":
+    "بند",
+  "Follow-up Required":
+    "مزید معائنہ ضروری",
+  "Unable to Assess":
+    "جائزہ نہیں ہو سکا",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "یہ تصویر بہت اندھیری ہے۔ کھڑکی کے پاس جائیں یا لائٹ جلائیں، پھر دوبارہ لیں۔",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "یہ تصویر بہت زیادہ روشن یا پھیکی ہے۔ فلیش یا لائٹ کو سیدھا کیمرے کی طرف نہ کریں۔",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "یہ تصویر دھندلی ہے۔ فون کو بغیر ہلائے پکڑیں، اسکرین کو چھو کر فوکس کریں، پھر دوبارہ لیں۔",
+  "Registered":
+    "رجسٹر ہو گیا",
+  "Questionnaire Completed":
+    "سوالنامہ مکمل",
+  "Required Consents Recorded":
+    "ضروری رضامندیاں درج ہو گئیں",
+  "Tutorial Skipped":
+    "گائیڈ چھوڑ دی",
+  "Tutorial Completed":
+    "گائیڈ مکمل",
+  "Five Photos Captured":
+    "پانچ تصویریں لی گئیں",
+  "Photo Upload Completed":
+    "تصویریں اپ لوڈ مکمل",
+  "Submitted for Doctor Review":
+    "ڈاکٹر کے جائزے کے لیے بھیج دیا گیا",
+  "Doctor Review Started":
+    "ڈاکٹر نے جائزہ شروع کیا",
+  "Doctor Review Completed":
+    "ڈاکٹر کا جائزہ مکمل",
+  "Follow-up Notification Sent":
+    "مزید معائنے کا پیغام بھیج دیا گیا",
+  "Not yet":
+    "ابھی نہیں",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "کیمرے کی اجازت نہیں ملی۔ براؤزر کی سیٹنگ میں کیمرے کی اجازت دیں، یا پہلے سے موجود تصویر اپ لوڈ کریں۔",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "اس فون/ڈیوائس میں کیمرا نہیں ہے۔ آپ پہلے سے موجود تصویر اپ لوڈ کر سکتے ہیں۔",
+  "Please choose an image file.":
+    "براہ کرم تصویر کی کوئی فائل چنیں۔",
+  "That file is too large. Please choose a smaller photo.":
+    "یہ فائل بہت بڑی ہے۔ براہ کرم چھوٹی تصویر چنیں۔",
+  "That photo could not be read. Please try another one.":
+    "یہ تصویر کھل نہیں سکی۔ براہ کرم کوئی دوسری تصویر چنیں۔",
+  "Upload failed. Please try again.":
+    "اپ لوڈ نہیں ہو سکا۔ براہ کرم دوبارہ کوشش کریں۔",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "اچھی روشنی میں کیمرے کی طرف دیکھیں۔ کالا چشمہ یا ہیلمٹ اتار دیں۔",
+  "Uploading… {progress}%":
+    "اپ لوڈ ہو رہا ہے… {progress}%",
+  "Open camera":
+    "کیمرا کھولیں",
+  "Upload a photo":
+    "تصویر اپ لوڈ کریں",
+  "Starting camera…":
+    "کیمرا چالو ہو رہا ہے…",
+  "Cancel":
+    "منسوخ کریں",
+  "Use this photo":
+    "یہ تصویر استعمال کریں",
+  "Photo saved":
+    "تصویر محفوظ ہو گئی",
+  "Copy":
+    "کاپی کریں",
+  "{what} copied to clipboard":
+    "کاپی ہو گیا: {what}",
+  "Could not copy automatically — select the text and copy it manually.":
+    "خود بخود کاپی نہیں ہو سکا — متن چن کر خود کاپی کریں۔",
+  "Copied":
+    "کاپی ہو گیا",
+  "Participant ID":
+    "شرکت کنندہ ID",
+  "Resume link":
+    "آگے جاری رکھنے کا لنک",
+  "Register for virtual oral health screening":
+    "منہ کی صحت کی ورچوئل اسکریننگ کے لیے رجسٹر کریں",
+  "Register for free oral health screening":
+    "منہ کی صحت کی مفت اسکریننگ کے لیے رجسٹر کریں",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "رجسٹر کرنے اور سوالنامے کے جواب دینے کے بعد، پروگرام کی ٹیم آپ سے فون یا ویڈیو کال پر رابطہ کرے گی۔ براہ کرم اپنا فون نمبر دیں تاکہ ہم آپ سے بات کر سکیں۔ اگر آپ نیچے کوئی کیمپ چنتے ہیں تو اپنے سب سے قریب والا کیمپ چنیں، تاکہ اگر معائنے کی ضرورت ہو تو آپ وہاں جا سکیں۔",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "ڈاکٹر آپ کی تصویریں دیکھ کر نتیجہ آپ کو فون کال پر بتائیں گے، میسج سے نہیں۔ رجسٹر کرنے کے بعد جو آگے جاری رکھنے کا لنک دکھایا جائے، اسے سنبھال کر رکھیں: اسی سے آپ اپنی تصویروں تک واپس آ سکتے ہیں۔",
+  "About one minute to register and two minutes for the questionnaire.":
+    "رجسٹر کرنے میں تقریباً ایک منٹ اور سوالنامے میں دو منٹ لگتے ہیں۔",
+  "Already registered? Use your resume link or":
+    "پہلے سے رجسٹر ہیں؟ اپنا آگے جاری رکھنے کا لنک کھولیں یا",
+  "check your status":
+    "اپنی صورتحال دیکھیں",
 };
 export default d;

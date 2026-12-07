@@ -333,5 +333,271 @@ const d: Dictionary = {
     "ᱟᱢ ᱠᱩᱠᱞᱤ ᱯᱟᱛᱟ ᱵᱟᱹᱜᱤ ᱠᱮᱫᱟ᱾ ᱛᱟᱭᱚᱢ ᱟᱢᱟᱜ ᱥᱴᱮᱴᱟᱥ ᱥᱟᱦᱴᱟ ᱠᱷᱚᱱ ᱯᱩᱨᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ, ᱟᱨᱵᱟᱝ ᱠᱮᱢᱯ ᱨᱮᱭᱟᱜ ᱠᱟᱹᱢᱤᱭᱟᱹ ᱟᱢ ᱠᱩᱠᱞᱤ ᱠᱚ ᱠᱩᱞᱤᱢᱟ᱾",
   "Registration complete":
     "ᱧᱩᱛᱩᱢ ᱚᱞ ᱯᱩᱨᱟᱹᱣ ᱮᱱᱟ",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "ᱫᱟᱭᱟ ᱠᱟᱛᱮ JPEG, PNG ᱥᱮ WebP ᱯᱷᱚᱴᱚ ᱵᱮᱵᱷᱟᱨ ᱢᱮ᱾ iPhone ᱨᱮ Settings › Camera › Formats ᱡᱷᱤᱡ ᱠᱟᱛᱮ “Most Compatible” ᱵᱟᱪᱷᱟᱣ ᱢᱮ᱾",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "ᱱᱚᱶᱟ ᱯᱷᱚᱴᱚ ᱫᱚ 15 MB ᱠᱷᱚᱱ ᱢᱟᱨᱟᱝ ᱜᱮᱭᱟ᱾ ᱠᱮᱢᱮᱨᱟ ᱨᱮᱭᱟᱜ ᱥᱟᱫᱷᱟᱨᱚᱬ ᱥᱮᱴᱤᱝ ᱛᱮ ᱟᱨᱦᱚᱸ ᱦᱟᱛᱟᱣ ᱢᱮ᱾",
+  "Loading your photos":
+    "ᱟᱢᱟᱜ ᱯᱷᱚᱴᱚ ᱠᱚ ᱞᱚᱰ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "ᱟᱢᱟᱜ ᱥᱮᱥᱚᱱ ᱪᱟᱵᱟ ᱮᱱᱟ᱾ ᱞᱟᱦᱟ ᱪᱟᱞᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱟᱢᱟᱜ ᱞᱟᱦᱟ ᱪᱟᱞᱟᱜ ᱞᱤᱝᱠ ᱡᱷᱤᱡ ᱢᱮ, ᱥᱮ ᱟᱢᱟᱜ ᱥᱮᱞᱮᱫᱤᱭᱟᱹ ID ᱟᱨ ᱢᱚᱵᱟᱭᱤᱞ ᱱᱚᱢᱵᱚᱨ ᱛᱮ ᱵᱚᱞᱚᱱ ᱢᱮ᱾",
+  "We could not load your photos. Check your connection and try again.":
+    "ᱟᱢᱟᱜ ᱯᱷᱚᱴᱚ ᱠᱚ ᱞᱚᱰ ᱵᱟᱝ ᱜᱟᱱ ᱞᱮᱱᱟ᱾ ᱤᱱᱴᱟᱨᱱᱮᱴ ᱡᱩᱲᱟᱹᱣ ᱧᱮᱞ ᱠᱟᱛᱮ ᱟᱨᱦᱚᱸ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱢᱮ᱾",
+  "Try again":
+    "ᱟᱨᱦᱚᱸ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱢᱮ",
+  "Thank you. A doctor will review your photos.":
+    "ᱥᱟᱨᱦᱟᱣ᱾ ᱢᱤᱫ ᱰᱟᱠᱴᱚᱨ ᱟᱢᱟᱜ ᱯᱷᱚᱴᱚ ᱠᱚ ᱮ ᱧᱮᱞᱟ᱾",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "ᱯᱷᱚᱴᱚ ᱡᱟᱸᱪ ᱛᱮ ᱢᱚᱪᱟ ᱨᱮᱭᱟᱜ ᱨᱚᱜ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱢᱮᱱᱛᱮ ᱯᱟᱠᱟᱹ ᱛᱮ ᱵᱟᱝ ᱞᱟᱹᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱡᱩᱫᱤ ᱟᱢᱟᱜ 2 ᱦᱟᱯᱛᱟ ᱠᱷᱚᱱ ᱵᱟᱹᱲᱛᱤ ᱚᱠᱛᱚ ᱦᱟᱹᱵᱤᱡ ᱜᱷᱟᱣ, ᱜᱟᱸᱴᱷ, ᱟᱨᱟᱜ ᱥᱮ ᱯᱩᱸᱰ ᱫᱟᱜ, ᱥᱮ ᱢᱟᱭᱟᱢ ᱚᱰᱚᱠ ᱛᱟᱦᱮᱸᱱᱟ, ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱟᱡ ᱛᱮ ᱰᱟᱠᱴᱚᱨ ᱴᱷᱮᱱ ᱥᱮᱱ ᱠᱟᱛᱮ ᱧᱮᱞᱚᱜ ᱢᱮ᱾ ᱟᱞᱮᱭᱟᱜ ᱠᱷᱚᱵᱚᱨ ᱞᱟᱹᱜᱤᱫ ᱟᱞᱚᱢ ᱛᱟᱹᱝᱜᱤᱭᱟ᱾",
+  "Photos you sent":
+    "ᱟᱢ ᱠᱩᱞ ᱟᱠᱟᱫ ᱯᱷᱚᱴᱚ ᱠᱚ",
+  "Your photo: {view}":
+    "ᱟᱢᱟᱜ ᱯᱷᱚᱴᱚ: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "ᱠᱩᱠᱞᱤ ᱢᱮᱱᱟᱜᱼᱟ ᱥᱮ? {clinic} ᱥᱟᱶ {phone} ᱨᱮ ᱡᱚᱜᱟᱡᱚᱜ ᱢᱮ᱾",
+  "Your progress":
+    "ᱟᱢᱟᱜ ᱞᱟᱦᱟᱱᱛᱤ",
+  "The doctor needs clearer photos.":
+    "ᱰᱟᱠᱴᱚᱨ ᱫᱚ ᱟᱨᱦᱚᱸ ᱯᱷᱟᱨᱪᱟ ᱯᱷᱚᱴᱚ ᱠᱚ ᱞᱟᱹᱠᱛᱤᱭᱟᱭ᱾",
+  "Retake the areas marked below, then submit again.":
+    "ᱞᱟᱛᱟᱨ ᱨᱮ ᱪᱤᱱᱦᱟᱹ ᱟᱠᱟᱱ ᱡᱟᱭᱜᱟ ᱠᱚᱨᱮᱭᱟᱜ ᱯᱷᱚᱴᱚ ᱟᱨᱦᱚᱸ ᱦᱟᱛᱟᱣ ᱢᱮ, ᱚᱱᱟ ᱛᱟᱭᱚᱢ ᱟᱨᱦᱚᱸ ᱠᱩᱞ ᱢᱮ᱾",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱜᱟᱭᱤᱰ ᱟᱨᱦᱚᱸ ᱧᱮᱞ ᱢᱮ (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "ᱮᱛᱦᱚᱵ ᱞᱟᱦᱟ ᱨᱮ",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "ᱡᱷᱚᱨᱠᱟ ᱛᱮ ᱦᱤᱡᱩᱜ ᱥᱤᱧ ᱢᱟᱨᱥᱟᱞ ᱥᱮ ᱡᱚᱨ ᱢᱟᱨᱥᱟᱞ ᱵᱮᱵᱷᱟᱨ ᱢᱮ᱾ ᱯᱷᱞᱮᱥ ᱛᱮ ᱯᱷᱚᱴᱚ ᱪᱚᱠᱪᱚᱠ ᱦᱩᱭᱩᱜ ᱠᱷᱟᱱ, ᱯᱷᱞᱮᱥ ᱟᱞᱚᱢ ᱵᱮᱵᱷᱟᱨᱟ᱾",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "ᱫᱟᱜ ᱛᱮ ᱢᱚᱪᱟ ᱥᱟᱯᱷᱟ ᱢᱮ, ᱟᱨ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱷᱟᱱ ᱵᱮᱱᱟᱣ ᱫᱟᱛᱟ ᱚᱪᱚᱜ ᱢᱮ᱾",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "ᱯᱷᱚᱱ ᱛᱷᱤᱨ ᱛᱮ ᱥᱟᱵ ᱢᱮ, ᱟᱨ ᱡᱚᱛᱚ ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱞᱟᱦᱟ ᱨᱮ ᱯᱷᱚᱠᱚᱥ ᱞᱟᱹᱜᱤᱫ ᱥᱠᱨᱤᱱ ᱨᱮ ᱴᱤᱯᱟᱹᱣ ᱢᱮ᱾",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "ᱡᱟᱦᱟᱸᱱ ᱦᱟᱹᱵᱤᱡ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱯᱩᱨᱟᱹ ᱢᱩᱬᱦᱟᱹᱛ ᱯᱷᱚᱴᱚ ᱠᱷᱚᱱ ᱵᱟᱦᱨᱮ ᱫᱚᱦᱚ ᱢᱮ᱾ ᱢᱚᱪᱟ ᱜᱮ ᱞᱟᱹᱠᱛᱤᱭᱟ᱾",
+  "Who is taking the photos?":
+    "ᱯᱷᱚᱴᱚ ᱚᱠᱚᱭ ᱦᱟᱛᱟᱣ ᱮᱫᱟ?",
+  "I am (front camera)":
+    "ᱤᱧ ᱟᱡ (ᱢᱟᱲᱟᱝ ᱠᱮᱢᱮᱨᱟ)",
+  "Someone is helping me (back camera, clearer)":
+    "ᱢᱤᱫᱴᱟᱹᱝ ᱦᱚᱲ ᱤᱧ ᱮ ᱜᱚᱲᱚ ᱮᱫᱤᱧᱟ (ᱛᱟᱭᱚᱢ ᱠᱮᱢᱮᱨᱟ, ᱵᱟᱹᱲᱛᱤ ᱯᱷᱟᱨᱪᱟ)",
+  "{done} of {total}":
+    "{done} / {total}",
+  "recommended photos added":
+    "ᱥᱩᱯᱟᱹᱨᱤᱥ ᱯᱷᱚᱴᱚ ᱠᱚ ᱥᱮᱞᱮᱫ ᱮᱱᱟ",
+  "you can submit whenever your photos look clear":
+    "ᱯᱷᱚᱴᱚ ᱠᱚ ᱯᱷᱟᱨᱪᱟ ᱧᱮᱞᱚᱜ ᱠᱷᱟᱱ ᱡᱟᱦᱟᱸ ᱚᱠᱛᱚ ᱦᱚ ᱠᱩᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ",
+  "add at least one photo to submit":
+    "ᱠᱩᱞ ᱞᱟᱹᱜᱤᱫ ᱠᱚᱢ ᱥᱮ ᱠᱚᱢ ᱢᱤᱫᱴᱟᱹᱝ ᱯᱷᱚᱴᱚ ᱥᱮᱞᱮᱫ ᱢᱮ",
+  "Recommended":
+    "ᱥᱩᱯᱟᱹᱨᱤᱥ",
+  "Added ✓":
+    "ᱥᱮᱞᱮᱫ ᱮᱱᱟ ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "ᱰᱟᱠᱴᱚᱨ ᱫᱚ ᱱᱚᱶᱟ ᱡᱟᱭᱜᱟ ᱨᱮᱭᱟᱜ ᱟᱨᱦᱚᱸ ᱯᱷᱟᱨᱪᱟ ᱯᱷᱚᱴᱚ ᱮ ᱠᱷᱚᱡ ᱠᱮᱫᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱟᱨᱦᱚᱸ ᱦᱟᱛᱟᱣ ᱢᱮ᱾",
+  "Watch how (short video): {view}":
+    "ᱪᱮᱫ ᱞᱮᱠᱟ ᱦᱟᱛᱟᱣ ᱦᱩᱭᱩᱜᱼᱟ ᱧᱮᱞ ᱢᱮ (ᱠᱷᱟᱴᱚ ᱣᱤᱰᱤᱭᱳ): {view}",
+  "Remove":
+    "ᱚᱪᱚᱜ ᱢᱮ",
+  "New photo, not yet saved: {view}":
+    "ᱱᱟᱶᱟ ᱯᱷᱚᱴᱚ, ᱱᱤᱛ ᱦᱟᱹᱵᱤᱡ ᱵᱟᱝ ᱥᱟᱸᱪᱟᱣ ᱟᱠᱟᱱᱟ: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "ᱯᱷᱟᱨᱪᱟ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ᱾ ᱡᱟᱭᱜᱟ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ ᱥᱮ ᱵᱟᱝ ᱧᱮᱞ ᱢᱮ, ᱚᱱᱟ ᱛᱟᱭᱚᱢ ᱥᱟᱸᱪᱟᱣ ᱢᱮ᱾",
+  "Uploading {view}":
+    "{view} ᱟᱯᱞᱳᱰ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ",
+  "Use anyway":
+    "ᱡᱟᱦᱟᱸ ᱦᱩᱭ ᱦᱚᱸ ᱵᱮᱵᱷᱟᱨ ᱢᱮ",
+  "Save photo":
+    "ᱯᱷᱚᱴᱚ ᱥᱟᱸᱪᱟᱣ ᱢᱮ",
+  "Retake":
+    "ᱟᱨᱦᱚᱸ ᱦᱟᱛᱟᱣ ᱢᱮ",
+  "Retake photo":
+    "ᱯᱷᱚᱴᱚ ᱟᱨᱦᱚᱸ ᱦᱟᱛᱟᱣ ᱢᱮ",
+  "Take photo":
+    "ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱢᱮ",
+  "Choose from gallery":
+    "ᱜᱮᱞᱮᱨᱤ ᱠᱷᱚᱱ ᱵᱟᱪᱷᱟᱣ ᱢᱮ",
+  "Submit for doctor review":
+    "ᱰᱟᱠᱴᱚᱨ ᱧᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱠᱩᱞ ᱢᱮ",
+  "Need help?":
+    "ᱜᱚᱲᱚ ᱞᱟᱹᱠᱛᱤᱭᱟᱢ ᱥᱮ?",
+  "Not added yet: {views}.":
+    "ᱱᱤᱛ ᱦᱟᱹᱵᱤᱡ ᱵᱟᱝ ᱥᱮᱞᱮᱫ ᱟᱠᱟᱱᱟ: {views}᱾",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "ᱱᱤᱛ ᱦᱚᱸ ᱟᱢ ᱠᱩᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ; ᱞᱟᱹᱠᱛᱤ ᱠᱷᱟᱱ ᱰᱟᱠᱴᱚᱨ ᱵᱟᱹᱲᱛᱤ ᱯᱷᱚᱴᱚ ᱮ ᱠᱷᱚᱡᱟ᱾ ᱡᱩᱫᱤ ᱢᱤᱫᱴᱟᱹᱝ ᱯᱷᱚᱴᱚ ᱵᱟᱝ ᱦᱟᱛᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱷᱟᱱ, “ᱜᱚᱲᱚ ᱞᱟᱹᱠᱛᱤᱭᱟᱢ ᱥᱮ?” ᱵᱟᱪᱷᱟᱣ ᱢᱮ᱾",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "ᱟᱢ ᱜᱚᱲᱚ ᱞᱟᱹᱠᱛᱤᱭᱟᱢ, ᱚᱱᱟ ᱟᱞᱮ ᱚᱞ ᱫᱚᱦᱚ ᱠᱮᱫᱟ᱾ ᱟᱢ {clinic} ᱨᱮ {phone} ᱱᱚᱢᱵᱚᱨ ᱛᱮ ᱯᱷᱚᱱ ᱦᱚᱸ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾ ᱱᱤᱛ ᱟᱢ ᱴᱷᱮᱱ ᱢᱮᱱᱟᱜ ᱯᱷᱚᱴᱚ ᱠᱚ ᱠᱩᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾",
+  "Tell us what is difficult (optional)":
+    "ᱪᱮᱫ ᱨᱮ ᱢᱩᱥᱠᱤᱞ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ ᱟᱞᱮ ᱞᱟᱹᱭ ᱟᱞᱮ ᱢᱮ (ᱡᱟᱹᱨᱩᱲ ᱵᱟᱝ)",
+  "e.g. I cannot photograph under my tongue":
+    "ᱡᱮᱢᱚᱱ: ᱟᱞᱟᱝ ᱞᱟᱛᱟᱨ ᱨᱮᱭᱟᱜ ᱯᱷᱚᱴᱚ ᱵᱟᱝ ᱦᱟᱛᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟᱧ",
+  "Request help":
+    "ᱜᱚᱲᱚ ᱠᱷᱚᱡ ᱢᱮ",
+  "Or call {clinic} at {phone}.":
+    "ᱟᱨᱵᱟᱝ {clinic} ᱨᱮ {phone} ᱱᱚᱢᱵᱚᱨ ᱛᱮ ᱯᱷᱚᱱ ᱢᱮ᱾",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "ᱫᱷᱟᱯ 1: ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱜᱟᱭᱤᱰ ᱧᱮᱞ ᱢᱮ ({seconds} ᱥᱮᱠᱮᱸᱰ)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "ᱟᱢᱟᱜ ᱯᱷᱚᱱ ᱛᱮ ᱢᱚᱬᱮᱴᱟᱹᱝ ᱯᱷᱚᱴᱚ ᱪᱮᱫ ᱞᱮᱠᱟ ᱦᱟᱛᱟᱣ ᱦᱩᱭᱩᱜᱼᱟ, ᱚᱱᱟ ᱜᱟᱭᱤᱰ ᱛᱮ ᱩᱫᱩᱜ ᱟᱠᱟᱱᱟ᱾ ᱟᱢᱟᱜ ᱯᱟᱹᱨᱥᱤ ᱵᱟᱪᱷᱟᱣ ᱠᱟᱛᱮ ᱧᱮᱞ ᱢᱮ, ᱟᱨᱵᱟᱝ ᱡᱩᱫᱤ ᱟᱢ ᱵᱟᱰᱟᱭ ᱜᱮᱭᱟᱢ ᱠᱷᱟᱱ ᱵᱟᱹᱜᱤ ᱢᱮ᱾",
+  "Guide watched":
+    "ᱜᱟᱭᱤᱰ ᱧᱮᱞ ᱮᱱᱟ",
+  "Guide finished. You can start taking photos.":
+    "ᱜᱟᱭᱤᱰ ᱪᱟᱵᱟ ᱮᱱᱟ᱾ ᱱᱤᱛ ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱮᱛᱦᱚᱵ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾",
+  "{seconds} of {total} seconds watched":
+    "{total} ᱥᱮᱠᱮᱸᱰ ᱠᱷᱚᱱ {seconds} ᱥᱮᱠᱮᱸᱰ ᱧᱮᱞ ᱮᱱᱟ",
+  "Read the guide as text":
+    "ᱜᱟᱭᱤᱰ ᱚᱞ ᱛᱮ ᱯᱟᱲᱦᱟᱣ ᱢᱮ",
+  "Start taking photos":
+    "ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱮᱛᱦᱚᱵ ᱢᱮ",
+  "Skip video":
+    "ᱣᱤᱰᱤᱭᱳ ᱵᱟᱹᱜᱤ ᱢᱮ",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "ᱱᱚᱶᱟ ᱜᱟᱭᱤᱰ ᱫᱚ ᱯᱷᱚᱴᱚ ᱪᱮᱫ ᱞᱮᱠᱟ ᱦᱟᱛᱟᱣ ᱦᱩᱭᱩᱜᱼᱟ ᱚᱱᱟ ᱜᱮ ᱩᱫᱩᱜᱟ᱾ ᱱᱚᱶᱟ ᱫᱚ ᱠᱟᱹᱵᱩᱞᱤᱭᱟᱹᱛ ᱯᱟᱛᱟ ᱵᱟᱝ ᱠᱟᱱᱟ᱾",
+  "Virtual screening":
+    "ᱵᱷᱟᱨᱪᱩᱭᱟᱞ ᱡᱟᱸᱪ",
+  "Your mouth photos":
+    "ᱟᱢᱟᱜ ᱢᱚᱪᱟ ᱨᱮᱭᱟᱜ ᱯᱷᱚᱴᱚ",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "ᱡᱚᱛᱚ ᱡᱟᱭᱜᱟ ᱨᱮᱭᱟᱜ ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱢᱮ ᱥᱮ ᱟᱯᱞᱳᱰ ᱢᱮ᱾ ᱢᱤᱫ ᱰᱟᱠᱴᱚᱨ ᱟᱢᱟᱜ ᱛᱮᱞᱟ ᱥᱟᱶ ᱚᱱᱟ ᱠᱚ ᱮ ᱧᱮᱞᱟ᱾",
+  "Front view":
+    "ᱢᱟᱲᱟᱝ ᱥᱮᱫ",
+  "Face a window or bright light.":
+    "ᱡᱷᱚᱨᱠᱟ ᱥᱮ ᱡᱚᱨ ᱢᱟᱨᱥᱟᱞ ᱥᱮᱫ ᱢᱩᱬᱦᱟᱹᱛ ᱛᱟᱦᱮᱸ ᱢᱮ᱾",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "ᱢᱚᱪᱟ ᱢᱟᱨᱟᱝ ᱛᱮ ᱡᱷᱤᱡ ᱢᱮ, ᱡᱮᱢᱚᱱ ᱫᱟᱛᱟ, ᱫᱟᱛᱟ ᱡᱤᱞ ᱟᱨ ᱟᱞᱟᱝ ᱧᱮᱞᱚᱜ ᱢᱟ᱾",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "ᱯᱷᱚᱱ ᱢᱚᱪᱟ ᱨᱮᱭᱟᱜ ᱴᱷᱤᱠ ᱢᱟᱲᱟᱝ ᱨᱮ ᱥᱚᱡᱮ ᱛᱮ ᱥᱟᱵ ᱢᱮ, ᱟᱥᱟᱥᱤ ᱢᱤᱫ ᱛᱤ ᱡᱚᱠᱷᱟ ᱥᱟᱹᱝᱜᱤᱧ ᱨᱮ᱾",
+  "Left-side view":
+    "ᱞᱮᱝᱜᱟ ᱥᱮᱫ",
+  "Open your mouth wide.":
+    "ᱢᱚᱪᱟ ᱢᱟᱨᱟᱝ ᱛᱮ ᱡᱷᱤᱡ ᱢᱮ᱾",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "ᱥᱟᱯᱷᱟ ᱠᱟᱹᱴᱩᱵ ᱥᱮ ᱪᱟᱹᱢᱩᱪ ᱛᱮ ᱞᱮᱝᱜᱟ ᱜᱟᱞ ᱵᱟᱦᱨᱮ ᱥᱮᱫ ᱚᱨ ᱠᱟᱛᱮ ᱥᱟᱵ ᱢᱮ᱾",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "ᱚᱱᱟ ᱥᱮᱫ ᱨᱮᱭᱟᱜ ᱜᱟᱞ ᱵᱷᱤᱛᱤᱨ, ᱫᱟᱛᱟ ᱟᱨ ᱫᱟᱛᱟ ᱡᱤᱞ ᱥᱮᱫ ᱠᱮᱢᱮᱨᱟ ᱫᱚᱦᱚ ᱢᱮ᱾",
+  "Right-side view":
+    "ᱡᱚᱢ ᱥᱮᱫ",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "ᱥᱟᱯᱷᱟ ᱠᱟᱹᱴᱩᱵ ᱥᱮ ᱪᱟᱹᱢᱩᱪ ᱛᱮ ᱡᱚᱢ ᱜᱟᱞ ᱵᱟᱦᱨᱮ ᱥᱮᱫ ᱚᱨ ᱠᱟᱛᱮ ᱥᱟᱵ ᱢᱮ᱾",
+  "Upper mouth view":
+    "ᱢᱚᱪᱟ ᱨᱮᱭᱟᱜ ᱪᱮᱛᱟᱱ ᱥᱮᱫ",
+  "Tilt your head back and open wide.":
+    "ᱵᱚᱦᱚᱜ ᱛᱟᱭᱚᱢ ᱥᱮᱫ ᱦᱮᱞᱟᱹᱝ ᱠᱟᱛᱮ ᱢᱚᱪᱟ ᱢᱟᱨᱟᱝ ᱛᱮ ᱡᱷᱤᱡ ᱢᱮ᱾",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "ᱢᱚᱪᱟ ᱨᱮᱭᱟᱜ ᱛᱟᱹᱞᱩ ᱟᱨ ᱪᱮᱛᱟᱱ ᱫᱟᱛᱟ ᱡᱤᱞ ᱧᱮᱞᱚᱜ ᱞᱟᱹᱜᱤᱫ ᱠᱮᱢᱮᱨᱟ ᱪᱮᱛᱟᱱ ᱥᱮᱫ ᱫᱚᱦᱚ ᱢᱮ᱾",
+  "A helper makes this easier.":
+    "ᱡᱩᱫᱤ ᱮᱴᱟᱜ ᱦᱚᱲ ᱜᱚᱲᱚ ᱮᱫᱟᱭ ᱠᱷᱟᱱ ᱱᱚᱶᱟ ᱟᱞᱜᱟ ᱦᱩᱭᱩᱜᱼᱟ᱾",
+  "Lower mouth view":
+    "ᱢᱚᱪᱟ ᱨᱮᱭᱟᱜ ᱞᱟᱛᱟᱨ ᱥᱮᱫ",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "ᱢᱚᱪᱟ ᱡᱷᱤᱡ ᱠᱟᱛᱮ ᱟᱞᱟᱝ ᱨᱮᱭᱟᱜ ᱪᱩᱸᱴᱤ ᱪᱮᱛᱟᱱ ᱛᱮ ᱫᱮᱪᱟᱣ ᱠᱟᱛᱮ ᱛᱟᱹᱞᱩ ᱨᱮ ᱥᱮᱴᱮᱨ ᱢᱮ᱾",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "ᱟᱞᱟᱝ ᱞᱟᱛᱟᱨ, ᱢᱚᱪᱟ ᱨᱮᱭᱟᱜ ᱞᱟᱛᱟᱨ ᱦᱟᱹᱴᱤᱧ ᱟᱨ ᱞᱟᱛᱟᱨ ᱫᱟᱛᱟ ᱡᱤᱞ ᱧᱮᱞᱚᱜ ᱞᱟᱹᱜᱤᱫ ᱠᱮᱢᱮᱨᱟ ᱞᱟᱛᱟᱨ ᱥᱮᱫ ᱫᱚᱦᱚ ᱢᱮ᱾",
+  "Only as far as is comfortable.":
+    "ᱡᱟᱦᱟᱸᱱ ᱦᱟᱹᱵᱤᱡ ᱟᱨᱟᱢ ᱛᱮ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ, ᱚᱱᱟ ᱦᱟᱹᱵᱤᱡ ᱜᱮ᱾",
+  "Any area that worries you":
+    "ᱡᱟᱦᱟᱸ ᱡᱟᱭᱜᱟ ᱵᱟᱵᱚᱛ ᱟᱢ ᱫᱩᱥᱤᱱᱛᱟᱹ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟᱢ",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "ᱡᱩᱫᱤ ᱟᱢᱟᱜ ᱢᱚᱪᱟ ᱨᱮ ᱡᱟᱦᱟᱸ ᱜᱮ ᱡᱟᱭᱜᱟ ᱨᱮ ᱜᱷᱟᱣ, ᱫᱟᱜ, ᱜᱟᱸᱴᱷ ᱥᱮ ᱦᱟᱥᱩ ᱡᱟᱭᱜᱟ ᱢᱮᱱᱟᱜᱼᱟ, ᱥᱟᱢᱟᱝ ᱠᱷᱚᱱ ᱚᱱᱟ ᱨᱮᱭᱟᱜ ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱢᱮ᱾",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "ᱯᱷᱚᱠᱚᱥ ᱴᱷᱤᱠ ᱫᱚᱦᱚ ᱢᱮ: ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱞᱟᱦᱟ ᱨᱮ ᱥᱠᱨᱤᱱ ᱨᱮ ᱚᱱᱟ ᱡᱟᱭᱜᱟ ᱨᱮ ᱴᱤᱯᱟᱹᱣ ᱢᱮ᱾",
+  "Waiting for photos":
+    "ᱯᱷᱚᱴᱚ ᱞᱟᱹᱜᱤᱫ ᱛᱟᱹᱝᱜᱤ ᱠᱟᱱᱟ",
+  "Pending Review":
+    "ᱧᱮᱞ ᱵᱟᱠᱤ",
+  "In Review":
+    "ᱧᱮᱞ ᱠᱟᱱᱟ",
+  "New photos requested":
+    "ᱱᱟᱶᱟ ᱯᱷᱚᱴᱚ ᱠᱷᱚᱡ ᱮᱱᱟ",
+  "Reviewed":
+    "ᱧᱮᱞ ᱮᱱᱟ",
+  "Closed":
+    "ᱵᱚᱸᱫ",
+  "Follow-up Required":
+    "ᱛᱟᱭᱚᱢ ᱧᱮᱞ ᱞᱟᱹᱠᱛᱤ",
+  "Unable to Assess":
+    "ᱵᱤᱪᱟᱹᱨ ᱵᱟᱝ ᱜᱟᱱ ᱞᱮᱱᱟ",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "ᱱᱚᱶᱟ ᱯᱷᱚᱴᱚ ᱟᱹᱰᱤ ᱧᱩᱛ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ᱾ ᱡᱷᱚᱨᱠᱟ ᱥᱟᱢᱟᱝ ᱥᱮᱱ ᱢᱮ ᱥᱮ ᱢᱟᱨᱥᱟᱞ ᱡᱚᱞ ᱢᱮ, ᱚᱱᱟ ᱛᱟᱭᱚᱢ ᱟᱨᱦᱚᱸ ᱦᱟᱛᱟᱣ ᱢᱮ᱾",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "ᱱᱚᱶᱟ ᱯᱷᱚᱴᱚ ᱟᱹᱰᱤ ᱢᱟᱨᱥᱟᱞ ᱥᱮ ᱯᱷᱤᱠᱟ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ᱾ ᱯᱷᱞᱮᱥ ᱥᱮ ᱢᱟᱨᱥᱟᱞ ᱥᱚᱡᱮ ᱠᱮᱢᱮᱨᱟ ᱥᱮᱫ ᱟᱞᱚᱢ ᱫᱚᱦᱚᱭᱟ᱾",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "ᱱᱚᱶᱟ ᱯᱷᱚᱴᱚ ᱫᱷᱩᱸᱫᱷᱞᱟᱹ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ᱾ ᱯᱷᱚᱱ ᱛᱷᱤᱨ ᱛᱮ ᱥᱟᱵ ᱢᱮ, ᱯᱷᱚᱠᱚᱥ ᱞᱟᱹᱜᱤᱫ ᱥᱠᱨᱤᱱ ᱨᱮ ᱴᱤᱯᱟᱹᱣ ᱢᱮ, ᱚᱱᱟ ᱛᱟᱭᱚᱢ ᱟᱨᱦᱚᱸ ᱦᱟᱛᱟᱣ ᱢᱮ᱾",
+  "Registered":
+    "ᱧᱩᱛᱩᱢ ᱚᱞ ᱮᱱᱟ",
+  "Questionnaire Completed":
+    "ᱠᱩᱠᱞᱤ ᱢᱩᱪᱟᱹᱫ ᱮᱱᱟ",
+  "Required Consents Recorded":
+    "ᱞᱟᱹᱠᱛᱤ ᱠᱟᱹᱵᱩᱞᱤᱭᱟᱹᱛ ᱠᱚ ᱚᱞ ᱮᱱᱟ",
+  "Tutorial Skipped":
+    "ᱜᱟᱭᱤᱰ ᱵᱟᱹᱜᱤ ᱮᱱᱟ",
+  "Tutorial Completed":
+    "ᱜᱟᱭᱤᱰ ᱧᱮᱞ ᱢᱩᱪᱟᱹᱫ ᱮᱱᱟ",
+  "Five Photos Captured":
+    "ᱢᱚᱬᱮᱴᱟᱹᱝ ᱯᱷᱚᱴᱚ ᱦᱟᱛᱟᱣ ᱮᱱᱟ",
+  "Photo Upload Completed":
+    "ᱯᱷᱚᱴᱚ ᱟᱯᱞᱳᱰ ᱢᱩᱪᱟᱹᱫ ᱮᱱᱟ",
+  "Submitted for Doctor Review":
+    "ᱰᱟᱠᱴᱚᱨ ᱧᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱠᱩᱞ ᱮᱱᱟ",
+  "Doctor Review Started":
+    "ᱰᱟᱠᱴᱚᱨ ᱧᱮᱞ ᱮᱛᱦᱚᱵ ᱮᱱᱟ",
+  "Doctor Review Completed":
+    "ᱰᱟᱠᱴᱚᱨ ᱧᱮᱞ ᱢᱩᱪᱟᱹᱫ ᱮᱱᱟ",
+  "Follow-up Notification Sent":
+    "ᱛᱟᱭᱚᱢ ᱧᱮᱞ ᱠᱷᱚᱵᱚᱨ ᱠᱩᱞ ᱮᱱᱟ",
+  "Not yet":
+    "ᱱᱤᱛ ᱦᱟᱹᱵᱤᱡ ᱵᱟᱝ",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "ᱠᱮᱢᱮᱨᱟ ᱦᱩᱠᱩᱢ ᱵᱟᱝ ᱮᱢ ᱟᱠᱟᱱᱟ᱾ ᱵᱽᱨᱟᱣᱡᱟᱨ ᱥᱮᱴᱤᱝ ᱨᱮ ᱠᱮᱢᱮᱨᱟ ᱦᱩᱠᱩᱢ ᱮᱢ ᱢᱮ, ᱥᱮ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱛᱟᱦᱮᱸᱱ ᱯᱷᱚᱴᱚ ᱟᱯᱞᱳᱰ ᱢᱮ᱾",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "ᱱᱚᱶᱟ ᱯᱷᱚᱱ ᱥᱮ ᱠᱚᱢᱯᱤᱭᱩᱴᱟᱨ ᱨᱮ ᱠᱮᱢᱮᱨᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ᱾ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱛᱟᱦᱮᱸᱱ ᱯᱷᱚᱴᱚ ᱟᱯᱞᱳᱰ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾",
+  "Please choose an image file.":
+    "ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱯᱷᱚᱴᱚ ᱯᱷᱟᱭᱤᱞ ᱵᱟᱪᱷᱟᱣ ᱢᱮ᱾",
+  "That file is too large. Please choose a smaller photo.":
+    "ᱱᱚᱶᱟ ᱯᱷᱟᱭᱤᱞ ᱫᱚ ᱟᱹᱰᱤ ᱢᱟᱨᱟᱝ ᱜᱮᱭᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱦᱩᱰᱤᱧ ᱯᱷᱚᱴᱚ ᱵᱟᱪᱷᱟᱣ ᱢᱮ᱾",
+  "That photo could not be read. Please try another one.":
+    "ᱱᱚᱶᱟ ᱯᱷᱚᱴᱚ ᱵᱟᱝ ᱡᱷᱤᱡᱽ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱮᱴᱟᱜ ᱯᱷᱚᱴᱚ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱢᱮ᱾",
+  "Upload failed. Please try again.":
+    "ᱟᱯᱞᱳᱰ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱟᱨᱦᱚᱸ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱢᱮ᱾",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "ᱵᱮᱥ ᱢᱟᱨᱥᱟᱞ ᱨᱮ ᱠᱮᱢᱮᱨᱟ ᱥᱮᱫ ᱧᱮᱞ ᱢᱮ᱾ ᱦᱮᱸᱫᱮ ᱪᱚᱥᱢᱟ ᱥᱮ ᱦᱮᱞᱢᱮᱴ ᱚᱪᱚᱜ ᱢᱮ᱾",
+  "Uploading… {progress}%":
+    "ᱟᱯᱞᱳᱰ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ… {progress}%",
+  "Open camera":
+    "ᱠᱮᱢᱮᱨᱟ ᱡᱷᱤᱡᱽ ᱢᱮ",
+  "Upload a photo":
+    "ᱯᱷᱚᱴᱚ ᱟᱯᱞᱳᱰ ᱢᱮ",
+  "Starting camera…":
+    "ᱠᱮᱢᱮᱨᱟ ᱮᱦᱚᱵ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ…",
+  "Cancel":
+    "ᱵᱟᱹᱫᱽ ᱢᱮ",
+  "Use this photo":
+    "ᱱᱚᱶᱟ ᱯᱷᱚᱴᱚ ᱵᱮᱵᱷᱟᱨ ᱢᱮ",
+  "Photo saved":
+    "ᱯᱷᱚᱴᱚ ᱥᱟᱸᱪᱟᱣ ᱮᱱᱟ",
+  "Copy":
+    "ᱠᱚᱯᱤ ᱢᱮ",
+  "{what} copied to clipboard":
+    "{what} ᱠᱚᱯᱤ ᱮᱱᱟ",
+  "Could not copy automatically — select the text and copy it manually.":
+    "ᱟᱡ ᱛᱮ ᱠᱚᱯᱤ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ — ᱚᱞ ᱵᱟᱪᱷᱟᱣ ᱠᱟᱛᱮ ᱟᱢ ᱛᱮ ᱠᱚᱯᱤ ᱢᱮ᱾",
+  "Copied":
+    "ᱠᱚᱯᱤ ᱮᱱᱟ",
+  "Participant ID":
+    "ᱥᱮᱞᱮᱫᱤᱭᱟᱹ ID",
+  "Resume link":
+    "ᱞᱟᱦᱟ ᱪᱟᱞᱟᱜ ᱞᱤᱝᱠ",
+  "Register for virtual oral health screening":
+    "ᱢᱚᱪᱟ ᱨᱤᱱ ᱵᱷᱟᱨᱪᱩᱭᱟᱞ ᱡᱟᱸᱪ ᱞᱟᱹᱜᱤᱫ ᱧᱩᱛᱩᱢ ᱚᱞ ᱢᱮ",
+  "Register for free oral health screening":
+    "ᱫᱟᱢ ᱵᱟᱹᱱᱩᱜ ᱢᱚᱪᱟ ᱨᱤᱱ ᱡᱟᱸᱪ ᱞᱟᱹᱜᱤᱫ ᱧᱩᱛᱩᱢ ᱚᱞ ᱢᱮ",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "ᱧᱩᱛᱩᱢ ᱚᱞ ᱟᱨ ᱠᱷᱟᱴᱚ ᱠᱩᱠᱞᱤ ᱨᱮᱭᱟᱜ ᱛᱮᱞᱟ ᱮᱢ ᱛᱟᱭᱚᱢ, ᱯᱨᱚᱜᱨᱟᱢ ᱫᱚᱞ ᱫᱚ ᱯᱷᱚᱱ ᱥᱮ ᱵᱷᱤᱰᱤᱭᱚ ᱠᱚᱞ ᱛᱮ ᱟᱢ ᱥᱟᱶ ᱠᱚ ᱨᱚᱲᱟ᱾ ᱟᱞᱮ ᱟᱢ ᱥᱟᱶ ᱨᱚᱲ ᱫᱟᱲᱮᱭᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱯᱷᱚᱱ ᱱᱚᱢᱵᱚᱨ ᱮᱢ ᱢᱮ᱾ ᱞᱟᱛᱟᱨ ᱨᱮ ᱢᱤᱫ ᱠᱮᱢᱯ ᱮᱢ ᱵᱟᱪᱷᱟᱣ ᱠᱷᱟᱱ, ᱟᱢ ᱥᱟᱢᱟᱝ ᱥᱮᱫᱟᱜ ᱠᱮᱢᱯ ᱵᱟᱪᱷᱟᱣ ᱢᱮ, ᱡᱮᱢᱚᱱ ᱡᱟᱸᱪ ᱞᱟᱹᱠᱛᱤ ᱠᱷᱟᱱ ᱚᱱᱰᱮ ᱥᱮᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "ᱟᱢᱟᱜ ᱯᱷᱚᱴᱚ ᱠᱚ ᱧᱮᱞ ᱛᱟᱭᱚᱢ ᱰᱟᱠᱴᱚᱨ ᱫᱚ ᱯᱷᱚᱞ ᱯᱷᱚᱱ ᱠᱚᱞ ᱛᱮ ᱮ ᱞᱟᱹᱭ ᱟᱢᱟ, ᱢᱮᱥᱮᱡᱽ ᱛᱮ ᱫᱚ ᱵᱟᱝ᱾ ᱧᱩᱛᱩᱢ ᱚᱞ ᱛᱟᱭᱚᱢ ᱩᱫᱩᱜ ᱞᱟᱦᱟ ᱪᱟᱞᱟᱜ ᱞᱤᱝᱠ ᱫᱚ ᱦᱩᱥᱤᱭᱟᱹᱨ ᱛᱮ ᱫᱚᱦᱚ ᱢᱮ: ᱱᱚᱶᱟ ᱛᱮ ᱜᱮ ᱟᱢᱟᱜ ᱯᱷᱚᱴᱚ ᱴᱷᱮᱱ ᱨᱩᱣᱟᱹᱲ ᱦᱤᱡᱩᱜ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾",
+  "About one minute to register and two minutes for the questionnaire.":
+    "ᱧᱩᱛᱩᱢ ᱚᱞ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱢᱤᱱᱤᱴ ᱟᱨ ᱠᱷᱟᱴᱚ ᱠᱩᱠᱞᱤ ᱞᱟᱹᱜᱤᱫ ᱵᱟᱨ ᱢᱤᱱᱤᱴ ᱞᱮᱠᱟ ᱞᱟᱜᱟᱜᱼᱟ᱾",
+  "Already registered? Use your resume link or":
+    "ᱢᱟᱲᱟᱝ ᱨᱮ ᱧᱩᱛᱩᱢ ᱚᱞ ᱟᱠᱟᱫᱼᱟᱢ ᱥᱮ? ᱟᱢᱟᱜ ᱞᱟᱦᱟ ᱪᱟᱞᱟᱜ ᱞᱤᱝᱠ ᱡᱷᱤᱡᱽ ᱢᱮ ᱥᱮ",
+  "check your status":
+    "ᱟᱢᱟᱜ ᱦᱟᱹᱞᱚᱛ ᱧᱮᱞ ᱢᱮ",
 };
 export default d;

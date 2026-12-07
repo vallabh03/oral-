@@ -333,5 +333,271 @@ const d: Dictionary = {
     "तुसें प्रश्नावली छोड़ी ऐ। तुस इसगी बाद च अपने स्टेटस पेज थमां पूरा करी सकदे ओ, जां कैंप दा स्टाफ तुंदे कोला एह् सवाल पुच्छग।",
   "Registration complete":
     "रजिस्ट्रेशन पूरा होई गेआ",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "किरपा करियै JPEG, PNG जां WebP फोटो बरतो। iPhone पर Settings › Camera › Formats च “Most Compatible” (सब्भनें कन्नै चलने आह्ला) चुनो।",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "एह् फोटो 15 MB कोला बड्डी ऐ। कैमरे दी आम सेटिंग कन्नै फ्ही खिच्चो।",
+  "Loading your photos":
+    "तुंदियां फोटो लोड होआ करदियां न",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "तुंदा सेशन खत्म होई गेआ ऐ। अग्गें जारी रक्खने आस्तै अपना जारी रक्खने आह्ला लिंक खोह्लो, जां अपने प्रतिभागी ID ते मोबाइल नंबर कन्नै लॉग इन करो।",
+  "We could not load your photos. Check your connection and try again.":
+    "अस तुंदियां फोटो लोड नेईं करी सके। अपना कनेक्शन जांचो ते फ्ही कोशश करो।",
+  "Try again":
+    "फ्ही कोशश करो",
+  "Thank you. A doctor will review your photos.":
+    "धन्नवाद। डाक्टर तुंदियां फोटो दिक्खग।",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "फोटो कन्नै जांच एह् पक्का नेईं करी सकदी जे मूंह दी कोई बमारी नेईं ऐ। जेकर तुसेंगी छाला, गांठ, लाल जां चिट्टा दाग जां खून निकलना दो हफ्तें कोला बद्ध चिरै तगर रवै, तां किरपा करियै खुद डाक्टर कोल जाओ। साढ़े मैसेज दा इंतजार नेईं करो।",
+  "Photos you sent":
+    "तुंदियां भेजी दियां फोटो",
+  "Your photo: {view}":
+    "तुंदी फोटो: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "कोई सुआल? {clinic} कन्नै {phone} पर राबता करो।",
+  "Your progress":
+    "तुंदी तरक्की",
+  "The doctor needs clearer photos.":
+    "डाक्टर गी होर साफ फोटो चाहिदियां न।",
+  "Retake the areas marked below, then submit again.":
+    "थल्ले निशान लाए दे हिस्सें दियां फोटो फ्ही खिच्चो, फ्ही दबारा भेजो।",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "फोटो गाइड फ्ही दिक्खो (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "शुरू करने कोला पैह्लें",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "बारी थमां औने आह्ली दिनै दी लोई जां तेज रोशनी बरतो। जेकर फ्लैश कन्नै फोटो च चमक औंदी ऐ तां फ्लैश नेईं बरतो।",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "पानी कन्नै मूंह कुरला करो, ते जेकर होई सकै तां नकली दंद कड्ढी लैओ।",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "हर फोटो खिच्चने कोला पैह्लें फोन टिकाइयै पकड़ो ते फोकस आस्तै स्क्रीन पर टैप करो।",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "जित्थें तगर होई सकै, पूरा चेहरा फोटो च नेईं आवै। सिर्फ मूंह दी लोड़ ऐ।",
+  "Who is taking the photos?":
+    "फोटो कुन खिच्चा करदा ऐ?",
+  "I am (front camera)":
+    "मैं (सामने आह्ला कैमरा)",
+  "Someone is helping me (back camera, clearer)":
+    "कोई मेरी मदद करा करदा ऐ (पिच्छें आह्ला कैमरा, होर साफ)",
+  "{done} of {total}":
+    "{total} चों {done}",
+  "recommended photos added":
+    "सुझाई दियां फोटो जोड़ियां गेइयां",
+  "you can submit whenever your photos look clear":
+    "जिसले बी तुंदियां फोटो साफ लग्गन, तुस भेजी सकदे ओ",
+  "add at least one photo to submit":
+    "भेजने आस्तै घट्टो-घट्ट इक फोटो जोड़ो",
+  "Recommended":
+    "सुझाई दी",
+  "Added ✓":
+    "जोड़ी दित्ती ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "डाक्टर ने इस हिस्से दी होर साफ फोटो मंगी ऐ। किरपा करियै फ्ही खिच्चो।",
+  "Watch how (short video): {view}":
+    "किस चाल्ली खिच्चनी ऐ, दिक्खो (छोटा वीडियो): {view}",
+  "Remove":
+    "हटाओ",
+  "New photo, not yet saved: {view}":
+    "नमीं फोटो, अजें सेव नेईं होई: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "साफ लग्गा करदी ऐ। दिक्खो जे हिस्सा नजर आवा करदा ऐ, फ्ही सेव करो।",
+  "Uploading {view}":
+    "{view} अपलोड होआ करदी ऐ",
+  "Use anyway":
+    "फ्ही बी बरतो",
+  "Save photo":
+    "फोटो सेव करो",
+  "Retake":
+    "फ्ही खिच्चो",
+  "Retake photo":
+    "फोटो फ्ही खिच्चो",
+  "Take photo":
+    "फोटो खिच्चो",
+  "Choose from gallery":
+    "गैलरी चों चुनो",
+  "Submit for doctor review":
+    "डाक्टर दी समीक्षा आस्तै भेजो",
+  "Need help?":
+    "मदद चाहिदी?",
+  "Not added yet: {views}.":
+    "अजें नेईं जोड़ियां: {views}।",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "तुस फ्ही बी भेजी सकदे ओ; लोड़ होई तां डाक्टर होर फोटो मंगग। जेकर तुस कोई फोटो नेईं खिच्ची सकदे, तां “मदद चाहिदी?” चुनो।",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "असें नोट करी लेआ ऐ जे तुसेंगी मदद चाहिदी ऐ। तुस {clinic} गी {phone} पर फोन बी करी सकदे ओ। हुन तुंदे कोल जेह्ड़ियां फोटो न, ओह् भेजी सकदे ओ।",
+  "Tell us what is difficult (optional)":
+    "दस्सो के मुश्कल ऐ (मर्ज़ी मताबक)",
+  "e.g. I cannot photograph under my tongue":
+    "जि'यां, मैं अपनी जीभ दे थल्ले दी फोटो नेईं खिच्ची सकदा",
+  "Request help":
+    "मदद मंगो",
+  "Or call {clinic} at {phone}.":
+    "जां {clinic} गी {phone} पर फोन करो।",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "कदम 1: फोटो गाइड दिक्खो ({seconds} सकिंट)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "गाइड दसदी ऐ जे अपने फोन कन्नै पंज फोटो किस चाल्ली खिच्चनियां न। अपनी भाशा चुनो ते दिक्खो, जां जेकर तुसेंगी पैह्लें गै पता ऐ तां छोड़ी देओ।",
+  "Guide watched":
+    "गाइड दिक्खी लेई",
+  "Guide finished. You can start taking photos.":
+    "गाइड पूरी होई गेई। तुस फोटो खिच्चना शुरू करी सकदे ओ।",
+  "{seconds} of {total} seconds watched":
+    "{total} चों {seconds} सकिंट दिक्खे",
+  "Read the guide as text":
+    "गाइड लिखत च पढ़ो",
+  "Start taking photos":
+    "फोटो खिच्चना शुरू करो",
+  "Skip video":
+    "वीडियो छोड़ो",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "एह् गाइड सिर्फ फोटो खिच्चने दा तरीका दसदी ऐ। एह् सहमति फार्म नेईं ऐ।",
+  "Virtual screening":
+    "वर्चुअल जांच",
+  "Your mouth photos":
+    "तुंदे मूंह दियां फोटो",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "हर हिस्से दी फोटो खिच्चो जां अपलोड करो। डाक्टर इनेंगी तुंदे जवाबें कन्नै दिक्खग।",
+  "Front view":
+    "सामने थमां",
+  "Face a window or bright light.":
+    "बारी जां तेज रोशनी आह्ली बक्खी मूंह करो।",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "मूंह पूरा खोह्लो तां जे तुंदे दंद, मसूड़े ते जीभ नजर औन।",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "फोन गी मूंह दे सामने सिद्धा पकड़ो, लगभग इक हत्थ जिन्नी दूरी पर।",
+  "Left-side view":
+    "खब्बी बक्खी",
+  "Open your mouth wide.":
+    "मूंह पूरा खोह्लो।",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "साफ उंगल जां चमचे कन्नै अपनी खब्बी गल्ल बाह्र आह्ली बक्खी खिच्चो।",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "कैमरा उस बक्खी दी गल्ल दे अंदर, दंदें ते मसूड़ें पासै करो।",
+  "Right-side view":
+    "सज्जी बक्खी",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "साफ उंगल जां चमचे कन्नै अपनी सज्जी गल्ल बाह्र आह्ली बक्खी खिच्चो।",
+  "Upper mouth view":
+    "मूंह दा उप्परला हिस्सा",
+  "Tilt your head back and open wide.":
+    "सिर पिच्छें गी झुकाओ ते मूंह पूरा खोह्लो।",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "कैमरा उप्पर गी करो तां जे मूंह दी छत (तालू) ते उप्परले मसूड़े नजर औन।",
+  "A helper makes this easier.":
+    "कोई मददगार होऐ तां एह् सौखा होंदा ऐ।",
+  "Lower mouth view":
+    "मूंह दा थल्लड़ा हिस्सा",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "मूंह खोह्लो ते जीभ दी नोक चुक्कियै मूंह दी छत (तालू) कन्नै लाओ।",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "कैमरा थल्ले गी करो तां जे जीभ दे थल्ले, मूंह दा थल्लड़ा हिस्सा ते थल्लड़े मसूड़े नजर औन।",
+  "Only as far as is comfortable.":
+    "सिर्फ जित्थें तगर आराम कन्नै होई सकै।",
+  "Any area that worries you":
+    "कोई बी हिस्सा जिसदी तुसेंगी फिकर ऐ",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "जेकर तुंदे मूंह च कुतै बी छाला, दाग, गांठ जां जख्म ऐ, तां उसदी नेड़े थमां फोटो खिच्चो।",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "फोकस बनाई रक्खो: फोटो खिच्चने कोला पैह्लें स्क्रीन पर उस हिस्से उप्पर टैप करो।",
+  "Waiting for photos":
+    "फोटो दा इंतजार",
+  "Pending Review":
+    "समीक्षा बाकी",
+  "In Review":
+    "समीक्षा होआ करदी ऐ",
+  "New photos requested":
+    "नमीं फोटो मंगियां गेइयां",
+  "Reviewed":
+    "समीक्षा होई गेई",
+  "Closed":
+    "बंद",
+  "Follow-up Required":
+    "अग्गें जांच ज़रूरी",
+  "Unable to Assess":
+    "जांच नेईं होई सकी",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "एह् फोटो बड़ी न्हेरी ऐ। बारी कोल जाओ जां बत्ती जगाओ, फ्ही दबारा खिच्चो।",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "एह् फोटो बड़ी चमकीली जां फिक्की ऐ। फ्लैश जां रोशनी सिद्धी कैमरे पासै नेईं करो।",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "एह् फोटो धुंधली ऐ। फोन टिकाइयै पकड़ो, फोकस आस्तै स्क्रीन पर टैप करो, फ्ही दबारा खिच्चो।",
+  "Registered":
+    "रजिस्टर होई गेआ",
+  "Questionnaire Completed":
+    "प्रश्नावली पूरी",
+  "Required Consents Recorded":
+    "ज़रूरी सहमतियां दर्ज",
+  "Tutorial Skipped":
+    "गाइड छोड़ी दित्ती",
+  "Tutorial Completed":
+    "गाइड पूरी दिक्खी",
+  "Five Photos Captured":
+    "पंज फोटो खिच्चियां गेइयां",
+  "Photo Upload Completed":
+    "फोटो अपलोड पूरा",
+  "Submitted for Doctor Review":
+    "डाक्टर दी समीक्षा आस्तै भेजेआ गेआ",
+  "Doctor Review Started":
+    "डाक्टर दी समीक्षा शुरू",
+  "Doctor Review Completed":
+    "डाक्टर दी समीक्षा पूरी",
+  "Follow-up Notification Sent":
+    "अग्गें जांच दा संदेश भेजेआ गेआ",
+  "Not yet":
+    "अजें नेईं",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "कैमरे दी इजाजत नेईं दित्ती गेई। ब्राउज़र दी सेटिंग च कैमरे दी इजाजत देओ, जां पैह्लें शा रक्खी दी फोटो अपलोड करो।",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "इस डिवाइस पर कैमरा नेईं ऐ। तुस पैह्लें शा रक्खी दी फोटो अपलोड करी सकदे ओ।",
+  "Please choose an image file.":
+    "कृपा करियै फोटो आह्ली फाइल चुनो।",
+  "That file is too large. Please choose a smaller photo.":
+    "एह् फाइल बड़ी बड्डी ऐ। कृपा करियै छोटी फोटो चुनो।",
+  "That photo could not be read. Please try another one.":
+    "एह् फोटो खुल्ली नेईं सकी। कृपा करियै कोई होर फोटो चुनो।",
+  "Upload failed. Please try again.":
+    "अपलोड नेईं होई सकी। कृपा करियै फ्ही कोशश करो।",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "चंगी लोई च कैमरे आह्ली बक्खी दिक्खो। काला चश्मा जां हेलमेट तुआरो।",
+  "Uploading… {progress}%":
+    "अपलोड होआ करदी ऐ… {progress}%",
+  "Open camera":
+    "कैमरा खोल्लो",
+  "Upload a photo":
+    "फोटो अपलोड करो",
+  "Starting camera…":
+    "कैमरा खुल्ला करदा ऐ…",
+  "Cancel":
+    "रद्द करो",
+  "Use this photo":
+    "एह् फोटो बरतो",
+  "Photo saved":
+    "फोटो सांभी लेई गेई",
+  "Copy":
+    "कापी करो",
+  "{what} copied to clipboard":
+    "{what} दी कापी होई गेई",
+  "Could not copy automatically — select the text and copy it manually.":
+    "आपूं कापी नेईं होई सकी — लिखत चुनियै आपूं कापी करो।",
+  "Copied":
+    "कापी होई गेई",
+  "Participant ID":
+    "प्रतिभागी ID",
+  "Resume link":
+    "जारी रक्खने आह्ला लिंक",
+  "Register for virtual oral health screening":
+    "मूंह दी सेहत दी वर्चुअल जांच आस्तै रजिस्टर करो",
+  "Register for free oral health screening":
+    "मूंह दी सेहत दी मुफ्त जांच आस्तै रजिस्टर करो",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "रजिस्टर करने ते प्रश्नावली दे जवाब देने परैंत, प्रोग्राम दी टीम तुंदे कन्नै फोन जां वीडियो कॉल पर गल्ल करग। किरपा करियै फोन नंबर देओ तां जे अस तुंदे कन्नै गल्ल करी सकचै। जेकर तुस हेठ कोई कैंप चुनदे ओ, तां अपने सारें शा लागे आह्ला कैंप चुनो, तां जे जांच दी लोड़ होऐ तां तुस उत्थें जाई सको।",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "तुंदियां फोटो दिक्खियै डाक्टर नतीजा मैसेज कन्नै नेईं, फोन कॉल पर दस्सग। रजिस्टर करने परैंत जेहड़ा जारी रक्खने आह्ला लिंक दस्सेआ जाग, उसगी संभाली रक्खो: उस्सै कन्नै तुस अपनी फोटो तगर परतोई सकदे ओ।",
+  "About one minute to register and two minutes for the questionnaire.":
+    "रजिस्टर करने च तकरीबन इक मिंट ते प्रश्नावली च दो मिंट लगदे न।",
+  "Already registered? Use your resume link or":
+    "पैह्लें गै रजिस्टर कीते दा ऐ? अपना जारी रक्खने आह्ला लिंक खोह्लो जां",
+  "check your status":
+    "अपनी स्थिति दिक्खो",
 };
 export default d;

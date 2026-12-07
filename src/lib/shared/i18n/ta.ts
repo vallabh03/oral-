@@ -333,5 +333,271 @@ const d: Dictionary = {
     "நீங்கள் கேள்வித்தாளைத் தவிர்த்துவிட்டீர்கள். பின்னர் உங்கள் நிலை பக்கத்திலிருந்து அதை முடிக்கலாம், அல்லது முகாம் பணியாளர்கள் உங்களிடம் கேள்விகளைக் கேட்பார்கள்.",
   "Registration complete":
     "பதிவு முடிந்தது",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "JPEG, PNG அல்லது WebP புகைப்படத்தைப் பயன்படுத்தவும். iPhone-இல், Settings › Camera › Formats என்பதில் “Most Compatible” (மிகவும் பொருந்தக்கூடியது) என்பதைத் தேர்ந்தெடுக்கவும்.",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "இந்தப் புகைப்படம் 15 MB-க்கு மேல் பெரியதாக உள்ளது. சாதாரண கேமரா அமைப்பில் மீண்டும் எடுக்கவும்.",
+  "Loading your photos":
+    "உங்கள் புகைப்படங்கள் ஏற்றப்படுகின்றன",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "உங்கள் அமர்வு முடிந்துவிட்டது. தொடர, உங்கள் மீண்டும் தொடரும் இணைப்பைத் திறக்கவும், அல்லது உங்கள் பங்கேற்பாளர் ID மற்றும் மொபைல் எண்ணுடன் உள்நுழையவும்.",
+  "We could not load your photos. Check your connection and try again.":
+    "உங்கள் புகைப்படங்களை ஏற்ற முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+  "Try again":
+    "மீண்டும் முயற்சிக்கவும்",
+  "Thank you. A doctor will review your photos.":
+    "நன்றி. ஒரு மருத்துவர் உங்கள் புகைப்படங்களைப் பார்த்து மதிப்பாய்வு செய்வார்.",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "புகைப்படப் பரிசோதனையால் வாய் நோய் இல்லை என்று உறுதியாகச் சொல்ல முடியாது. இரண்டு வாரங்களுக்கு மேல் நீடிக்கும் புண், கட்டி, சிவப்பு அல்லது வெள்ளைத் திட்டு அல்லது இரத்தப்போக்கு இருந்தால், தயவுசெய்து நேரில் மருத்துவரைப் பாருங்கள். எங்கள் செய்திக்காகக் காத்திருக்க வேண்டாம்.",
+  "Photos you sent":
+    "நீங்கள் அனுப்பிய புகைப்படங்கள்",
+  "Your photo: {view}":
+    "உங்கள் புகைப்படம்: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "கேள்விகள் உள்ளதா? {clinic}-ஐ {phone} என்ற எண்ணில் தொடர்புகொள்ளவும்.",
+  "Your progress":
+    "உங்கள் முன்னேற்றம்",
+  "The doctor needs clearer photos.":
+    "மருத்துவருக்கு இன்னும் தெளிவான புகைப்படங்கள் தேவை.",
+  "Retake the areas marked below, then submit again.":
+    "கீழே குறிக்கப்பட்ட பகுதிகளை மீண்டும் புகைப்படம் எடுத்து, பிறகு மீண்டும் சமர்ப்பிக்கவும்.",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "புகைப்பட வழிகாட்டியை மீண்டும் பாருங்கள் (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "தொடங்கும் முன்",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "ஜன்னல் வழியாக வரும் பகல் வெளிச்சம் அல்லது பிரகாசமான விளக்கைப் பயன்படுத்தவும். ஃபிளாஷ் புகைப்படத்தைப் பளபளப்பாக்கினால் அதைத் தவிர்க்கவும்.",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "தண்ணீரால் வாயைக் கொப்பளிக்கவும்; முடிந்தால் செயற்கைப் பற்களை (பல் செட்) கழற்றவும்.",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "ஒவ்வொரு புகைப்படமும் எடுக்கும் முன், போனை அசையாமல் பிடித்து, ஃபோகஸ் செய்ய திரையைத் தொடவும்.",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "முடிந்தவரை முழு முகமும் புகைப்படத்தில் வராமல் பார்த்துக்கொள்ளுங்கள். வாய் மட்டுமே தேவை.",
+  "Who is taking the photos?":
+    "புகைப்படங்களை யார் எடுக்கிறார்கள்?",
+  "I am (front camera)":
+    "நானே (முன் கேமரா)",
+  "Someone is helping me (back camera, clearer)":
+    "ஒருவர் எனக்கு உதவுகிறார் (பின் கேமரா, தெளிவாக இருக்கும்)",
+  "{done} of {total}":
+    "{done} / {total}",
+  "recommended photos added":
+    "பரிந்துரைக்கப்பட்ட புகைப்படங்கள் சேர்க்கப்பட்டன",
+  "you can submit whenever your photos look clear":
+    "உங்கள் புகைப்படங்கள் தெளிவாகத் தெரிந்தால் எப்போது வேண்டுமானாலும் சமர்ப்பிக்கலாம்",
+  "add at least one photo to submit":
+    "சமர்ப்பிக்க குறைந்தது ஒரு புகைப்படத்தையாவது சேர்க்கவும்",
+  "Recommended":
+    "பரிந்துரைக்கப்பட்டது",
+  "Added ✓":
+    "சேர்க்கப்பட்டது ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "இந்தப் பகுதியின் தெளிவான புகைப்படத்தை மருத்துவர் கேட்டுள்ளார். தயவுசெய்து மீண்டும் எடுக்கவும்.",
+  "Watch how (short video): {view}":
+    "எப்படி எடுப்பது என்று பாருங்கள் (சிறு வீடியோ): {view}",
+  "Remove":
+    "நீக்கு",
+  "New photo, not yet saved: {view}":
+    "புதிய புகைப்படம், இன்னும் சேமிக்கப்படவில்லை: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "தெளிவாக உள்ளது. அந்தப் பகுதி தெரிகிறதா என்று பார்த்து, பின்னர் சேமிக்கவும்.",
+  "Uploading {view}":
+    "{view} பதிவேற்றப்படுகிறது",
+  "Use anyway":
+    "இதையே பயன்படுத்து",
+  "Save photo":
+    "புகைப்படத்தைச் சேமி",
+  "Retake":
+    "மீண்டும் எடு",
+  "Retake photo":
+    "புகைப்படத்தை மீண்டும் எடு",
+  "Take photo":
+    "புகைப்படம் எடு",
+  "Choose from gallery":
+    "கேலரியிலிருந்து தேர்ந்தெடு",
+  "Submit for doctor review":
+    "மருத்துவர் மதிப்பாய்வுக்குச் சமர்ப்பி",
+  "Need help?":
+    "உதவி வேண்டுமா?",
+  "Not added yet: {views}.":
+    "இன்னும் சேர்க்கப்படவில்லை: {views}.",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "நீங்கள் இப்போதும் சமர்ப்பிக்கலாம்; தேவைப்பட்டால் மருத்துவர் கூடுதல் புகைப்படங்களைக் கேட்பார். ஏதாவது ஒன்றை எடுக்க முடியாவிட்டால், “உதவி வேண்டுமா?” என்பதைத் தேர்ந்தெடுக்கவும்.",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "உங்களுக்கு உதவி தேவை என்பதைக் குறித்துக்கொண்டோம். நீங்கள் {clinic}-ஐ {phone} என்ற எண்ணிலும் அழைக்கலாம். உங்களிடம் உள்ள புகைப்படங்களை இப்போது சமர்ப்பிக்கலாம்.",
+  "Tell us what is difficult (optional)":
+    "எது கடினமாக உள்ளது என்று எங்களிடம் சொல்லுங்கள் (விருப்பத்தேர்வு)",
+  "e.g. I cannot photograph under my tongue":
+    "எ.கா. என் நாக்கின் அடியில் புகைப்படம் எடுக்க முடியவில்லை",
+  "Request help":
+    "உதவி கேள்",
+  "Or call {clinic} at {phone}.":
+    "அல்லது {clinic}-ஐ {phone} என்ற எண்ணில் அழைக்கவும்.",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "படி 1: புகைப்பட வழிகாட்டியைப் பாருங்கள் ({seconds} விநாடிகள்)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "உங்கள் சொந்த போனில் ஐந்து புகைப்படங்களை எப்படி எடுப்பது என்று இந்த வழிகாட்டி காட்டுகிறது. உங்கள் மொழியைத் தேர்ந்தெடுத்துப் பாருங்கள்; ஏற்கனவே தெரிந்தால் இதைத் தவிர்க்கலாம்.",
+  "Guide watched":
+    "வழிகாட்டி பார்க்கப்பட்டது",
+  "Guide finished. You can start taking photos.":
+    "வழிகாட்டி முடிந்தது. நீங்கள் புகைப்படங்கள் எடுக்கத் தொடங்கலாம்.",
+  "{seconds} of {total} seconds watched":
+    "{total} விநாடிகளில் {seconds} விநாடிகள் பார்க்கப்பட்டது",
+  "Read the guide as text":
+    "வழிகாட்டியை எழுத்து வடிவில் படிக்கவும்",
+  "Start taking photos":
+    "புகைப்படங்கள் எடுக்கத் தொடங்கு",
+  "Skip video":
+    "வீடியோவைத் தவிர்",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "இந்த வழிகாட்டி புகைப்படங்களை எப்படி எடுப்பது என்பதை மட்டுமே காட்டுகிறது. இது ஒப்புதல் படிவம் அல்ல.",
+  "Virtual screening":
+    "ஆன்லைன் பரிசோதனை",
+  "Your mouth photos":
+    "உங்கள் வாய்ப் புகைப்படங்கள்",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "ஒவ்வொரு பகுதியையும் புகைப்படம் எடுக்கவும் அல்லது பதிவேற்றவும். ஒரு மருத்துவர் உங்கள் பதில்களுடன் சேர்த்து அவற்றை மதிப்பாய்வு செய்வார்.",
+  "Front view":
+    "முன் பக்கக் காட்சி",
+  "Face a window or bright light.":
+    "ஜன்னல் அல்லது பிரகாசமான விளக்கை நோக்கி இருங்கள்.",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "பற்கள், ஈறுகள், நாக்கு தெரியும்படி வாயை அகலமாகத் திறக்கவும்.",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "போனை வாய்க்கு நேர் எதிரே, சுமார் ஒரு சாண் தூரத்தில் பிடிக்கவும்.",
+  "Left-side view":
+    "இடது பக்கக் காட்சி",
+  "Open your mouth wide.":
+    "வாயை அகலமாகத் திறக்கவும்.",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "சுத்தமான விரல் அல்லது கரண்டியால் உங்கள் இடது கன்னத்தை வெளிப்புறமாக இழுக்கவும்.",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "அந்தப் பக்கத்தில் உள்ள கன்னத்தின் உட்பகுதி, பற்கள், ஈறுகளை நோக்கி கேமராவைக் காட்டவும்.",
+  "Right-side view":
+    "வலது பக்கக் காட்சி",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "சுத்தமான விரல் அல்லது கரண்டியால் உங்கள் வலது கன்னத்தை வெளிப்புறமாக இழுக்கவும்.",
+  "Upper mouth view":
+    "மேல் வாய்க் காட்சி",
+  "Tilt your head back and open wide.":
+    "தலையைப் பின்னால் சாய்த்து, வாயை அகலமாகத் திறக்கவும்.",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "வாயின் மேற்பகுதி (அண்ணம்) மற்றும் மேல் ஈறுகள் தெரியும்படி கேமராவை மேல்நோக்கிக் காட்டவும்.",
+  "A helper makes this easier.":
+    "ஒருவர் உதவினால் இது எளிதாக இருக்கும்.",
+  "Lower mouth view":
+    "கீழ் வாய்க் காட்சி",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "வாயைத் திறந்து, நாக்கின் நுனியை வாயின் மேற்பகுதிக்கு (அண்ணத்துக்கு) உயர்த்தவும்.",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "நாக்கின் அடிப்பகுதி, வாயின் கீழ்த்தளம் மற்றும் கீழ் ஈறுகள் தெரியும்படி கேமராவைக் கீழ்நோக்கிக் காட்டவும்.",
+  "Only as far as is comfortable.":
+    "சிரமம் இல்லாத அளவுக்கு மட்டும்.",
+  "Any area that worries you":
+    "உங்களுக்குக் கவலை தரும் எந்தப் பகுதியும்",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "உங்கள் வாயில் எங்காவது புண், திட்டு, கட்டி அல்லது வலி உள்ள இடம் இருந்தால், அதை அருகில் வைத்துப் புகைப்படம் எடுக்கவும்.",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "தெளிவாக இருக்க: புகைப்படம் எடுக்கும் முன், திரையில் அந்தப் பகுதியின் மீது தொடவும்.",
+  "Waiting for photos":
+    "புகைப்படங்களுக்காகக் காத்திருக்கிறது",
+  "Pending Review":
+    "மதிப்பாய்வுக்குக் காத்திருக்கிறது",
+  "In Review":
+    "மதிப்பாய்வில் உள்ளது",
+  "New photos requested":
+    "புதிய புகைப்படங்கள் கேட்கப்பட்டுள்ளன",
+  "Reviewed":
+    "மதிப்பாய்வு செய்யப்பட்டது",
+  "Closed":
+    "முடிக்கப்பட்டது",
+  "Follow-up Required":
+    "தொடர் கவனிப்பு தேவை",
+  "Unable to Assess":
+    "மதிப்பிட முடியவில்லை",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "இந்தப் புகைப்படம் மிகவும் இருட்டாக உள்ளது. ஜன்னல் அருகே செல்லுங்கள் அல்லது விளக்கைப் போடுங்கள், பின்னர் மீண்டும் எடுக்கவும்.",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "இந்தப் புகைப்படம் மிகவும் வெளிச்சமாக அல்லது வெளுத்துத் தெரிகிறது. ஃபிளாஷ் அல்லது விளக்கு நேராக கேமராவை நோக்கி இருப்பதைத் தவிர்க்கவும்.",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "இந்தப் புகைப்படம் மங்கலாக உள்ளது. போனை அசையாமல் பிடித்து, ஃபோகஸ் செய்ய திரையைத் தொட்டு, மீண்டும் எடுக்கவும்.",
+  "Registered":
+    "பதிவு செய்யப்பட்டது",
+  "Questionnaire Completed":
+    "கேள்வித்தாள் முடிந்தது",
+  "Required Consents Recorded":
+    "தேவையான ஒப்புதல்கள் பதிவு செய்யப்பட்டன",
+  "Tutorial Skipped":
+    "வழிகாட்டி தவிர்க்கப்பட்டது",
+  "Tutorial Completed":
+    "வழிகாட்டி முடிக்கப்பட்டது",
+  "Five Photos Captured":
+    "ஐந்து புகைப்படங்கள் எடுக்கப்பட்டன",
+  "Photo Upload Completed":
+    "புகைப்படப் பதிவேற்றம் முடிந்தது",
+  "Submitted for Doctor Review":
+    "மருத்துவர் மதிப்பாய்வுக்குச் சமர்ப்பிக்கப்பட்டது",
+  "Doctor Review Started":
+    "மருத்துவர் மதிப்பாய்வு தொடங்கியது",
+  "Doctor Review Completed":
+    "மருத்துவர் மதிப்பாய்வு முடிந்தது",
+  "Follow-up Notification Sent":
+    "தொடர் கவனிப்பு அறிவிப்பு அனுப்பப்பட்டது",
+  "Not yet":
+    "இன்னும் இல்லை",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "கேமராவுக்கு அனுமதி மறுக்கப்பட்டது. உலாவி அமைப்புகளில் கேமராவுக்கு அனுமதி கொடுங்கள், அல்லது ஏற்கனவே உள்ள புகைப்படத்தைப் பதிவேற்றுங்கள்.",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "இந்தச் சாதனத்தில் கேமரா இல்லை. ஏற்கனவே உள்ள புகைப்படத்தைப் பதிவேற்றலாம்.",
+  "Please choose an image file.":
+    "ஒரு புகைப்படக் கோப்பைத் தேர்ந்தெடுக்கவும்.",
+  "That file is too large. Please choose a smaller photo.":
+    "இந்தக் கோப்பு மிகப் பெரியது. சிறிய புகைப்படத்தைத் தேர்ந்தெடுக்கவும்.",
+  "That photo could not be read. Please try another one.":
+    "இந்தப் புகைப்படத்தைத் திறக்க முடியவில்லை. வேறு புகைப்படத்தைத் தேர்ந்தெடுக்கவும்.",
+  "Upload failed. Please try again.":
+    "பதிவேற்றம் தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்.",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "நல்ல வெளிச்சத்தில் கேமராவைப் பாருங்கள். கருப்புக் கண்ணாடி அல்லது ஹெல்மெட்டைக் கழற்றுங்கள்.",
+  "Uploading… {progress}%":
+    "பதிவேற்றப்படுகிறது… {progress}%",
+  "Open camera":
+    "கேமராவைத் திற",
+  "Upload a photo":
+    "புகைப்படத்தைப் பதிவேற்று",
+  "Starting camera…":
+    "கேமரா தொடங்குகிறது…",
+  "Cancel":
+    "ரத்து செய்",
+  "Use this photo":
+    "இந்தப் புகைப்படத்தைப் பயன்படுத்து",
+  "Photo saved":
+    "புகைப்படம் சேமிக்கப்பட்டது",
+  "Copy":
+    "நகலெடு",
+  "{what} copied to clipboard":
+    "{what} நகலெடுக்கப்பட்டது",
+  "Could not copy automatically — select the text and copy it manually.":
+    "தானாக நகலெடுக்க முடியவில்லை — எழுத்தைத் தேர்ந்தெடுத்து நீங்களே நகலெடுக்கவும்.",
+  "Copied":
+    "நகலெடுக்கப்பட்டது",
+  "Participant ID":
+    "பங்கேற்பாளர் ID",
+  "Resume link":
+    "மீண்டும் தொடரும் இணைப்பு",
+  "Register for virtual oral health screening":
+    "வாய் நலத்துக்கான ஆன்லைன் பரிசோதனைக்குப் பதிவு செய்யுங்கள்",
+  "Register for free oral health screening":
+    "இலவச வாய் நலப் பரிசோதனைக்குப் பதிவு செய்யுங்கள்",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "நீங்கள் பதிவு செய்து கேள்வித்தாளுக்குப் பதில் சொன்ன பிறகு, திட்டக் குழுவினர் உங்களைத் தொலைபேசி அல்லது வீடியோ அழைப்பில் தொடர்புகொள்வார்கள். உங்களிடம் பேச, தயவுசெய்து ஒரு தொலைபேசி எண்ணைக் கொடுங்கள். கீழே ஒரு முகாமைத் தேர்ந்தெடுத்தால், பரிசோதனை தேவைப்பட்டால் போக வசதியாக உங்களுக்கு அருகிலுள்ள முகாமைத் தேர்ந்தெடுங்கள்.",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "உங்கள் புகைப்படங்களைப் பார்த்த பிறகு, மருத்துவர் முடிவை மெசேஜ் மூலம் அல்ல, தொலைபேசி அழைப்பில் சொல்வார். பதிவு செய்த பிறகு காட்டப்படும் மீண்டும் தொடரும் இணைப்பைப் பத்திரமாக வைத்திருங்கள்: அதன் மூலம்தான் உங்கள் புகைப்படங்களுக்குத் திரும்ப வர முடியும்.",
+  "About one minute to register and two minutes for the questionnaire.":
+    "பதிவு செய்ய சுமார் ஒரு நிமிடம், கேள்வித்தாளுக்கு இரண்டு நிமிடம் ஆகும்.",
+  "Already registered? Use your resume link or":
+    "ஏற்கெனவே பதிவு செய்துவிட்டீர்களா? உங்கள் மீண்டும் தொடரும் இணைப்பைத் திறக்கவும் அல்லது",
+  "check your status":
+    "உங்கள் நிலையைப் பார்க்கவும்",
 };
 export default d;

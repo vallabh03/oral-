@@ -333,5 +333,271 @@ const d: Dictionary = {
     "మీరు ప్రశ్నావళిని దాటవేశారు. మీ స్థితి పేజీ నుండి తర్వాత పూర్తి చేయవచ్చు, లేదా శిబిరం సిబ్బంది మిమ్మల్ని ఆ ప్రశ్నలు అడుగుతారు.",
   "Registration complete":
     "నమోదు పూర్తయింది",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "దయచేసి JPEG, PNG లేదా WebP ఫోటో వాడండి. iPhone‌లో Settings › Camera › Formats ను “Most Compatible” (అన్నింటికీ సరిపోయేది) గా పెట్టండి.",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "ఈ ఫోటో 15 MB కంటే పెద్దది. సాధారణ కెమెరా సెట్టింగ్‌తో మళ్లీ తీయండి.",
+  "Loading your photos":
+    "మీ ఫోటోలు లోడ్ అవుతున్నాయి",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "మీ సెషన్ ముగిసింది. కొనసాగడానికి మీ కొనసాగింపు లింక్ తెరవండి, లేదా మీ పాల్గొనేవారి ID మరియు మొబైల్ నంబర్‌తో లాగిన్ అవ్వండి.",
+  "We could not load your photos. Check your connection and try again.":
+    "మీ ఫోటోలను లోడ్ చేయలేకపోయాము. మీ ఇంటర్నెట్ కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి.",
+  "Try again":
+    "మళ్లీ ప్రయత్నించండి",
+  "Thank you. A doctor will review your photos.":
+    "ధన్యవాదాలు. డాక్టర్ మీ ఫోటోలను పరిశీలిస్తారు.",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "ఫోటోల పరీక్ష నోటి వ్యాధి లేదని నిర్ధారించలేదు. మీకు రెండు వారాలకు మించి ఉన్న పుండు, గడ్డ, ఎరుపు లేదా తెలుపు మచ్చ లేదా రక్తస్రావం ఉంటే, దయచేసి నేరుగా డాక్టర్‌ను కలవండి. మా సందేశం కోసం వేచి ఉండకండి.",
+  "Photos you sent":
+    "మీరు పంపిన ఫోటోలు",
+  "Your photo: {view}":
+    "మీ ఫోటో: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "సందేహాలు ఉన్నాయా? {clinic} ని {phone} నంబర్‌లో సంప్రదించండి.",
+  "Your progress":
+    "మీ స్థితి",
+  "The doctor needs clearer photos.":
+    "డాక్టర్‌కు మరింత స్పష్టమైన ఫోటోలు కావాలి.",
+  "Retake the areas marked below, then submit again.":
+    "కింద గుర్తు పెట్టిన భాగాల ఫోటోలు మళ్లీ తీసి, మళ్లీ పంపండి.",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "ఫోటో గైడ్ మళ్లీ చూడండి (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "మొదలుపెట్టే ముందు",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "కిటికీ దగ్గర పగటి వెలుగు లేదా బాగా వెలుతురు ఉన్న లైట్ వాడండి. ఫ్లాష్ వల్ల ఫోటో మెరుస్తుంటే ఫ్లాష్ వాడకండి.",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "నీటితో నోరు పుక్కిలించండి, వీలైతే కట్టుడు పళ్లు తీసేయండి.",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "ఫోన్‌ను కదలకుండా పట్టుకోండి, ప్రతి ఫోటో తీసే ముందు స్క్రీన్‌పై తాకి ఫోకస్ చేయండి.",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "వీలైనంత వరకు మొత్తం ముఖం ఫోటోలో రాకుండా చూడండి. నోరు మాత్రమే కావాలి.",
+  "Who is taking the photos?":
+    "ఫోటోలు ఎవరు తీస్తున్నారు?",
+  "I am (front camera)":
+    "నేనే (ముందు కెమెరా)",
+  "Someone is helping me (back camera, clearer)":
+    "ఎవరో నాకు సహాయం చేస్తున్నారు (వెనుక కెమెరా, మరింత స్పష్టం)",
+  "{done} of {total}":
+    "{total} లో {done}",
+  "recommended photos added":
+    "సూచించిన ఫోటోలు జోడించబడ్డాయి",
+  "you can submit whenever your photos look clear":
+    "మీ ఫోటోలు స్పష్టంగా ఉన్నప్పుడు ఎప్పుడైనా పంపవచ్చు",
+  "add at least one photo to submit":
+    "పంపడానికి కనీసం ఒక ఫోటో జోడించండి",
+  "Recommended":
+    "సూచించినది",
+  "Added ✓":
+    "జోడించబడింది ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "డాక్టర్ ఈ భాగం మరింత స్పష్టమైన ఫోటో అడిగారు. దయచేసి మళ్లీ తీయండి.",
+  "Watch how (short video): {view}":
+    "ఎలా తీయాలో చూడండి (చిన్న వీడియో): {view}",
+  "Remove":
+    "తీసేయండి",
+  "New photo, not yet saved: {view}":
+    "కొత్త ఫోటో, ఇంకా సేవ్ కాలేదు: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "స్పష్టంగా ఉంది. ఆ భాగం కనిపిస్తోందో చూసి, సేవ్ చేయండి.",
+  "Uploading {view}":
+    "{view} అప్‌లోడ్ అవుతోంది",
+  "Use anyway":
+    "అయినా వాడండి",
+  "Save photo":
+    "ఫోటో సేవ్ చేయండి",
+  "Retake":
+    "మళ్లీ తీయండి",
+  "Retake photo":
+    "ఫోటో మళ్లీ తీయండి",
+  "Take photo":
+    "ఫోటో తీయండి",
+  "Choose from gallery":
+    "గ్యాలరీ నుండి ఎంచుకోండి",
+  "Submit for doctor review":
+    "డాక్టర్ పరిశీలనకు పంపండి",
+  "Need help?":
+    "సహాయం కావాలా?",
+  "Not added yet: {views}.":
+    "ఇంకా జోడించనివి: {views}.",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "మీరు ఇప్పుడే పంపవచ్చు; అవసరమైతే డాక్టర్ మరిన్ని ఫోటోలు అడుగుతారు. ఏదైనా ఫోటో తీయలేకపోతే, “సహాయం కావాలా?” ఎంచుకోండి.",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "మీకు సహాయం కావాలని నమోదు చేసుకున్నాము. మీరు {clinic} కి {phone} నంబర్‌లో కాల్ కూడా చేయవచ్చు. ఇప్పుడు మీ దగ్గర ఉన్న ఫోటోలను పంపవచ్చు.",
+  "Tell us what is difficult (optional)":
+    "ఏది కష్టంగా ఉందో చెప్పండి (ఐచ్ఛికం)",
+  "e.g. I cannot photograph under my tongue":
+    "ఉదా. నా నాలుక కింద ఫోటో తీయలేకపోతున్నాను",
+  "Request help":
+    "సహాయం అడగండి",
+  "Or call {clinic} at {phone}.":
+    "లేదా {clinic} కి {phone} నంబర్‌లో కాల్ చేయండి.",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "దశ 1: ఫోటో గైడ్ చూడండి ({seconds} సెకన్లు)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "మీ సొంత ఫోన్‌తో ఐదు ఫోటోలు ఎలా తీయాలో ఈ గైడ్ చూపిస్తుంది. మీ భాష ఎంచుకుని చూడండి, లేదా మీకు ఇప్పటికే తెలిస్తే దాటవేయండి.",
+  "Guide watched":
+    "గైడ్ చూశారు",
+  "Guide finished. You can start taking photos.":
+    "గైడ్ పూర్తయింది. మీరు ఫోటోలు తీయడం మొదలుపెట్టవచ్చు.",
+  "{seconds} of {total} seconds watched":
+    "{total} సెకన్లలో {seconds} సెకన్లు చూశారు",
+  "Read the guide as text":
+    "గైడ్‌ను అక్షరాలలో చదవండి",
+  "Start taking photos":
+    "ఫోటోలు తీయడం మొదలుపెట్టండి",
+  "Skip video":
+    "వీడియో దాటవేయండి",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "ఈ గైడ్ ఫోటోలు ఎలా తీయాలో మాత్రమే చూపిస్తుంది. ఇది సమ్మతి పత్రం కాదు.",
+  "Virtual screening":
+    "వర్చువల్ పరీక్ష",
+  "Your mouth photos":
+    "మీ నోటి ఫోటోలు",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "ప్రతి భాగం ఫోటో తీయండి లేదా అప్‌లోడ్ చేయండి. డాక్టర్ వాటిని మీ సమాధానాలతో కలిపి పరిశీలిస్తారు.",
+  "Front view":
+    "ముందు భాగం",
+  "Face a window or bright light.":
+    "కిటికీ లేదా బాగా వెలుతురు వైపు తిరగండి.",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "మీ పళ్లు, చిగుళ్లు, నాలుక కనిపించేలా నోరు పెద్దగా తెరవండి.",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "ఫోన్‌ను మీ నోటికి ఎదురుగా, సుమారు ఒక చేతి పొడవు దూరంలో, నిటారుగా పట్టుకోండి.",
+  "Left-side view":
+    "ఎడమ వైపు",
+  "Open your mouth wide.":
+    "నోరు పెద్దగా తెరవండి.",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "శుభ్రమైన వేలు లేదా చెంచాతో మీ ఎడమ చెంపను బయటికి లాగండి.",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "ఆ వైపు చెంప లోపలి భాగం, పళ్లు, చిగుళ్ల వైపు కెమెరా పెట్టండి.",
+  "Right-side view":
+    "కుడి వైపు",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "శుభ్రమైన వేలు లేదా చెంచాతో మీ కుడి చెంపను బయటికి లాగండి.",
+  "Upper mouth view":
+    "నోటి పై భాగం",
+  "Tilt your head back and open wide.":
+    "తల వెనక్కి వంచి, నోరు పెద్దగా తెరవండి.",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "మీ నోటి పైకప్పు (అంగిలి), పై చిగుళ్లు కనిపించేలా కెమెరాను పైకి పెట్టండి.",
+  "A helper makes this easier.":
+    "ఎవరైనా సహాయం చేస్తే ఇది సులభం.",
+  "Lower mouth view":
+    "నోటి కింది భాగం",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "నోరు తెరిచి, నాలుక కొనను నోటి పైకప్పుకు ఎత్తండి.",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "మీ నాలుక కింది భాగం, నోటి అడుగు భాగం, కింది చిగుళ్లు కనిపించేలా కెమెరాను కిందికి పెట్టండి.",
+  "Only as far as is comfortable.":
+    "మీకు ఇబ్బంది లేనంత వరకు మాత్రమే.",
+  "Any area that worries you":
+    "మీకు ఆందోళన కలిగించే ఏ భాగమైనా",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "మీ నోటిలో ఎక్కడైనా పుండు, మచ్చ, గడ్డ లేదా గాయం ఉంటే, దాన్ని దగ్గరగా ఫోటో తీయండి.",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "ఫోకస్‌లో ఉంచండి: ఫోటో తీసే ముందు స్క్రీన్‌పై ఆ భాగాన్ని తాకండి.",
+  "Waiting for photos":
+    "ఫోటోల కోసం వేచి ఉంది",
+  "Pending Review":
+    "పరిశీలన కోసం వేచి ఉంది",
+  "In Review":
+    "పరిశీలనలో ఉంది",
+  "New photos requested":
+    "కొత్త ఫోటోలు అడిగారు",
+  "Reviewed":
+    "పరిశీలించబడింది",
+  "Closed":
+    "ముగిసింది",
+  "Follow-up Required":
+    "తదుపరి పరీక్ష అవసరం",
+  "Unable to Assess":
+    "అంచనా వేయలేకపోయాము",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "ఈ ఫోటో చాలా చీకటిగా ఉంది. కిటికీ దగ్గరికి వెళ్లండి లేదా లైట్ వేయండి, తర్వాత మళ్లీ తీయండి.",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "ఈ ఫోటో చాలా ప్రకాశవంతంగా లేదా వెలిసిపోయినట్లు ఉంది. ఫ్లాష్ లేదా లైట్‌ను నేరుగా కెమెరా వైపు పెట్టకండి.",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "ఈ ఫోటో అస్పష్టంగా ఉంది. ఫోన్‌ను కదలకుండా పట్టుకుని, స్క్రీన్‌పై తాకి ఫోకస్ చేసి, మళ్లీ తీయండి.",
+  "Registered":
+    "నమోదు అయింది",
+  "Questionnaire Completed":
+    "ప్రశ్నావళి పూర్తయింది",
+  "Required Consents Recorded":
+    "తప్పనిసరి సమ్మతులు నమోదయ్యాయి",
+  "Tutorial Skipped":
+    "గైడ్ దాటవేశారు",
+  "Tutorial Completed":
+    "గైడ్ పూర్తయింది",
+  "Five Photos Captured":
+    "ఐదు ఫోటోలు తీశారు",
+  "Photo Upload Completed":
+    "ఫోటో అప్‌లోడ్ పూర్తయింది",
+  "Submitted for Doctor Review":
+    "డాక్టర్ పరిశీలనకు పంపబడింది",
+  "Doctor Review Started":
+    "డాక్టర్ పరిశీలన మొదలైంది",
+  "Doctor Review Completed":
+    "డాక్టర్ పరిశీలన పూర్తయింది",
+  "Follow-up Notification Sent":
+    "తదుపరి సంరక్షణ సందేశం పంపబడింది",
+  "Not yet":
+    "ఇంకా లేదు",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "కెమెరా అనుమతి ఇవ్వలేదు. బ్రౌజర్ సెట్టింగ్‌లలో కెమెరాకు అనుమతి ఇవ్వండి, లేదా మీ దగ్గర ఉన్న ఫోటోను అప్‌లోడ్ చేయండి.",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "ఈ పరికరంలో కెమెరా లేదు. మీ దగ్గర ఉన్న ఫోటోను అప్‌లోడ్ చేయవచ్చు.",
+  "Please choose an image file.":
+    "దయచేసి ఫోటో ఫైల్‌ను ఎంచుకోండి.",
+  "That file is too large. Please choose a smaller photo.":
+    "ఆ ఫైల్ చాలా పెద్దది. దయచేసి చిన్న ఫోటోను ఎంచుకోండి.",
+  "That photo could not be read. Please try another one.":
+    "ఆ ఫోటోను తెరవలేకపోయాం. దయచేసి వేరే ఫోటో ప్రయత్నించండి.",
+  "Upload failed. Please try again.":
+    "అప్‌లోడ్ కాలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "మంచి వెలుతురులో కెమెరా వైపు చూడండి. నల్ల కళ్లద్దాలు లేదా హెల్మెట్ తీసేయండి.",
+  "Uploading… {progress}%":
+    "అప్‌లోడ్ అవుతోంది… {progress}%",
+  "Open camera":
+    "కెమెరా తెరవండి",
+  "Upload a photo":
+    "ఫోటో అప్‌లోడ్ చేయండి",
+  "Starting camera…":
+    "కెమెరా ఆన్ అవుతోంది…",
+  "Cancel":
+    "రద్దు చేయండి",
+  "Use this photo":
+    "ఈ ఫోటో వాడండి",
+  "Photo saved":
+    "ఫోటో సేవ్ అయింది",
+  "Copy":
+    "కాపీ చేయండి",
+  "{what} copied to clipboard":
+    "{what} కాపీ అయింది",
+  "Could not copy automatically — select the text and copy it manually.":
+    "ఆటోమేటిక్‌గా కాపీ కాలేదు — టెక్స్ట్‌ను ఎంచుకుని మీరే కాపీ చేయండి.",
+  "Copied":
+    "కాపీ అయింది",
+  "Participant ID":
+    "పాల్గొనేవారి ID",
+  "Resume link":
+    "కొనసాగింపు లింక్",
+  "Register for virtual oral health screening":
+    "నోటి ఆరోగ్యానికి వర్చువల్ పరీక్ష కోసం నమోదు చేసుకోండి",
+  "Register for free oral health screening":
+    "ఉచిత నోటి ఆరోగ్య పరీక్ష కోసం నమోదు చేసుకోండి",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "మీరు నమోదు చేసుకుని ప్రశ్నావళికి జవాబులు ఇచ్చిన తర్వాత, కార్యక్రమ బృందం మిమ్మల్ని ఫోన్ లేదా వీడియో కాల్ ద్వారా సంప్రదిస్తుంది. మేము మీతో మాట్లాడటానికి దయచేసి ఫోన్ నంబర్ ఇవ్వండి. కింద శిబిరాన్ని ఎంచుకుంటే, పరీక్ష అవసరమైతే వెళ్లడానికి వీలుగా మీకు దగ్గరలోని శిబిరాన్ని ఎంచుకోండి.",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "మీ ఫోటోలు చూసిన తర్వాత డాక్టర్ ఫలితాన్ని మెసేజ్ ద్వారా కాకుండా ఫోన్ కాల్‌లో చెబుతారు. నమోదు చేసుకున్న తర్వాత కనిపించే కొనసాగింపు లింక్‌ను జాగ్రత్తగా ఉంచుకోండి: దానితోనే మీరు మీ ఫోటోల దగ్గరకు తిరిగి రాగలరు.",
+  "About one minute to register and two minutes for the questionnaire.":
+    "నమోదుకు సుమారు ఒక నిమిషం, ప్రశ్నావళికి రెండు నిమిషాలు పడుతుంది.",
+  "Already registered? Use your resume link or":
+    "ఇప్పటికే నమోదు చేసుకున్నారా? మీ కొనసాగింపు లింక్ తెరవండి లేదా",
+  "check your status":
+    "మీ స్థితి చూడండి",
 };
 export default d;
