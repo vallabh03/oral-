@@ -323,5 +323,281 @@ const d: Dictionary = {
     "കരട് വിവർത്തനം — പരിശോധനയിലാണ്. എന്തെങ്കിലും വ്യക്തമല്ലെങ്കിൽ, ഇംഗ്ലീഷ് പാഠമാണ് ബാധകം.",
   "English (official version):":
     "ഇംഗ്ലീഷ് (ഔദ്യോഗിക പതിപ്പ്):",
+  "I agree to all the statements below":
+    "താഴെയുള്ള എല്ലാ പ്രസ്താവനകളോടും ഞാൻ യോജിക്കുന്നു",
+  "Please read them. You can untick any optional one.":
+    "ദയവായി അവ വായിക്കുക. ഓപ്ഷണൽ ആയ ഏതും നിങ്ങൾക്ക് ഒഴിവാക്കാം.",
+  "Skip for now":
+    "ഇപ്പോൾ ഒഴിവാക്കുക",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "നിങ്ങൾ ചോദ്യാവലി ഒഴിവാക്കി. പിന്നീട് നിങ്ങളുടെ സ്റ്റാറ്റസ് പേജിൽ നിന്ന് ഇത് പൂർത്തിയാക്കാം, അല്ലെങ്കിൽ ക്യാമ്പിലെ ജീവനക്കാർ നിങ്ങളോട് ചോദ്യങ്ങൾ ചോദിക്കും.",
+  "Registration complete":
+    "രജിസ്ട്രേഷൻ പൂർത്തിയായി",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "JPEG, PNG അല്ലെങ്കിൽ WebP ഫോട്ടോ ഉപയോഗിക്കുക. iPhone-ൽ Settings › Camera › Formats എന്നതിൽ “Most Compatible” (ഏറ്റവും അനുയോജ്യം) തിരഞ്ഞെടുക്കുക.",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "ഈ ഫോട്ടോ 15 MB-യിൽ കൂടുതലാണ്. സാധാരണ ക്യാമറ സെറ്റിംഗിൽ വീണ്ടും എടുക്കുക.",
+  "Loading your photos":
+    "നിങ്ങളുടെ ഫോട്ടോകൾ ലോഡ് ചെയ്യുന്നു",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "നിങ്ങളുടെ സെഷൻ അവസാനിച്ചു. തുടരാൻ, നിങ്ങളുടെ തുടരാനുള്ള ലിങ്ക് തുറക്കുക, അല്ലെങ്കിൽ നിങ്ങളുടെ പങ്കാളി ID-യും മൊബൈൽ നമ്പറും ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക.",
+  "We could not load your photos. Check your connection and try again.":
+    "നിങ്ങളുടെ ഫോട്ടോകൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല. ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.",
+  "Try again":
+    "വീണ്ടും ശ്രമിക്കുക",
+  "Thank you. A doctor will review your photos.":
+    "നന്ദി. ഒരു ഡോക്ടർ നിങ്ങളുടെ ഫോട്ടോകൾ പരിശോധിക്കും.",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "ഫോട്ടോ പരിശോധനയിലൂടെ വായിലെ രോഗം ഇല്ലെന്ന് ഉറപ്പിക്കാൻ കഴിയില്ല. രണ്ടാഴ്ചയിൽ കൂടുതൽ നീണ്ടുനിൽക്കുന്ന പുണ്ണ്, മുഴ, ചുവപ്പോ വെള്ളയോ ആയ പാട്, അല്ലെങ്കിൽ രക്തസ്രാവം ഉണ്ടെങ്കിൽ, ദയവായി നേരിട്ട് ഡോക്ടറെ കാണുക. ഞങ്ങളുടെ സന്ദേശത്തിനായി കാത്തിരിക്കരുത്.",
+  "Photos you sent":
+    "നിങ്ങൾ അയച്ച ഫോട്ടോകൾ",
+  "Your photo: {view}":
+    "നിങ്ങളുടെ ഫോട്ടോ: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "സംശയങ്ങളുണ്ടോ? {clinic}-നെ {phone} എന്ന നമ്പറിൽ ബന്ധപ്പെടുക.",
+  "Your progress":
+    "നിങ്ങളുടെ പുരോഗതി",
+  "The doctor needs clearer photos.":
+    "ഡോക്ടർക്ക് കൂടുതൽ വ്യക്തമായ ഫോട്ടോകൾ വേണം.",
+  "Retake the areas marked below, then submit again.":
+    "താഴെ അടയാളപ്പെടുത്തിയ ഭാഗങ്ങളുടെ ഫോട്ടോ വീണ്ടും എടുത്ത്, വീണ്ടും സമർപ്പിക്കുക.",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "ഫോട്ടോ ഗൈഡ് വീണ്ടും കാണുക (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "തുടങ്ങുന്നതിന് മുമ്പ്",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "ജനലിലൂടെ വരുന്ന പകൽവെളിച്ചമോ നല്ല വെളിച്ചമുള്ള ലൈറ്റോ ഉപയോഗിക്കുക. ഫ്ലാഷ് ഫോട്ടോയിൽ തിളക്കം ഉണ്ടാക്കുന്നുവെങ്കിൽ അത് ഒഴിവാക്കുക.",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "വെള്ളം കൊണ്ട് വായ കഴുകുക, കഴിയുമെങ്കിൽ കൃത്രിമ പല്ലുകൾ (സെറ്റ് പല്ല്) ഊരിമാറ്റുക.",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "ഓരോ ഫോട്ടോ എടുക്കുന്നതിനും മുമ്പ് ഫോൺ അനങ്ങാതെ പിടിച്ച്, ഫോക്കസ് ചെയ്യാൻ സ്ക്രീനിൽ തൊടുക.",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "കഴിയുന്നത്ര മുഖം മുഴുവനും ഫോട്ടോയിൽ വരാതെ നോക്കുക. വായ മാത്രം മതി.",
+  "Who is taking the photos?":
+    "ആരാണ് ഫോട്ടോകൾ എടുക്കുന്നത്?",
+  "I am (front camera)":
+    "ഞാൻ തന്നെ (മുൻ ക്യാമറ)",
+  "Someone is helping me (back camera, clearer)":
+    "ഒരാൾ എന്നെ സഹായിക്കുന്നു (പിൻ ക്യാമറ, കൂടുതൽ വ്യക്തം)",
+  "{done} of {total}":
+    "{total}-ൽ {done}",
+  "recommended photos added":
+    "നിർദ്ദേശിച്ച ഫോട്ടോകൾ ചേർത്തു",
+  "you can submit whenever your photos look clear":
+    "ഫോട്ടോകൾ വ്യക്തമാണെന്ന് തോന്നുമ്പോൾ എപ്പോൾ വേണമെങ്കിലും സമർപ്പിക്കാം",
+  "add at least one photo to submit":
+    "സമർപ്പിക്കാൻ കുറഞ്ഞത് ഒരു ഫോട്ടോ എങ്കിലും ചേർക്കുക",
+  "Recommended":
+    "നിർദ്ദേശിച്ചത്",
+  "Added ✓":
+    "ചേർത്തു ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "ഈ ഭാഗത്തിന്റെ കൂടുതൽ വ്യക്തമായ ഫോട്ടോ ഡോക്ടർ ആവശ്യപ്പെട്ടു. ദയവായി വീണ്ടും എടുക്കുക.",
+  "Watch how (short video): {view}":
+    "എങ്ങനെയെന്ന് കാണുക (ചെറിയ വീഡിയോ): {view}",
+  "Remove":
+    "നീക്കം ചെയ്യുക",
+  "New photo, not yet saved: {view}":
+    "പുതിയ ഫോട്ടോ, ഇതുവരെ സേവ് ചെയ്തിട്ടില്ല: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "വ്യക്തമാണ്. ഭാഗം കാണുന്നുണ്ടോ എന്ന് നോക്കിയ ശേഷം സേവ് ചെയ്യുക.",
+  "Uploading {view}":
+    "{view} അപ്‌ലോഡ് ചെയ്യുന്നു",
+  "Use anyway":
+    "ഇതുതന്നെ ഉപയോഗിക്കുക",
+  "Save photo":
+    "ഫോട്ടോ സേവ് ചെയ്യുക",
+  "Retake":
+    "വീണ്ടും എടുക്കുക",
+  "Retake photo":
+    "ഫോട്ടോ വീണ്ടും എടുക്കുക",
+  "Take photo":
+    "ഫോട്ടോ എടുക്കുക",
+  "Choose from gallery":
+    "ഗാലറിയിൽ നിന്ന് തിരഞ്ഞെടുക്കുക",
+  "Submit for doctor review":
+    "ഡോക്ടറുടെ വിലയിരുത്തലിനായി സമർപ്പിക്കുക",
+  "Need help?":
+    "സഹായം വേണോ?",
+  "Not added yet: {views}.":
+    "ഇതുവരെ ചേർത്തിട്ടില്ല: {views}.",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "നിങ്ങൾക്ക് ഇപ്പോഴും സമർപ്പിക്കാം; ആവശ്യമെങ്കിൽ ഡോക്ടർ കൂടുതൽ ഫോട്ടോകൾ ചോദിക്കും. ഏതെങ്കിലും ഒന്ന് എടുക്കാൻ കഴിയുന്നില്ലെങ്കിൽ, “സഹായം വേണോ?” തിരഞ്ഞെടുക്കുക.",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "നിങ്ങൾക്ക് സഹായം വേണമെന്ന് ഞങ്ങൾ രേഖപ്പെടുത്തി. നിങ്ങൾക്ക് {clinic}-നെ {phone} എന്ന നമ്പറിൽ വിളിക്കുകയും ചെയ്യാം. നിങ്ങളുടെ കൈയിലുള്ള ഫോട്ടോകൾ ഇപ്പോൾ സമർപ്പിക്കാം.",
+  "Tell us what is difficult (optional)":
+    "എന്താണ് ബുദ്ധിമുട്ട് എന്ന് ഞങ്ങളോട് പറയുക (നിർബന്ധമില്ല)",
+  "e.g. I cannot photograph under my tongue":
+    "ഉദാ: എന്റെ നാവിന്റെ അടിഭാഗം ഫോട്ടോ എടുക്കാൻ കഴിയുന്നില്ല",
+  "Request help":
+    "സഹായം ചോദിക്കുക",
+  "Or call {clinic} at {phone}.":
+    "അല്ലെങ്കിൽ {clinic}-നെ {phone} എന്ന നമ്പറിൽ വിളിക്കുക.",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "ഘട്ടം 1: ഫോട്ടോ ഗൈഡ് കാണുക ({seconds} സെക്കൻഡ്)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "സ്വന്തം ഫോണിൽ അഞ്ച് ഫോട്ടോകൾ എങ്ങനെ എടുക്കാമെന്ന് ഈ ഗൈഡ് കാണിക്കുന്നു. നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുത്ത് കാണുക, അല്ലെങ്കിൽ നേരത്തെ അറിയാമെങ്കിൽ ഒഴിവാക്കുക.",
+  "Guide watched":
+    "ഗൈഡ് കണ്ടു",
+  "Guide finished. You can start taking photos.":
+    "ഗൈഡ് കഴിഞ്ഞു. നിങ്ങൾക്ക് ഫോട്ടോകൾ എടുത്തു തുടങ്ങാം.",
+  "{seconds} of {total} seconds watched":
+    "{total} സെക്കൻഡിൽ {seconds} സെക്കൻഡ് കണ്ടു",
+  "Read the guide as text":
+    "ഗൈഡ് എഴുത്തായി വായിക്കുക",
+  "Start taking photos":
+    "ഫോട്ടോകൾ എടുത്തു തുടങ്ങുക",
+  "Skip video":
+    "വീഡിയോ ഒഴിവാക്കുക",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "ഫോട്ടോകൾ എങ്ങനെ എടുക്കാമെന്ന് മാത്രമാണ് ഈ ഗൈഡ് കാണിക്കുന്നത്. ഇതൊരു സമ്മതപത്രമല്ല.",
+  "Virtual screening":
+    "ഓൺലൈൻ പരിശോധന",
+  "Your mouth photos":
+    "നിങ്ങളുടെ വായയുടെ ഫോട്ടോകൾ",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "ഓരോ ഭാഗത്തിന്റെയും ഫോട്ടോ എടുക്കുക അല്ലെങ്കിൽ അപ്‌ലോഡ് ചെയ്യുക. ഒരു ഡോക്ടർ നിങ്ങളുടെ ഉത്തരങ്ങളോടൊപ്പം അവ പരിശോധിക്കും.",
+  "Front view":
+    "മുൻവശത്തെ കാഴ്ച",
+  "Face a window or bright light.":
+    "ജനലിനോ നല്ല വെളിച്ചത്തിനോ നേരെ മുഖം തിരിക്കുക.",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "പല്ലുകളും മോണയും നാവും കാണുന്ന വിധത്തിൽ വായ നന്നായി തുറക്കുക.",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "ഫോൺ വായയുടെ നേരെ മുന്നിൽ, ഏകദേശം ഒരു ചാൺ അകലത്തിൽ പിടിക്കുക.",
+  "Left-side view":
+    "ഇടതുവശത്തെ കാഴ്ച",
+  "Open your mouth wide.":
+    "വായ നന്നായി തുറക്കുക.",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "വൃത്തിയുള്ള വിരലോ സ്പൂണോ ഉപയോഗിച്ച് ഇടത് കവിൾ പുറത്തേക്ക് വലിക്കുക.",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "ആ വശത്തെ കവിളിന്റെ ഉൾഭാഗം, പല്ലുകൾ, മോണ എന്നിവയിലേക്ക് ക്യാമറ തിരിക്കുക.",
+  "Right-side view":
+    "വലതുവശത്തെ കാഴ്ച",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "വൃത്തിയുള്ള വിരലോ സ്പൂണോ ഉപയോഗിച്ച് വലത് കവിൾ പുറത്തേക്ക് വലിക്കുക.",
+  "Upper mouth view":
+    "വായയുടെ മുകൾഭാഗത്തെ കാഴ്ച",
+  "Tilt your head back and open wide.":
+    "തല പിന്നിലേക്ക് ചരിച്ച് വായ നന്നായി തുറക്കുക.",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "വായയുടെ മേൽത്തട്ടും (അണ്ണാക്ക്) മുകളിലെ മോണയും കാണുന്ന വിധത്തിൽ ക്യാമറ മുകളിലേക്ക് തിരിക്കുക.",
+  "A helper makes this easier.":
+    "ഒരാൾ സഹായിച്ചാൽ ഇത് എളുപ്പമാകും.",
+  "Lower mouth view":
+    "വായയുടെ താഴ്ഭാഗത്തെ കാഴ്ച",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "വായ തുറന്ന്, നാവിന്റെ അറ്റം വായയുടെ മേൽത്തട്ടിലേക്ക് (അണ്ണാക്കിലേക്ക്) ഉയർത്തുക.",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "നാവിന്റെ അടിഭാഗം, വായയുടെ അടിത്തട്ട്, താഴത്തെ മോണ എന്നിവ കാണുന്ന വിധത്തിൽ ക്യാമറ താഴേക്ക് തിരിക്കുക.",
+  "Only as far as is comfortable.":
+    "ബുദ്ധിമുട്ടില്ലാത്തത്ര മാത്രം.",
+  "Any area that worries you":
+    "നിങ്ങൾക്ക് ആശങ്ക തോന്നുന്ന ഏത് ഭാഗവും",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "വായിൽ എവിടെയെങ്കിലും പുണ്ണ്, പാട്, മുഴ അല്ലെങ്കിൽ വ്രണം ഉണ്ടെങ്കിൽ, അതിന്റെ അടുത്തുനിന്ന് ഫോട്ടോ എടുക്കുക.",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "വ്യക്തമായി കിട്ടാൻ: ഫോട്ടോ എടുക്കുന്നതിന് മുമ്പ് സ്ക്രീനിൽ ആ ഭാഗത്ത് തൊടുക.",
+  "Waiting for photos":
+    "ഫോട്ടോകൾക്കായി കാത്തിരിക്കുന്നു",
+  "Pending Review":
+    "വിലയിരുത്തൽ ബാക്കിയുണ്ട്",
+  "In Review":
+    "വിലയിരുത്തലിലാണ്",
+  "New photos requested":
+    "പുതിയ ഫോട്ടോകൾ ആവശ്യപ്പെട്ടു",
+  "Reviewed":
+    "വിലയിരുത്തി",
+  "Closed":
+    "അവസാനിപ്പിച്ചു",
+  "Follow-up Required":
+    "തുടർനടപടി ആവശ്യമാണ്",
+  "Unable to Assess":
+    "വിലയിരുത്താൻ കഴിഞ്ഞില്ല",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "ഈ ഫോട്ടോ വളരെ ഇരുണ്ടതാണ്. ജനലിനടുത്തേക്ക് മാറുകയോ ലൈറ്റ് ഇടുകയോ ചെയ്ത ശേഷം വീണ്ടും എടുക്കുക.",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "ഈ ഫോട്ടോയിൽ വെളിച്ചം വളരെ കൂടുതലാണ് അല്ലെങ്കിൽ വെളുത്തുപോയിരിക്കുന്നു. ഫ്ലാഷോ ലൈറ്റോ നേരെ ക്യാമറയിലേക്ക് തിരിക്കുന്നത് ഒഴിവാക്കുക.",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "ഈ ഫോട്ടോ മങ്ങിയതാണ്. ഫോൺ അനങ്ങാതെ പിടിച്ച്, ഫോക്കസ് ചെയ്യാൻ സ്ക്രീനിൽ തൊട്ട്, വീണ്ടും എടുക്കുക.",
+  "Registered":
+    "രജിസ്റ്റർ ചെയ്തു",
+  "Questionnaire Completed":
+    "ചോദ്യാവലി പൂർത്തിയായി",
+  "Required Consents Recorded":
+    "ആവശ്യമായ സമ്മതങ്ങൾ രേഖപ്പെടുത്തി",
+  "Tutorial Skipped":
+    "ഗൈഡ് ഒഴിവാക്കി",
+  "Tutorial Completed":
+    "ഗൈഡ് പൂർത്തിയാക്കി",
+  "Five Photos Captured":
+    "അഞ്ച് ഫോട്ടോകൾ എടുത്തു",
+  "Photo Upload Completed":
+    "ഫോട്ടോ അപ്‌ലോഡ് പൂർത്തിയായി",
+  "Submitted for Doctor Review":
+    "ഡോക്ടറുടെ വിലയിരുത്തലിനായി സമർപ്പിച്ചു",
+  "Doctor Review Started":
+    "ഡോക്ടറുടെ വിലയിരുത്തൽ ആരംഭിച്ചു",
+  "Doctor Review Completed":
+    "ഡോക്ടറുടെ വിലയിരുത്തൽ പൂർത്തിയായി",
+  "Follow-up Notification Sent":
+    "തുടർനടപടി അറിയിപ്പ് അയച്ചു",
+  "Not yet":
+    "ഇതുവരെ ഇല്ല",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "ക്യാമറ ഉപയോഗിക്കാൻ അനുമതി കിട്ടിയില്ല. ബ്രൗസർ സെറ്റിംഗിൽ ക്യാമറയ്ക്ക് അനുമതി നൽകുക, അല്ലെങ്കിൽ കൈയിലുള്ള ഫോട്ടോ അപ്‌ലോഡ് ചെയ്യുക.",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "ഈ ഉപകരണത്തിൽ ക്യാമറ ഇല്ല. കൈയിലുള്ള ഫോട്ടോ അപ്‌ലോഡ് ചെയ്യാം.",
+  "Please choose an image file.":
+    "ദയവായി ഒരു ഫോട്ടോ ഫയൽ തിരഞ്ഞെടുക്കുക.",
+  "That file is too large. Please choose a smaller photo.":
+    "ഈ ഫയൽ വളരെ വലുതാണ്. ദയവായി ചെറിയ ഫോട്ടോ തിരഞ്ഞെടുക്കുക.",
+  "That photo could not be read. Please try another one.":
+    "ഈ ഫോട്ടോ തുറക്കാൻ കഴിഞ്ഞില്ല. ദയവായി മറ്റൊരു ഫോട്ടോ തിരഞ്ഞെടുക്കുക.",
+  "Upload failed. Please try again.":
+    "അപ്‌ലോഡ് നടന്നില്ല. വീണ്ടും ശ്രമിക്കുക.",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "നല്ല വെളിച്ചത്തിൽ ക്യാമറയിലേക്ക് നോക്കുക. കറുത്ത കണ്ണടയോ ഹെൽമെറ്റോ മാറ്റുക.",
+  "Uploading… {progress}%":
+    "അപ്‌ലോഡ് ചെയ്യുന്നു… {progress}%",
+  "Open camera":
+    "ക്യാമറ തുറക്കുക",
+  "Upload a photo":
+    "ഫോട്ടോ അപ്‌ലോഡ് ചെയ്യുക",
+  "Starting camera…":
+    "ക്യാമറ ഓണാകുന്നു…",
+  "Cancel":
+    "റദ്ദാക്കുക",
+  "Use this photo":
+    "ഈ ഫോട്ടോ ഉപയോഗിക്കുക",
+  "Photo saved":
+    "ഫോട്ടോ സേവ് ചെയ്തു",
+  "Copy":
+    "കോപ്പി ചെയ്യുക",
+  "{what} copied to clipboard":
+    "{what} കോപ്പി ചെയ്തു",
+  "Could not copy automatically — select the text and copy it manually.":
+    "തനിയെ കോപ്പി ചെയ്യാൻ കഴിഞ്ഞില്ല — എഴുത്ത് തിരഞ്ഞെടുത്ത് നിങ്ങൾ തന്നെ കോപ്പി ചെയ്യുക.",
+  "Copied":
+    "കോപ്പി ചെയ്തു",
+  "Participant ID":
+    "പങ്കാളി ID",
+  "Resume link":
+    "തുടരാനുള്ള ലിങ്ക്",
+  "Register for virtual oral health screening":
+    "വായുടെ ആരോഗ്യത്തിനുള്ള ഓൺലൈൻ പരിശോധനയ്ക്ക് രജിസ്റ്റർ ചെയ്യുക",
+  "Register for free oral health screening":
+    "സൗജന്യ വായ ആരോഗ്യ പരിശോധനയ്ക്ക് രജിസ്റ്റർ ചെയ്യുക",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "രജിസ്റ്റർ ചെയ്ത് ചോദ്യാവലിക്ക് ഉത്തരം നൽകിയ ശേഷം, പദ്ധതിയുടെ ടീം നിങ്ങളെ ഫോണിലോ വീഡിയോ കോളിലോ ബന്ധപ്പെടും. ഞങ്ങൾക്ക് നിങ്ങളോട് സംസാരിക്കാൻ ദയവായി ഒരു ഫോൺ നമ്പർ നൽകുക. താഴെ ഒരു ക്യാമ്പ് തിരഞ്ഞെടുക്കുന്നുണ്ടെങ്കിൽ, പരിശോധന വേണ്ടിവന്നാൽ പോകാൻ എളുപ്പത്തിന് നിങ്ങൾക്ക് ഏറ്റവും അടുത്തുള്ള ക്യാമ്പ് തിരഞ്ഞെടുക്കുക.",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "നിങ്ങളുടെ ഫോട്ടോകൾ നോക്കിയ ശേഷം ഡോക്ടർ ഫലം മെസേജിലൂടെയല്ല, ഫോൺ കോളിലൂടെ പറയും. രജിസ്റ്റർ ചെയ്ത ശേഷം കാണിക്കുന്ന തുടരാനുള്ള ലിങ്ക് സൂക്ഷിച്ചുവെക്കുക: അതുവഴിയാണ് നിങ്ങളുടെ ഫോട്ടോകളിലേക്ക് തിരികെ വരാൻ കഴിയുക.",
+  "About one minute to register and two minutes for the questionnaire.":
+    "രജിസ്റ്റർ ചെയ്യാൻ ഏകദേശം ഒരു മിനിറ്റും ചോദ്യാവലിക്ക് രണ്ട് മിനിറ്റും മതി.",
+  "Already registered? Use your resume link or":
+    "മുമ്പേ രജിസ്റ്റർ ചെയ്തിട്ടുണ്ടോ? നിങ്ങളുടെ തുടരാനുള്ള ലിങ്ക് തുറക്കുക, അല്ലെങ്കിൽ",
+  "check your status":
+    "നിങ്ങളുടെ നില കാണുക",
 };
 export default d;

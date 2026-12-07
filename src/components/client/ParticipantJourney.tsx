@@ -23,17 +23,46 @@ type Status = {
   screeningMode: "in_person" | "virtual"; virtualStatus: VirtualCaseStatus | null;
 };
 
-type JourneyProps = { camps: CampOption[]; screeningMode?: "in_person" | "virtual"; virtualPhotos?: boolean; approved?: readonly LanguageCode[]; drafts?: readonly LanguageCode[]; preview?: boolean };
+type JourneyProps = {
+  camps: CampOption[]; screeningMode?: "in_person" | "virtual"; virtualPhotos?: boolean; approved?: readonly LanguageCode[]; drafts?: readonly LanguageCode[]; preview?: boolean;
+  /** Page heading and introduction, shown above the form in the participant's language. phoneResults: pilot without messages. */
+  intro?: { phoneResults: boolean };
+};
 
 /** Languages: approved (TRANSLATIONS_ENABLED) and drafts shown with safeguards (TRANSLATIONS_DRAFT_LIVE or review preview). */
-export function RegistrationJourney({ approved = [], drafts = [], preview = false, ...props }: JourneyProps) {
-  return <LangProvider approved={approved} drafts={drafts} preview={preview}><Journey {...props} /></LangProvider>;
+export function RegistrationJourney({ approved = [], drafts = [], preview = false, intro, ...props }: JourneyProps) {
+  return (
+    <LangProvider approved={approved} drafts={drafts} preview={preview}>
+      {intro ? (
+        <>
+          <RegisterIntro virtual={props.screeningMode === "virtual"} phoneResults={intro.phoneResults} />
+          <div className="card" style={{ marginTop: 24 }}><Journey {...props} /></div>
+        </>
+      ) : <Journey {...props} />}
+    </LangProvider>
+  );
+}
+
+function RegisterIntro({ virtual, phoneResults }: { virtual: boolean; phoneResults: boolean }) {
+  const { t, dir, lang } = useLang();
+  return (
+    <div dir={dir} lang={lang}>
+      <span className="eyebrow">{virtual ? t("Virtual screening") : "DRIVE SAFE"}</span>
+      <h1>{virtual ? t("Register for virtual oral health screening") : t("Register for free oral health screening")}</h1>
+      {virtual && <p>{t("After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.")}</p>}
+      {virtual && phoneResults && (
+        <p className="callout">{t("A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.")}</p>
+      )}
+      <p className="lede">{t("About one minute to register and two minutes for the questionnaire.")} {t("Already registered? Use your resume link or")} <Link href="/register/status">{t("check your status")}</Link>.</p>
+    </div>
+  );
 }
 
 function Journey({ camps, screeningMode = "in_person", virtualPhotos = false }: JourneyProps) {
   const { t, dir, lang, draft } = useLang();
   const [phase, setPhase] = useState<"form" | "photo" | "questionnaire" | "mouth" | "done">("form");
   const [displayId, setDisplayId] = useState("");
+  const [skipped, setSkipped] = useState(false);
   const [resumeLink, setResumeLink] = useState("");
 
   useEffect(() => {
@@ -78,7 +107,11 @@ function Journey({ camps, screeningMode = "in_person", virtualPhotos = false }: 
         <section aria-labelledby="q-h">
           <h2 id="q-h" style={{ fontSize: "var(--step-2)" }}>{t("Brief questionnaire")}</h2>
           <p>{t("About two minutes. Your answers are private and help the clinician.")}</p>
-          <Questionnaire endpoint="/api/intake/questionnaire" onCompleted={() => { track("registration_completed"); setPhase(screeningMode === "virtual" && virtualPhotos ? "mouth" : "done"); }} />
+          <Questionnaire
+            endpoint="/api/intake/questionnaire"
+            onCompleted={() => { track("registration_completed"); setPhase(screeningMode === "virtual" && virtualPhotos ? "mouth" : "done"); }}
+            onSkip={() => { setSkipped(true); setPhase(screeningMode === "virtual" && virtualPhotos ? "mouth" : "done"); }}
+          />
         </section>
       )}
       {phase === "mouth" && (
@@ -88,17 +121,19 @@ function Journey({ camps, screeningMode = "in_person", virtualPhotos = false }: 
           <VirtualPhotos onSubmitted={() => setPhase("done")} />
         </section>
       )}
-      {phase === "done" && <CompletionPanel displayId={displayId} virtual={screeningMode === "virtual"} photos={virtualPhotos} />}
+      {phase === "done" && <CompletionPanel displayId={displayId} virtual={screeningMode === "virtual"} photos={virtualPhotos} skipped={skipped} />}
     </div>
   );
 }
 
-function CompletionPanel({ displayId, virtual, photos }: { displayId: string; virtual: boolean; photos: boolean }) {
+function CompletionPanel({ displayId, virtual, photos, skipped }: { displayId: string; virtual: boolean; photos: boolean; skipped: boolean }) {
   const { t } = useLang();
+  const skippedNote = skipped && <p className="callout callout-warn">{t("You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.")}</p>;
   if (virtual && !photos) {
     return (
       <div className="success-state" role="status">
-        <h2>{t("Questionnaire completed — virtual screening pending")}</h2>
+        <h2>{skipped ? t("Registration complete") : t("Questionnaire completed — virtual screening pending")}</h2>
+        {skippedNote}
         <p>{t("Thank you. Your ID is")} <span className="code-chip">{displayId}</span>.</p>
         <ol>
           <li>{t("The programme team will call you on the mobile number you gave to talk through your answers.")}</li>
@@ -112,6 +147,7 @@ function CompletionPanel({ displayId, virtual, photos }: { displayId: string; vi
     return (
       <div className="success-state" role="status">
         <h2>{t("Submitted for doctor review")}</h2>
+        {skippedNote}
         <p>{t(SUBMITTED_MESSAGE)}</p>
         <p>{t("Your registration ID is")} <span className="code-chip">{displayId}</span>.</p>
         <h3 style={{ fontSize: "var(--step-1)", marginTop: 16 }}>{t("Next steps")}</h3>
@@ -125,7 +161,8 @@ function CompletionPanel({ displayId, virtual, photos }: { displayId: string; vi
   }
   return (
     <div className="success-state" role="status">
-      <h2>{t("Questionnaire completed — clinician screening pending")}</h2>
+      <h2>{skipped ? t("Registration complete") : t("Questionnaire completed — clinician screening pending")}</h2>
+      {skippedNote}
       <p>{t("Thank you. Your ID is")} <span className="code-chip">{displayId}</span>. {t("Show your check-in QR code to camp staff.")}</p>
       <h3 style={{ fontSize: "var(--step-1)", marginTop: 16 }}>{t("Next steps")}</h3>
       <ol>

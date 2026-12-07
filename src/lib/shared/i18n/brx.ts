@@ -323,5 +323,281 @@ const d: Dictionary = {
     "ड्राफ्ट राव सोलायनाय — नायफिन्नाय जागासिनो दं। जुदि मानबा बुजिनो जेंना जायोब्ला, इंराजि लिरनायखौ मानिगोन।",
   "English (official version):":
     "इंराजि (आफिसियाल भार्सन):",
+  "I agree to all the statements below":
+    "आं गाहायनि गासै बिथोनफोराव राजि जायो",
+  "Please read them. You can untick any optional one.":
+    "अननानै बेफोरखौ फरा। नों जायखिजायाबो ऐच्छिक टिकखौ होखारनो हागोन।",
+  "Skip for now":
+    "दानो नागार",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "नों सोंनायफोरखौ नागारबाय। नों उनाव नोंनि थासारि बिलाइनिफ्राय बेखौ जोबनो हागोन, एबा क्याम्पनि हाबफारिसाफोर नोंखौ सोंनायफोरखौ सोंगोन।",
+  "Registration complete":
+    "मुं लिरनाया जोबबाय",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "अननानै JPEG, PNG एबा WebP सावगारि बाहाय। iPhone आव Settings › Camera › Formats आव “Most Compatible” (गासैजों थाखो जानाय) सायख।",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "बे सावगारिआ 15 MB निख्रुइ गेदेर। केमेरानि सरासनथि सेटिंजों आरोबाव ला।",
+  "Loading your photos":
+    "नोंथांनि सावगारिफोर लोड जागासिनो दं",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "नोंथांनि सेसनआ जोबबाय। सिगाङाव थांनो नोंथांनि जागायफिननाय लिंक खेव, एबा नोंथांनि बाहागो लाग्रा ID आरो मबाइल नम्बरजों लग इन खालाम।",
+  "We could not load your photos. Check your connection and try again.":
+    "जों नोंथांनि सावगारिफोर लोड खालामनो हाखिसै। नोंथांनि कनेक्सन नाय आरो आरोबाव नाजा।",
+  "Try again":
+    "आरोबाव नाजा",
+  "Thank you. A doctor will review your photos.":
+    "साबायखर। डाक्टरा नोंथांनि सावगारिफोर नायफिनगोन।",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "सावगारि नायसंनायआ खुगानि बेरामखौ नेवसिनो हाया। जुदि नोंथांनि घा, गुटि, गोजा एबा गुफुर दाग एबा थै ओंखारनाय नै हप्तानिख्रुइ बांसिन सम थायोब्ला, अननानै डाक्टरनि खाथियाव गाव थां। जोंनि खौरांनि थाखाय नेथ' दा।",
+  "Photos you sent":
+    "नोंथांनि हरनाय सावगारिफोर",
+  "Your photo: {view}":
+    "नोंथांनि सावगारि: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "सोंनाय दं? {clinic} जों {phone} आव सोमोन्दो दाफाय।",
+  "Your progress":
+    "नोंथांनि हाबा",
+  "The doctor needs clearer photos.":
+    "डाक्टरा बांसिन सोरां सावगारि लुबैयो।",
+  "Retake the areas marked below, then submit again.":
+    "गाहायाव सिन होनाय जायगाफोरनि सावगारि आरोबाव ला, उनाव आरोबाव हर।",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "सावगारि गाइडखौ आरोबाव नाय (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "जागायनायनि सिगां",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "खिरकिनिफ्राय फैनाय सानस्रिनि सोरां एबा बांसिन सोरां गोनां बाति बाहाय। जुदि फ्लेसआ सावगारिखौ जिलिक जिलिक खालामोब्ला, फ्लेस बाहायनो नागार।",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "दैजों खुगा सु, आरो हायोब्ला नकल हाथाय ओंखार।",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "सावगारि मोनफ्रोम लानायनि सिगां फोनखौ गोजोनै (नोगायै) हम आरो फकास खालामनो स्क्रिनआव टेप खालाम।",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "हायखायब्ला गोटै मोखांखौ सावगारिआव दिन्थिनो नागार। खुगाल' नांगौ।",
+  "Who is taking the photos?":
+    "सावगारिफोर सोर लायो?",
+  "I am (front camera)":
+    "आं (सिगांनि केमेरा)",
+  "Someone is helping me (back camera, clearer)":
+    "रावबा आंनो हेफाजाब होयो (उनथिंनि केमेरा, बांसिन सोरां)",
+  "{done} of {total}":
+    "{done} / {total}",
+  "recommended photos added":
+    "बुंथि होनाय सावगारिफोर हो जाबाय",
+  "you can submit whenever your photos look clear":
+    "नोंथांनि सावगारिफोरा सोरां नुयोब्ला माबेलाबो हरनो हागोन",
+  "add at least one photo to submit":
+    "हरनो कमबेसेबो मोनसे सावगारि हो",
+  "Recommended":
+    "बुंथि होनाय",
+  "Added ✓":
+    "हो जाबाय ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "डाक्टरा बे जायगानि बांसिन सोरां सावगारि लुबैदों। अननानै आरोबाव ला।",
+  "Watch how (short video): {view}":
+    "माबोरै लानो नाय (गुसुं भिडिअ): {view}",
+  "Remove":
+    "होखार",
+  "New photo, not yet saved: {view}":
+    "गोदान सावगारि, दासिमोनबो दोनथुमाखै: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "सोरां नुयो। जायगाखौ नुनो हायो नामा नाय, उनाव दोनथुम।",
+  "Uploading {view}":
+    "{view} आपल'ड जागासिनो दं",
+  "Use anyway":
+    "जेरैबो बाहाय",
+  "Save photo":
+    "सावगारि दोनथुम",
+  "Retake":
+    "आरोबाव ला",
+  "Retake photo":
+    "सावगारि आरोबाव ला",
+  "Take photo":
+    "सावगारि ला",
+  "Choose from gallery":
+    "गेलारिनिफ्राय सायख",
+  "Submit for doctor review":
+    "डाक्टरनि नायफिन्नायनि थाखाय हर",
+  "Need help?":
+    "हेफाजाब नांगौ?",
+  "Not added yet: {views}.":
+    "दासिमोनबो हो जायाखै: {views}।",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "नोंथांआ दासिबो हरनो हागोन; नांगौ जाब्ला डाक्टरा गोबां सावगारि लुबैगोन। जुदि नोंथांआ मोनसे सावगारि लानो हायाब्ला, “हेफाजाब नांगौ?” सायख।",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "नोंथांनो हेफाजाब नांगौ होन्नानै जों लिरथुमबाय। नोंथांआ {clinic} आव {phone} आव फोनबो खालामनो हागोन। दा नोंथांनि दंथानाय सावगारिफोर हरनो हागोन।",
+  "Tell us what is difficult (optional)":
+    "मा जेंना जायो जोंनो बुं (नांगौ नङा)",
+  "e.g. I cannot photograph under my tongue":
+    "जेरै, आं आंनि सेलायनि गाहायाव सावगारि लानो हाया",
+  "Request help":
+    "हेफाजाब लुबै",
+  "Or call {clinic} at {phone}.":
+    "एबा {clinic} आव {phone} आव फोन खालाम।",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "थाखो 1: सावगारि गाइडखौ नाय ({seconds} सेकेन्ड)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "नोंथांनि गावनि फोनजों सावगारि बा (5) माबोरै लानांगौ, बेखौ गाइडआ दिन्थियो। नोंथांनि राव सायख आरो नाय, एबा नोंथांआ मिथिखायब्ला नागार।",
+  "Guide watched":
+    "गाइड नायबाय",
+  "Guide finished. You can start taking photos.":
+    "गाइड जोबबाय। नोंथांआ सावगारि लानो जागायनो हागोन।",
+  "{seconds} of {total} seconds watched":
+    "{total} सेकेन्डनि {seconds} सेकेन्ड नायबाय",
+  "Read the guide as text":
+    "गाइडखौ लिरथाय महरै फरा",
+  "Start taking photos":
+    "सावगारि लानो जागाय",
+  "Skip video":
+    "भिडिअ नागार",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "बे गाइडआ सावगारि माबोरै लानो, बेखौल' दिन्थियो। बेयो गनायथिनि फर्म नङा।",
+  "Virtual screening":
+    "भार्चुवेल नायसंनाय",
+  "Your mouth photos":
+    "नोंथांनि खुगानि सावगारि",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "जायगा मोनफ्रोमनि सावगारि ला एबा आपल'ड खालाम। डाक्टरा बेफोरखौ नोंथांनि फिननायफोरजों लोगोसे नायफिनगोन।",
+  "Front view":
+    "सिगांनि नुथाय",
+  "Face a window or bright light.":
+    "खिरकि एबा बांसिन सोरांनि फारसे मोखां खालाम।",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "नोंथांनि हाथाय, मसुरा आरो सेलाय नुनो खुगाखौ गोब्राबै खेव।",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "फोनखौ खुगानि सिगाङाव सिधायै हम, मोनसे आखाय गोलाव गोजान।",
+  "Left-side view":
+    "आगसि फारसेनि नुथाय",
+  "Open your mouth wide.":
+    "खुगाखौ गोब्राबै खेव।",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "साफा आसि एबा चामुचजों नोंथांनि आगसि फारसेनि गालखौ बाहिरथिं बोना।",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "केमेराखौ बे फारसेनि गालनि सिंथिं, हाथाय आरो मसुराथिं दिन्थि।",
+  "Right-side view":
+    "आगदा फारसेनि नुथाय",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "साफा आसि एबा चामुचजों नोंथांनि आगदा फारसेनि गालखौ बाहिरथिं बोना।",
+  "Upper mouth view":
+    "खुगानि सायथिंनि नुथाय",
+  "Tilt your head back and open wide.":
+    "खरखौ उनथिं खेंख्ला आरो खुगाखौ गोब्राबै खेव।",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "खुगानि सायनि बाहागो (तालु) आरो सायनि मसुराफोर दिन्थिनो केमेराखौ सायथिं दिन्थि।",
+  "A helper makes this easier.":
+    "मोनसे हेफाजाबगिरि दङोब्ला बेयो गोरलै जायो।",
+  "Lower mouth view":
+    "खुगानि गाहायथिंनि नुथाय",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "खुगा खेव आरो सेलायनि सिगांनि बाहागोखौ खुगानि सायनि बाहागो (तालु) सिम दाखाङ।",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "सेलायनि गाहाय, खुगानि गाहायनि बाहागो आरो गाहायनि मसुराफोर दिन्थिनो केमेराखौ गाहायथिं दिन्थि।",
+  "Only as far as is comfortable.":
+    "नोंथांनो गोरलै जायो सिमल'।",
+  "Any area that worries you":
+    "नोंथांनो सिन्था होनाय जायखिजाया जायगा",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "जुदि नोंथांनि खुगानि जायखिजाया जायगायाव घा, दाग, गुटि एबा सानाय घा दङोब्ला, बेखौ खाथियाव नांनानै सावगारि ला।",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "फकास दोन: सावगारि लानायनि सिगां स्क्रिनआव बे जायगायाव टेप खालाम।",
+  "Waiting for photos":
+    "सावगारिनि थाखाय नेथ'गासिनो दं",
+  "Pending Review":
+    "नायफिन्नाय बाकि",
+  "In Review":
+    "नायफिन्नाय जागासिनो दं",
+  "New photos requested":
+    "गोदान सावगारि लुबैबाय",
+  "Reviewed":
+    "नायफिनबाय",
+  "Closed":
+    "बन्द",
+  "Follow-up Required":
+    "उननि नायफिन्नाय नांगौ",
+  "Unable to Assess":
+    "नायसंनो हायाखै",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "बे सावगारिआ जोबोद खोमसि नुयो। खिरकिनि खाथियाव थां एबा बाति साव, उनाव आरोबाव ला।",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "बे सावगारिआ जोबोद सोरां एबा गुफुर गुफुर नुयो। फ्लेस एबा सोरांखौ केमेराथिं सिधायै दिन्थिनो नागार।",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "बे सावगारिआ सोरां नङा (धुंधला)। फोनखौ गोजोनै हम, फकास खालामनो स्क्रिनआव टेप खालाम, उनाव आरोबाव ला।",
+  "Registered":
+    "मुं थिसनबाय",
+  "Questionnaire Completed":
+    "सोंनायफोर जाफुंसारबाय",
+  "Required Consents Recorded":
+    "नांगौ गनायथिफोर लिरथुमबाय",
+  "Tutorial Skipped":
+    "गाइड नागारबाय",
+  "Tutorial Completed":
+    "गाइड जोबबाय",
+  "Five Photos Captured":
+    "सावगारि बा (5) लाबाय",
+  "Photo Upload Completed":
+    "सावगारि आपल'ड जाफुंसारबाय",
+  "Submitted for Doctor Review":
+    "डाक्टरनि नायफिन्नायनि थाखाय हरबाय",
+  "Doctor Review Started":
+    "डाक्टरनि नायफिन्नाय जागायबाय",
+  "Doctor Review Completed":
+    "डाक्टरनि नायफिन्नाय जाफुंसारबाय",
+  "Follow-up Notification Sent":
+    "उननि नायफिन्नायनि खौरां हरबाय",
+  "Not yet":
+    "दासिमोनबो नङा",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "केमेरा बाहायनो गनायथि होनाय जाया। ब्राउजारनि सेटिंजों केमेरानि गनायथि हो, नङा जायोब्ला दोनथाबाय सावगारि आपल'ड खालाम।",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "बे डिभाइसआव केमेरा गैया। नोंथांआ दोनथाबाय सावगारि आपल'ड खालामनो हागोन।",
+  "Please choose an image file.":
+    "अननानै मोनसे सावगारि फाइल सायख।",
+  "That file is too large. Please choose a smaller photo.":
+    "बे फाइलआ जोबोद गेदेर। अननानै फिसा सावगारि सायख।",
+  "That photo could not be read. Please try another one.":
+    "बे सावगारिखौ खेवनो हाया। अननानै गुबुन सावगारि सायख।",
+  "Upload failed. Please try again.":
+    "आपल'ड जाया। अननानै आरोबाव नाजा।",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "मोजां सोरांआव केमेरानि फार्से नाय। कालो चसमा एबा हेलमेट बोखार।",
+  "Uploading… {progress}%":
+    "आपल'ड जागासिनो दं… {progress}%",
+  "Open camera":
+    "केमेरा खेव",
+  "Upload a photo":
+    "सावगारि आपल'ड खालाम",
+  "Starting camera…":
+    "केमेरा खेवगासिनो दं…",
+  "Cancel":
+    "बातिल खालाम",
+  "Use this photo":
+    "बे सावगारिखौ बाहाय",
+  "Photo saved":
+    "सावगारि दोनबाय",
+  "Copy":
+    "कपि खालाम",
+  "{what} copied to clipboard":
+    "{what} कपि जाबाय",
+  "Could not copy automatically — select the text and copy it manually.":
+    "गावनो कपि जानो हाया — लिरनायखौ सायखना गावनो कपि खालाम।",
+  "Copied":
+    "कपि जाबाय",
+  "Participant ID":
+    "बाहागो लाग्रा ID",
+  "Resume link":
+    "जागायफिननाय लिंक",
+  "Register for virtual oral health screening":
+    "खुगानि भार्चुवेल नायसंनायनि थाखाय मुं थिसन",
+  "Register for free oral health screening":
+    "बेसेन गैयि खुगानि नायसंनायनि थाखाय मुं थिसन",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "मुं थिसननानै सोंनायफोरनि फिन होनायनि उनाव, प्रग्रामनि दलआ फोन एबा भिडिअ' कलजों नोंथांजों सोमोन्दो खालामगोन। जों नोंथांजों खौरां बुंनो हानायनि थाखाय अननानै मोनसे फोन नम्बर हो। सिंथियाव मोनसे केम्प सायख'ब्ला, नोंथांनि खाथियाव थानाय केम्पखौ सायख', जाहाथे नायसंनाय नांगौ जाब्ला बेयाव थांनो हागोन।",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "नोंथांनि सावगारिफोर नायनानै डाक्टरा फलखौ मेसेजजों नङा, फोन कलजों खिथाखोगोन। मुं थिसननायनि उनाव दिन्थिनाय जागायफिननाय लिंकखौ मोजाङै दोन: बेजोंनो नोंथां नोंथांनि सावगारिफोराव फिननो हागोन।",
+  "About one minute to register and two minutes for the questionnaire.":
+    "मुं थिसननो मोटामोटि मिनिट मोनसे आरो सोंनायफोरनि थाखाय मिनिट मोननै नांगौ।",
+  "Already registered? Use your resume link or":
+    "सिगाङावनो मुं थिसनबाय नामा? नोंथांनि जागायफिननाय लिंक खेव एबा",
+  "check your status":
+    "नोंथांनि अवस्था नाय",
 };
 export default d;

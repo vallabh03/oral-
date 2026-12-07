@@ -8,6 +8,7 @@ import { getJson, postJson, sendJson, type ApiError } from "./api";
 import { checkPhoto, FLAG_MESSAGES, type ClientFlag } from "./photoQuality";
 import { TutorialClip, TutorialGate } from "./TutorialClip";
 import { CaseTimeline, type TimelineItem } from "@/components/CaseTimeline";
+import { useLang } from "./i18n";
 
 type CaseImage = { id: string; view: MouthView; flags: ClientFlag[]; submitted: boolean; retakeRequested: boolean; previewUrl: string };
 type CaseData = {
@@ -51,6 +52,7 @@ export function VirtualPhotos({ onSubmitted }: { onSubmitted?: () => void }) {
   const [helpNote, setHelpNote] = useState("");
   const [helpSent, setHelpSent] = useState(false);
   const topRef = useRef<HTMLDivElement>(null);
+  const { t, dir, lang } = useLang();
 
   const load = useCallback(async () => {
     try {
@@ -67,11 +69,11 @@ export function VirtualPhotos({ onSubmitted }: { onSubmitted?: () => void }) {
     if (!file) return;
     setErrors((e) => ({ ...e, [view]: undefined }));
     if (!/^image\/(jpeg|png|webp)$/.test(file.type)) {
-      setErrors((e) => ({ ...e, [view]: "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”." }));
+      setErrors((e) => ({ ...e, [view]: t("Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.") }));
       return;
     }
     if (file.size > MAX_BYTES) {
-      setErrors((e) => ({ ...e, [view]: "This photo is larger than 15 MB. Take it again with the normal camera setting." }));
+      setErrors((e) => ({ ...e, [view]: t("This photo is larger than 15 MB. Take it again with the normal camera setting.") }));
       return;
     }
     const flags = await checkPhoto(file);
@@ -153,34 +155,35 @@ export function VirtualPhotos({ onSubmitted }: { onSubmitted?: () => void }) {
     }
   };
 
-  if (state === "loading") return <div className="skeleton" style={{ height: 220 }} aria-busy="true" aria-label="Loading your photos" />;
+  if (state === "loading") return <div className="skeleton" style={{ height: 220 }} aria-busy="true" aria-label={t("Loading your photos")} />;
   if (state === "expired") {
     return (
       <div className="callout" role="status">
-        <p style={{ marginTop: 0 }}>Your session has ended. Log in with your participant ID and mobile number to continue.</p>
-        <Link className="btn btn-primary" href="/register/login">Log in</Link>
+        <p style={{ marginTop: 0 }}>{t("Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.")}</p>
+        <Link className="btn btn-primary" href="/register/login">{t("Log in")}</Link>
       </div>
     );
   }
-  if (state === "error" || !data) return <div className="error-summary" role="alert"><p style={{ margin: 0 }}>We could not load your photos. Check your connection and try again.</p><button className="btn btn-primary btn-sm" style={{ marginTop: 8 }} onClick={() => void load()}>Try again</button></div>;
+  if (state === "error" || !data) return <div className="error-summary" role="alert"><p style={{ margin: 0 }}>{t("We could not load your photos. Check your connection and try again.")}</p><button className="btn btn-primary btn-sm" style={{ marginTop: 8 }} onClick={() => void load()}>{t("Try again")}</button></div>;
 
   const imagesFor = (v: MouthView) => data.images.filter((i) => i.view === v);
   const recommendedTotal = MOUTH_VIEWS.filter((v) => v.recommended).length;
   const recommendedDone = recommendedTotal - data.missingRecommended.length;
+  const label = (v: MouthView) => t(MOUTH_VIEWS.find((x) => x.value === v)?.label ?? v);
 
   if (!data.canEdit) {
     return (
-      <div ref={topRef} tabIndex={-1} className="stack" style={{ "--stack": "16px", outline: "none" } as React.CSSProperties}>
+      <div ref={topRef} tabIndex={-1} className="stack" style={{ "--stack": "16px", outline: "none" } as React.CSSProperties} dir={dir} lang={lang}>
         <div className="success-state" role="status">
-          <h2 style={{ marginTop: 0 }}>{data.statusLabel}</h2>
-          {data.resultMessage ? <p>{data.resultMessage}</p> : <p>{data.submittedMessage ?? "Thank you. A doctor will review your photos."}</p>}
-          <p className="hint" style={{ marginBottom: 0 }}>Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.</p>
+          <h2 style={{ marginTop: 0 }}>{t(data.statusLabel)}</h2>
+          {data.resultMessage ? <p>{data.resultMessage}</p> : <p>{data.submittedMessage ? t(data.submittedMessage) : t("Thank you. A doctor will review your photos.")}</p>}
+          <p className="hint" style={{ marginBottom: 0 }}>{t("Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.")}</p>
         </div>
-        <div className="vp-thumbs" aria-label="Photos you sent">
-          {data.images.map((i) => <img key={i.id} src={i.previewUrl} alt={`Your photo: ${MOUTH_VIEWS.find((v) => v.value === i.view)?.label}`} loading="lazy" />)}
+        <div className="vp-thumbs" aria-label={t("Photos you sent")}>
+          {data.images.map((i) => <img key={i.id} src={i.previewUrl} alt={t("Your photo: {view}", { view: label(i.view) })} loading="lazy" />)}
         </div>
-        <p className="hint">Questions? Contact {data.clinic.name} at {data.clinic.phone}.</p>
-        <CaseTimeline events={data.timeline} title="Your progress" />
+        <p className="hint">{t("Questions? Contact {clinic} at {phone}.", { clinic: data.clinic.name, phone: data.clinic.phone })}</p>
+        <CaseTimeline events={data.timeline} title={t("Your progress")} t={t} />
       </div>
     );
   }
@@ -188,36 +191,36 @@ export function VirtualPhotos({ onSubmitted }: { onSubmitted?: () => void }) {
   // Photo capture opens only after the guide has been watched to the end.
   if (!data.tutorial.completedAt) {
     return (
-      <div ref={topRef} tabIndex={-1} className="stack" style={{ "--stack": "20px", outline: "none" } as React.CSSProperties}>
+      <div ref={topRef} tabIndex={-1} className="stack" style={{ "--stack": "20px", outline: "none" } as React.CSSProperties} dir={dir} lang={lang}>
         <TutorialGate onDone={() => void load()} />
-        <CaseTimeline events={data.timeline} title="Your progress" />
+        <CaseTimeline events={data.timeline} title={t("Your progress")} t={t} />
       </div>
     );
   }
 
   return (
-    <div ref={topRef} tabIndex={-1} className="stack" style={{ "--stack": "20px", outline: "none" } as React.CSSProperties}>
+    <div ref={topRef} tabIndex={-1} className="stack" style={{ "--stack": "20px", outline: "none" } as React.CSSProperties} dir={dir} lang={lang}>
       {data.status === "more_images_requested" && (
-        <div className="callout callout-warn" role="status"><strong>The doctor needs clearer photos.</strong> Retake the areas marked below, then submit again.</div>
+        <div className="callout callout-warn" role="status"><strong>{t("The doctor needs clearer photos.")}</strong> {t("Retake the areas marked below, then submit again.")}</div>
       )}
-      <TutorialClip step="guide" label="Watch the photo guide again (English, తెలుగు, हिन्दी)" />
+      <TutorialClip step="guide" label={t("Watch the photo guide again (English, తెలుగు, हिन्दी)")} />
       <div className="callout">
-        <strong>Before you start</strong>
+        <strong>{t("Before you start")}</strong>
         <ul style={{ margin: "8px 0 0" }}>
-          <li>Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.</li>
-          <li>Rinse your mouth with water and remove dentures if you can.</li>
-          <li>Hold the phone steady and tap the screen to focus before you take each photo.</li>
-          <li>Keep your whole face out of the photo where possible. Only the mouth is needed.</li>
+          <li>{t("Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.")}</li>
+          <li>{t("Rinse your mouth with water and remove dentures if you can.")}</li>
+          <li>{t("Hold the phone steady and tap the screen to focus before you take each photo.")}</li>
+          <li>{t("Keep your whole face out of the photo where possible. Only the mouth is needed.")}</li>
         </ul>
       </div>
 
       <fieldset className="vp-who">
-        <legend>Who is taking the photos?</legend>
-        <label><input type="radio" name="who" checked={!helper} onChange={() => setHelper(false)} /> I am (front camera)</label>
-        <label><input type="radio" name="who" checked={helper} onChange={() => setHelper(true)} /> Someone is helping me (back camera, clearer)</label>
+        <legend>{t("Who is taking the photos?")}</legend>
+        <label><input type="radio" name="who" checked={!helper} onChange={() => setHelper(false)} /> {t("I am (front camera)")}</label>
+        <label><input type="radio" name="who" checked={helper} onChange={() => setHelper(true)} /> {t("Someone is helping me (back camera, clearer)")}</label>
       </fieldset>
 
-      <p className="vp-progress" role="status"><strong>{recommendedDone} of {recommendedTotal}</strong> recommended photos added · {data.images.length ? "you can submit whenever your photos look clear" : "add at least one photo to submit"}</p>
+      <p className="vp-progress" role="status"><strong>{t("{done} of {total}", { done: recommendedDone, total: recommendedTotal })}</strong> {t("recommended photos added")} · {data.images.length ? t("you can submit whenever your photos look clear") : t("add at least one photo to submit")}</p>
 
       <ol className="vp-list">
         {MOUTH_VIEWS.map((v, idx) => {
@@ -232,35 +235,35 @@ export function VirtualPhotos({ onSubmitted }: { onSubmitted?: () => void }) {
               <MouthDiagram view={v.value} />
               <div className="vp-body">
                 <h3>
-                  <span className="vp-num">{idx + 1}</span> {v.label}{" "}
-                  <span className={`badge ${v.recommended ? "badge-brand" : ""}`}>{v.recommended ? "Recommended" : "Optional"}</span>
-                  {current && !retake && <span className="badge badge-ok">Added ✓</span>}
+                  <span className="vp-num">{idx + 1}</span> {t(v.label)}{" "}
+                  <span className={`badge ${v.recommended ? "badge-brand" : ""}`}>{v.recommended ? t("Recommended") : t("Optional")}</span>
+                  {current && !retake && <span className="badge badge-ok">{t("Added ✓")}</span>}
                 </h3>
-                {retake && <p className="vp-alert" role="alert">The doctor asked for a clearer photo of this area. Please take it again.</p>}
-                <ol className="vp-steps">{v.steps.map((s) => <li key={s}>{s}</li>)}</ol>
-                {VIEW_CLIP[v.value] && <TutorialClip step={VIEW_CLIP[v.value]!} label={`Watch how (short video): ${v.label}`} />}
+                {retake && <p className="vp-alert" role="alert">{t("The doctor asked for a clearer photo of this area. Please take it again.")}</p>}
+                <ol className="vp-steps">{v.steps.map((s) => <li key={s}>{t(s)}</li>)}</ol>
+                {VIEW_CLIP[v.value] && <TutorialClip step={VIEW_CLIP[v.value]!} label={t("Watch how (short video): {view}", { view: t(v.label) })} />}
 
                 {(v.value === "concern" ? imgs : current ? [current] : []).map((i) => (
                   <div key={i.id} className="vp-current">
-                    <img src={i.previewUrl} alt={`Your photo: ${v.label}`} width={120} height={90} />
+                    <img src={i.previewUrl} alt={t("Your photo: {view}", { view: t(v.label) })} width={120} height={90} />
                     <div>
-                      {(notes[v.value]?.length ? notes[v.value]! : i.flags.map((f) => FLAG_MESSAGES[f])).map((m) => <p key={m} className="vp-warn">{m}</p>)}
-                      {!i.submitted && <button type="button" className="btn btn-ghost btn-sm" onClick={() => void remove(i)}>Remove</button>}
+                      {(notes[v.value]?.length ? notes[v.value]! : i.flags.map((f) => FLAG_MESSAGES[f])).map((m) => <p key={m} className="vp-warn">{t(m)}</p>)}
+                      {!i.submitted && <button type="button" className="btn btn-ghost btn-sm" onClick={() => void remove(i)}>{t("Remove")}</button>}
                     </div>
                   </div>
                 ))}
 
                 {p ? (
                   <div className="vp-pending">
-                    <img src={p.url} alt={`New photo, not yet saved: ${v.label}`} />
+                    <img src={p.url} alt={t("New photo, not yet saved: {view}", { view: t(v.label) })} />
                     <div>
-                      {p.flags.length ? p.flags.map((f) => <p key={f} className="vp-warn">{FLAG_MESSAGES[f]}</p>) : <p className="hint">Looks clear. Check the area is visible, then save.</p>}
+                      {p.flags.length ? p.flags.map((f) => <p key={f} className="vp-warn">{t(FLAG_MESSAGES[f])}</p>) : <p className="hint">{t("Looks clear. Check the area is visible, then save.")}</p>}
                       {pct !== undefined ? (
-                        <div className="progress-bar" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label={`Uploading ${v.label}`}><span style={{ width: `${pct}%` }} /></div>
+                        <div className="progress-bar" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label={t("Uploading {view}", { view: t(v.label) })}><span style={{ width: `${pct}%` }} /></div>
                       ) : (
                         <div className="cluster">
-                          <button type="button" className="btn btn-primary btn-sm" onClick={() => void upload(v.value)}>{errors[v.value] ? "Try again" : p.flags.length ? "Use anyway" : "Save photo"}</button>
-                          <button type="button" className="btn btn-secondary btn-sm" onClick={() => discard(v.value)}>Retake</button>
+                          <button type="button" className="btn btn-primary btn-sm" onClick={() => void upload(v.value)}>{errors[v.value] ? t("Try again") : p.flags.length ? t("Use anyway") : t("Save photo")}</button>
+                          <button type="button" className="btn btn-secondary btn-sm" onClick={() => discard(v.value)}>{t("Retake")}</button>
                         </div>
                       )}
                     </div>
@@ -268,11 +271,11 @@ export function VirtualPhotos({ onSubmitted }: { onSubmitted?: () => void }) {
                 ) : (v.value !== "concern" || canAddConcern) && (
                   <div className="cluster">
                     <label className="btn btn-primary btn-sm vp-file">
-                      {current ? "Retake photo" : "Take photo"}
+                      {current ? t("Retake photo") : t("Take photo")}
                       <input type="file" accept="image/jpeg,image/png,image/webp" capture={helper ? "environment" : "user"} onChange={(e) => { void choose(v.value, e.target.files?.[0]); e.target.value = ""; }} />
                     </label>
                     <label className="btn btn-secondary btn-sm vp-file">
-                      Choose from gallery
+                      {t("Choose from gallery")}
                       <input type="file" accept="image/jpeg,image/png,image/webp" onChange={(e) => { void choose(v.value, e.target.files?.[0]); e.target.value = ""; }} />
                     </label>
                   </div>
@@ -287,27 +290,27 @@ export function VirtualPhotos({ onSubmitted }: { onSubmitted?: () => void }) {
       {submitError && <div className="error-summary" role="alert"><p style={{ margin: 0 }}>{submitError}</p></div>}
       <div className="vp-actions">
         <button type="button" className="btn btn-primary" disabled={submitting || !data.images.length} onClick={() => void submit()}>
-          {submitting ? "Submitting…" : "Submit for doctor review"}
+          {submitting ? t("Submitting…") : t("Submit for doctor review")}
         </button>
-        <button type="button" className="btn btn-secondary" onClick={() => setHelpOpen((o) => !o)} aria-expanded={helpOpen}>Need help?</button>
+        <button type="button" className="btn btn-secondary" onClick={() => setHelpOpen((o) => !o)} aria-expanded={helpOpen}>{t("Need help?")}</button>
       </div>
       {data.missingRecommended.length > 0 && data.images.length > 0 && !data.assistanceRequested && (
-        <p className="hint">Not added yet: {data.missingRecommended.map((v) => MOUTH_VIEWS.find((x) => x.value === v)?.label ?? v).join(", ")}. You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.</p>
+        <p className="hint">{t("Not added yet: {views}.", { views: data.missingRecommended.map(label).join(", ") })} {t("You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.")}</p>
       )}
       {helpOpen && (
         <div className="card stack" style={{ "--stack": "10px" } as React.CSSProperties}>
           {helpSent || data.assistanceRequested ? (
-            <p role="status" style={{ margin: 0 }}>We have noted that you need help. You can also call {data.clinic.name} at {data.clinic.phone}. You may now submit the photos you have.</p>
+            <p role="status" style={{ margin: 0 }}>{t("We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.", { clinic: data.clinic.name, phone: data.clinic.phone })}</p>
           ) : (
             <>
-              <label htmlFor="help-note">Tell us what is difficult (optional)</label>
-              <textarea id="help-note" rows={3} maxLength={500} value={helpNote} onChange={(e) => setHelpNote(e.target.value)} placeholder="e.g. I cannot photograph under my tongue" />
-              <div className="cluster"><button type="button" className="btn btn-primary btn-sm" onClick={() => void askHelp()}>Request help</button><span className="hint">Or call {data.clinic.name} at {data.clinic.phone}.</span></div>
+              <label htmlFor="help-note">{t("Tell us what is difficult (optional)")}</label>
+              <textarea id="help-note" rows={3} maxLength={500} value={helpNote} onChange={(e) => setHelpNote(e.target.value)} placeholder={t("e.g. I cannot photograph under my tongue")} />
+              <div className="cluster"><button type="button" className="btn btn-primary btn-sm" onClick={() => void askHelp()}>{t("Request help")}</button><span className="hint">{t("Or call {clinic} at {phone}.", { clinic: data.clinic.name, phone: data.clinic.phone })}</span></div>
             </>
           )}
         </div>
       )}
-      <CaseTimeline events={data.timeline} title="Your progress" />
+      <CaseTimeline events={data.timeline} title={t("Your progress")} t={t} />
     </div>
   );
 }

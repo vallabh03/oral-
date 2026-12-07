@@ -323,5 +323,281 @@ const d: Dictionary = {
     "मसुदो अणकार – आढावो चालू आसा. कितेंय स्पश्ट नासल्यार इंग्लीश मजकूर लागू जातलो.",
   "English (official version):":
     "इंग्लीश (अधिकृत आवृत्ती):",
+  "I agree to all the statements below":
+    "हांव सकयल्या सगळ्या विधानांक मान्यताय दिता",
+  "Please read them. You can untick any optional one.":
+    "उपकार करून तीं वाचात. खंयचीय ऐच्छीक खूण तुमी काडूंक शकतात.",
+  "Skip for now":
+    "आतां सोडात",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "तुमी प्रस्नावळ सोडल्या. ती उपरांत तुमच्या स्थिती पानावयल्यान पुराय करूं येता, वा शिबिराचे कर्मचारी तुमकां हे प्रस्न विचारतले.",
+  "Registration complete":
+    "नोंदणी पुराय जाली",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "उपकार करून JPEG, PNG वा WebP फोटो वापरात. iPhone चेर, Settings › Camera › Formats हांगा “Most Compatible” (सगळ्यांत सुसंगत) वेंचात.",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "हो फोटो 15 MB परस व्हड आसा. कॅमेऱ्याच्या सादारण सेटिंगान तो परत काडात.",
+  "Loading your photos":
+    "तुमचे फोटो लोड जातात",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "तुमचें सत्र सोंपलां. फुडें वचपाक परत सुरू करपाची लिंक उगडात, वा तुमचो वांटेकार ID आनी मोबायल नंबर वापरून लॉग इन करात.",
+  "We could not load your photos. Check your connection and try again.":
+    "आमी तुमचे फोटो लोड करूंक शकलेनात. तुमचें इंटरनेट कनेक्शन तपासात आनी परत यत्न करात.",
+  "Try again":
+    "परत यत्न करात",
+  "Thank you. A doctor will review your photos.":
+    "देव बरें करूं. डॉक्टर तुमचे फोटो पळयतलो.",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "फोटोवयल्यान केल्ली तपासणी तोंडाचो दुयेंस ना हें नक्की सांगूंक शकना. तुमकां दोन सुमानां परस चड तेंप उरपी घाय, गांठ, तांबडो वा धवो चट्टो वा रगत वचप आसल्यार, उपकार करून प्रत्यक्ष डॉक्टराक दाखयात. आमच्या संदेशाची वाट पळोवंक नाकात.",
+  "Photos you sent":
+    "तुमी धाडिल्ले फोटो",
+  "Your photo: {view}":
+    "तुमचो फोटो: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "कांय प्रस्न? {clinic} कडेन {phone} चेर संपर्क करात.",
+  "Your progress":
+    "तुमची प्रगती",
+  "The doctor needs clearer photos.":
+    "डॉक्टराक चड स्पश्ट फोटो जाय.",
+  "Retake the areas marked below, then submit again.":
+    "सकयल खूण केल्ल्या भागांचे फोटो परत काडात, मागीर परत धाडात.",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "फोटो मार्गदर्शक परत पळयात (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "सुरू करचे आदीं",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "जनेलांतल्यान येवपी दिसाचो उजवाड वा खूब उजवाड दिवपी दिवो वापरात. फ्लॅशाक लागून फोटो चकचकता जाल्यार फ्लॅश वापरूं नाकात.",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "उदकान तोंड खळखळून धुवात आनी जमत जाल्यार कवळी (नकली दांत) काडात.",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "फोन थीर धरात आनी दरेक फोटो काडचे आदीं फोकस करपाक स्क्रीनाचेर टॅप करात.",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "जमत जाल्यार पुराय चेहरो फोटोंत येवंक दिवंक नाकात. फकत तोंड जाय.",
+  "Who is taking the photos?":
+    "फोटो कोण काडटा?",
+  "I am (front camera)":
+    "हांव (फुडलो कॅमेरा)",
+  "Someone is helping me (back camera, clearer)":
+    "कोणूय म्हाका आदार करता (फाटलो कॅमेरा, चड स्पश्ट)",
+  "{done} of {total}":
+    "{total} पयकी {done}",
+  "recommended photos added":
+    "सुचयल्ले फोटो जोडल्यात",
+  "you can submit whenever your photos look clear":
+    "तुमचे फोटो स्पश्ट दिसले की तुमी केन्नाय धाडूं येता",
+  "add at least one photo to submit":
+    "धाडपाक उण्यांत उणो एक फोटो जोडात",
+  "Recommended":
+    "सुचयल्लें",
+  "Added ✓":
+    "जोडलां ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "डॉक्टरान ह्या भागाचो चड स्पश्ट फोटो मागला. उपकार करून तो परत काडात.",
+  "Watch how (short video): {view}":
+    "कसो काडचो तें पळयात (ल्हान व्हिडियो): {view}",
+  "Remove":
+    "काडून उडयात",
+  "New photo, not yet saved: {view}":
+    "नवो फोटो, अजून सांभाळूंक ना: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "स्पश्ट दिसता. तो भाग दिसता काय तें तपासात, मागीर सांभाळात.",
+  "Uploading {view}":
+    "{view} अपलोड जाता",
+  "Use anyway":
+    "तरीय वापरात",
+  "Save photo":
+    "फोटो सांभाळात",
+  "Retake":
+    "परत काडात",
+  "Retake photo":
+    "फोटो परत काडात",
+  "Take photo":
+    "फोटो काडात",
+  "Choose from gallery":
+    "गॅलरींतल्यान वेंचात",
+  "Submit for doctor review":
+    "डॉक्टराच्या आढाव्या खातीर धाडात",
+  "Need help?":
+    "आदार जाय?",
+  "Not added yet: {views}.":
+    "अजून जोडूंक नात: {views}.",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "तुमी तरीय धाडूं येता; गरज पडल्यार डॉक्टर आनीक फोटो मागतलो. एखादो फोटो काडूंक जमना जाल्यार, “आदार जाय?” वेंचात.",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "तुमकां आदार जाय हाची आमी नोंद घेतल्या. तुमी {clinic} क {phone} चेर फोनय करूं येता. आतां तुमचे कडेन आशिल्ले फोटो तुमी धाडूं येता.",
+  "Tell us what is difficult (optional)":
+    "कितें कठीण दिसता तें आमकां सांगात (ऐच्छिक)",
+  "e.g. I cannot photograph under my tongue":
+    "देखीक, म्हाका जिबे सकयल फोटो काडूंक जमना",
+  "Request help":
+    "आदार मागात",
+  "Or call {clinic} at {phone}.":
+    "वा {clinic} क {phone} चेर फोन करात.",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "पांवडो 1: फोटो मार्गदर्शक पळयात ({seconds} सेकंद)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "तुमच्या स्वताच्या फोनान पांच फोटो कशे काडचे तें हें मार्गदर्शक दाखयता. तुमची भास वेंचात आनी तें पळयात, वा तुमकां आदींच खबर आसल्यार तें सोडात.",
+  "Guide watched":
+    "मार्गदर्शक पळयलें",
+  "Guide finished. You can start taking photos.":
+    "मार्गदर्शक सोंपलें. आतां तुमी फोटो काडपाक सुरवात करूं येता.",
+  "{seconds} of {total} seconds watched":
+    "{total} पयकी {seconds} सेकंद पळयले",
+  "Read the guide as text":
+    "मार्गदर्शक बरोवन वाचात",
+  "Start taking photos":
+    "फोटो काडपाक सुरवात करात",
+  "Skip video":
+    "व्हिडियो सोडात",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "हें मार्गदर्शक फकत फोटो कशे काडचे तें दाखयता. हो संमती फॉर्म न्हय.",
+  "Virtual screening":
+    "व्हर्च्युअल तपासणी",
+  "Your mouth photos":
+    "तुमच्या तोंडाचे फोटो",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "दरेक भागाचो फोटो काडात वा अपलोड करात. डॉक्टर तुमच्या जापां वांगडा ते पळयतलो.",
+  "Front view":
+    "फुडलो भाग",
+  "Face a window or bright light.":
+    "जनेलाच्या वा खूब उजवाडाच्या मुखार तोंड करून रावात.",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "तुमचे दांत, हिरडे आनी जीब दिसतले अशें तोंड व्हडलें उगडात.",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "फोन तोंडा मुखार सरळ, सुमार एका वितीच्या अंतराचेर धरात.",
+  "Left-side view":
+    "दावी वट",
+  "Open your mouth wide.":
+    "तोंड व्हडलें उगडात.",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "नितळ बोटान वा कुलेरान तुमचो दावो गाल भायर ओडात.",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "कॅमेरो त्या वटेच्या गालाच्या भितरल्या भागाचेर, दांतांचेर आनी हिरड्यांचेर धरात.",
+  "Right-side view":
+    "उजवी वट",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "नितळ बोटान वा कुलेरान तुमचो उजवो गाल भायर ओडात.",
+  "Upper mouth view":
+    "तोंडाचो वयलो भाग",
+  "Tilt your head back and open wide.":
+    "तकली फाटीं व्हरात आनी तोंड व्हडलें उगडात.",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "तोंडाचें टाळें आनी वयले हिरडे दिसतले अशें कॅमेरो वयर धरात.",
+  "A helper makes this easier.":
+    "कोणूय आदाराक आसल्यार हें सोपें जाता.",
+  "Lower mouth view":
+    "तोंडाचो सकयलो भाग",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "तोंड उगडात आनी जिबेचें तोंक वयर उखलून टाळ्याक लायात.",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "जिबे सकयलो भाग, तोंडाचो तळ आनी सकयले हिरडे दिसतले अशें कॅमेरो सकयल धरात.",
+  "Only as far as is comfortable.":
+    "फकत जितलें सुखान जमता तितलेंच.",
+  "Any area that worries you":
+    "तुमकां काळजी दिसता असो खंयचोय भाग",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "तुमच्या तोंडांत खंयय घाय, चट्टो, गांठ वा फोड आसल्यार, ताचो लागसून फोटो काडात.",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "फोटो स्पश्ट (फोकसांत) दवरात: फोटो काडचे आदीं स्क्रीनाचेर त्या भागाचेर टॅप करात.",
+  "Waiting for photos":
+    "फोटोंची वाट पळयतात",
+  "Pending Review":
+    "आढावो बाकी",
+  "In Review":
+    "आढावो चालू आसा",
+  "New photos requested":
+    "नवे फोटो मागल्यात",
+  "Reviewed":
+    "आढावो जालो",
+  "Closed":
+    "बंद",
+  "Follow-up Required":
+    "फुडली पळोवणी गरजेची",
+  "Unable to Assess":
+    "मूल्यमापन करूंक जालें ना",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "हो फोटो चड काळोख दिसता. जनेला लागीं वचात वा दिवो लायात, मागीर परत काडात.",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "हो फोटो चड उजळ वा फिको दिसता. फ्लॅश वा दिवो थेट कॅमेऱ्या कडेन धरूं नाकात.",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "हो फोटो धुसुर दिसता. फोन थीर धरात, फोकस करपाक स्क्रीनाचेर टॅप करात, मागीर परत काडात.",
+  "Registered":
+    "नोंदणी जाली",
+  "Questionnaire Completed":
+    "प्रस्नावळ पुराय जाली",
+  "Required Consents Recorded":
+    "गरजेच्यो संमती नोंद केल्यो",
+  "Tutorial Skipped":
+    "मार्गदर्शक सोडलें",
+  "Tutorial Completed":
+    "मार्गदर्शक पुराय पळयलें",
+  "Five Photos Captured":
+    "पांच फोटो काडले",
+  "Photo Upload Completed":
+    "फोटो अपलोड पुराय जालें",
+  "Submitted for Doctor Review":
+    "डॉक्टराच्या आढाव्या खातीर धाडलां",
+  "Doctor Review Started":
+    "डॉक्टराचो आढावो सुरू जालो",
+  "Doctor Review Completed":
+    "डॉक्टराचो आढावो पुराय जालो",
+  "Follow-up Notification Sent":
+    "फुडल्या पळोवणेची सुचोवणी धाडली",
+  "Not yet":
+    "अजून ना",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "कॅमेऱ्याची परवानगी मेळूंक ना. ब्राउझराच्या सेटिंगांत कॅमेऱ्याक परवानगी दियात, वा आदीं सावन आशिल्लो फोटो अपलोड करात.",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "ह्या डिव्हायसार कॅमेरा ना. तुमी आदीं सावन आशिल्लो फोटो अपलोड करूं येता.",
+  "Please choose an image file.":
+    "उपकार करून फोटोची फायल वेंचात.",
+  "That file is too large. Please choose a smaller photo.":
+    "ही फायल खूब व्हड आसा. उपकार करून ल्हान फोटो वेंचात.",
+  "That photo could not be read. Please try another one.":
+    "हो फोटो उगडूंक जालो ना. उपकार करून दुसरो फोटो वेंचात.",
+  "Upload failed. Please try again.":
+    "अपलोड जालें ना. उपकार करून परत यत्न करात.",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "बऱ्या उजवाडांत कॅमेऱ्याकडेन पळयात. काळो चश्मो वा हेल्मेट काडात.",
+  "Uploading… {progress}%":
+    "अपलोड जाता… {progress}%",
+  "Open camera":
+    "कॅमेरा उगडात",
+  "Upload a photo":
+    "फोटो अपलोड करात",
+  "Starting camera…":
+    "कॅमेरा सुरू जाता…",
+  "Cancel":
+    "रद्द करात",
+  "Use this photo":
+    "हो फोटो वापरात",
+  "Photo saved":
+    "फोटो सांभाळ्ळो",
+  "Copy":
+    "कॉपी करात",
+  "{what} copied to clipboard":
+    "कॉपी जालें: {what}",
+  "Could not copy automatically — select the text and copy it manually.":
+    "आपसूक कॉपी जालें ना — मजकूर वेंचून तुमी स्वता कॉपी करात.",
+  "Copied":
+    "कॉपी जालें",
+  "Participant ID":
+    "वांटेकार ID",
+  "Resume link":
+    "परत सुरू करपाची लिंक",
+  "Register for virtual oral health screening":
+    "तोंडाच्या भलायकेच्या व्हर्च्युअल तपासणे खातीर नोंदणी करात",
+  "Register for free oral health screening":
+    "तोंडाच्या भलायकेच्या फुकट तपासणे खातीर नोंदणी करात",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "नोंदणी करून प्रस्नावळीचीं जापां दिल्या उपरांत, कार्यक्रमाची टीम तुमकां फोन वा व्हिडिओ कॉलार संपर्क करतली. आमी तुमचे कडेन उलोवंक शकचें म्हूण उपकार करून फोन नंबर दियात. सकयल शिबीर वेंचतात जाल्यार, तुमच्या सगळ्यांत लागींचें शिबीर वेंचात, तपासणेची गरज पडल्यार थंय वचूंक येवचें म्हूण.",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "तुमचे फोटो पळोवन डॉक्टर निकाल मेसेजान न्हय, फोन कॉलार सांगतलो. नोंदणे उपरांत दिसपी परत सुरू करपाची लिंक जतनायेन दवरात: तिचे वरवींच तुमी तुमच्या फोटोंकडेन परत येवंक शकतात.",
+  "About one minute to register and two minutes for the questionnaire.":
+    "नोंदणेक सुमार एक मिनीट आनी प्रस्नावळीक दोन मिनटां लागतात.",
+  "Already registered? Use your resume link or":
+    "आदींच नोंदणी केल्या? तुमची परत सुरू करपाची लिंक उगडात वा",
+  "check your status":
+    "तुमची स्थिती पळयात",
 };
 export default d;

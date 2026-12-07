@@ -280,6 +280,17 @@ export function RegistrationForm({ endpoint, camps, staffMode = false, screening
         <section aria-labelledby="reg-step-heading">
           <h2 id="reg-step-heading" tabIndex={-1} style={{ fontSize: "var(--step-2)" }}>{t("Consent")}</h2>
           <p className="hint" style={{ marginBottom: 12 }}>{v.screeningMode === "virtual" && virtualPhotos ? t("The first four are required.") : t("The first two are required.")} {t("The others are optional and can be withdrawn at any time.")}</p>
+          {(() => {
+            // One tap ticks every consent shown; each statement stays listed below and can be unticked.
+            const keys: (keyof Values["consents"])[] = ["registration", "screening", ...(v.screeningMode === "virtual" && virtualPhotos ? (["remoteImages", "reviewNotifications"] as const) : []), "photo", "followupContact", "whatsappReport"];
+            const all = keys.every((k) => v.consents[k]);
+            return (
+              <label className="choice" htmlFor="c-all" style={{ fontWeight: 500, marginBottom: 12 }}>
+                <input id="c-all" type="checkbox" checked={all} onChange={(e) => setV((x) => ({ ...x, consents: { ...x.consents, ...Object.fromEntries(keys.map((k) => [k, e.target.checked])) } }))} />
+                <span>{t("I agree to all the statements below")}<small className="hint" style={{ display: "block", fontWeight: 400 }}>{t("Please read them. You can untick any optional one.")}</small></span>
+              </label>
+            );
+          })()}
           <fieldset>
             <legend>{t("Required")}</legend>
             {(["registration", "screening"] as const).map((k) => (

@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useLang } from "./i18n";
 import { Icon } from "../Icon";
 import { newKey, uploadImage, type ApiError } from "./api";
 
@@ -72,6 +73,8 @@ type Props = {
 
 export function CameraCapture({ uploadUrl, onUploaded, onSkip, subjectLabel = "your face", variant = "identity" }: Props) {
   const clinical = variant === "clinical";
+  // Participant screens follow the chosen language; staff screens (no language provider) stay English.
+  const { t } = useLang();
   const video = useRef<HTMLVideoElement>(null);
   const stream = useRef<MediaStream | null>(null);
   const fileInput = useRef<HTMLInputElement>(null);
@@ -131,8 +134,8 @@ export function CameraCapture({ uploadUrl, onUploaded, onSkip, subjectLabel = "y
     } catch (e) {
       const denied = (e as DOMException)?.name === "NotAllowedError";
       setError(denied
-        ? "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead."
-        : "No camera is available on this device. You can upload an existing image instead.");
+        ? t("Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.")
+        : t("No camera is available on this device. You can upload an existing image instead."));
     }
   };
 
@@ -149,7 +152,7 @@ export function CameraCapture({ uploadUrl, onUploaded, onSkip, subjectLabel = "y
     const f = e.target.files?.[0];
     e.target.value = "";
     if (!f) return;
-    if (!/^image\//.test(f.type)) return setError("Please choose an image file.");
+    if (!/^image\//.test(f.type)) return setError(t("Please choose an image file."));
     if (clinical) {
       if (!/^image\/(jpeg|png|webp)$/.test(f.type)) return setError("Use a JPEG, PNG or WebP image. On iPhone, set Camera › Formats to “Most Compatible”.");
       if (f.size > CLINICAL_MAX_BYTES) return setError("That image is larger than 15 MB. Choose a smaller file.");
@@ -158,14 +161,14 @@ export function CameraCapture({ uploadUrl, onUploaded, onSkip, subjectLabel = "y
       setError("");
       return;
     }
-    if (f.size > 25 * 1024 * 1024) return setError("That file is too large. Please choose a smaller photo.");
+    if (f.size > 25 * 1024 * 1024) return setError(t("That file is too large. Please choose a smaller photo."));
     try {
       const blob = await fileToBlob(f);
       setPreview({ blob, url: URL.createObjectURL(blob) });
       setMode("preview");
       setError("");
     } catch {
-      setError("That photo could not be read. Please try another one.");
+      setError(t("That photo could not be read. Please try another one."));
     }
   };
 
@@ -186,7 +189,7 @@ export function CameraCapture({ uploadUrl, onUploaded, onSkip, subjectLabel = "y
       setMode("done");
       onUploaded(r.id);
     } catch (e) {
-      setError((e as ApiError).message || "Upload failed. Please try again.");
+      setError((e as ApiError).message || t("Upload failed. Please try again."));
       setMode("preview");
     }
   };
@@ -203,39 +206,39 @@ export function CameraCapture({ uploadUrl, onUploaded, onSkip, subjectLabel = "y
         {(mode === "preview" || mode === "uploading" || mode === "done") && preview && <img src={preview.url} alt={`Captured photo of ${subjectLabel}`} />}
         {mode === "idle" && (
           <div style={{ display: "grid", placeItems: "center", height: "100%", color: "#ddd", textAlign: "center", padding: 20 }}>
-            <div><Icon name="camera" size={48} /><p style={{ marginTop: 8 }}>{clinical ? "Photograph only the affected area: close up, in focus and in good light. Avoid the participant’s full face." : "Face the camera in good light. Remove sunglasses or a helmet."}</p></div>
+            <div><Icon name="camera" size={48} /><p style={{ marginTop: 8 }}>{clinical ? "Photograph only the affected area: close up, in focus and in good light. Avoid the participant’s full face." : t("Face the camera in good light. Remove sunglasses or a helmet.")}</p></div>
           </div>
         )}
       </div>
       {mode === "uploading" && (
         <div>
           <div className="progress-bar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progress} aria-label="Upload progress"><span style={{ "--w": `${progress}%` } as React.CSSProperties} /></div>
-          <p className="hint">Uploading… {progress}%</p>
+          <p className="hint">{t("Uploading… {progress}%", { progress })}</p>
         </div>
       )}
       {error && <p className="field-error" role="alert">{error}</p>}
       <div className="cluster" style={{ justifyContent: "center" }}>
         {mode === "idle" && (
           <>
-            <button type="button" className="btn btn-primary" onClick={start}><Icon name="camera" /> Open camera</button>
-            <button type="button" className="btn btn-ghost" onClick={() => fileInput.current?.click()}>{clinical ? "Upload an existing image" : "Upload a photo"}</button>
-            {onSkip && <button type="button" className="btn btn-ghost" onClick={onSkip}>Skip for now</button>}
+            <button type="button" className="btn btn-primary" onClick={start}><Icon name="camera" /> {t("Open camera")}</button>
+            <button type="button" className="btn btn-ghost" onClick={() => fileInput.current?.click()}>{clinical ? "Upload an existing image" : t("Upload a photo")}</button>
+            {onSkip && <button type="button" className="btn btn-ghost" onClick={onSkip}>{t("Skip for now")}</button>}
           </>
         )}
         {mode === "live" && (
           <>
-            <button type="button" className="btn btn-primary" onClick={snap} disabled={!ready} aria-busy={!ready}>{ready ? (clinical ? "Take close-up photo" : "Take photo") : "Starting camera…"}</button>
-            <button type="button" className="btn btn-ghost" onClick={() => { stop(); setMode("idle"); }}>Cancel</button>
+            <button type="button" className="btn btn-primary" onClick={snap} disabled={!ready} aria-busy={!ready}>{ready ? (clinical ? "Take close-up photo" : t("Take photo")) : t("Starting camera…")}</button>
+            <button type="button" className="btn btn-ghost" onClick={() => { stop(); setMode("idle"); }}>{t("Cancel")}</button>
           </>
         )}
         {mode === "preview" && (
           <>
-            <button type="button" className="btn btn-primary" onClick={upload}>{clinical ? "Save image" : "Use this photo"}</button>
-            <button type="button" className="btn btn-ghost" onClick={retake}>Retake</button>
+            <button type="button" className="btn btn-primary" onClick={upload}>{clinical ? "Save image" : t("Use this photo")}</button>
+            <button type="button" className="btn btn-ghost" onClick={retake}>{t("Retake")}</button>
             {clinical && <button type="button" className="btn btn-ghost" onClick={() => { retake(); onSkip?.(); }}>Discard</button>}
           </>
         )}
-        {mode === "done" && <p className="badge badge-ok" role="status"><Icon name="check" size={16} /> {clinical ? "Image saved" : "Photo saved"}</p>}
+        {mode === "done" && <p className="badge badge-ok" role="status"><Icon name="check" size={16} /> {clinical ? "Image saved" : t("Photo saved")}</p>}
       </div>
       <input ref={fileInput} type="file" accept="image/jpeg,image/png,image/webp" capture={clinical ? "environment" : "user"} hidden onChange={onFile} />
     </div>

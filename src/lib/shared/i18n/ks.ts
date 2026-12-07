@@ -323,5 +323,281 @@ const d: Dictionary = {
     "مسودٕ ترجمہٕ — جایزٕ تحت۔ اگر کانٛہہ کَتھ صاف نہٕ آسہِ، تیٚلہِ چھُ انگریٖزی متن لاگو۔",
   "English (official version):":
     "انگریٖزی (سرکٲری ورژن):",
+  "I agree to all the statements below":
+    "بہٕ چھُس بۄنہٕ دِتمتین سارنی بیانن سٕتۍ متفق",
+  "Please read them. You can untick any optional one.":
+    "مہربٲنی کٔرِتھ پرٛٮ۪ہِو یِم۔ توٚہۍ ہیٚکِو کانٛہہ تہِ اختیٲری نشان ہٹٲوِتھ۔",
+  "Skip for now":
+    "وۄنہِ ترٛٲوِو",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "توٚہۍ ترٛوٲو سوالنامہ۔ توٚہۍ ہیٚکِو یہِ پَتہٕ پننہِ اسٹیٹس صفحہٕ پیٹھٕ مکمل کٔرِتھ، یا کیمپُک عملہ پرٛژھِ توٚہہِ یِم سوال۔",
+  "Registration complete":
+    "رجسٹریشن گۆو مکمل",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "مہربٲنی کٔرِتھ JPEG، PNG یا WebP فوٹو استعمال کٔرِو۔ iPhone پیٚٹھ Settings › Camera › Formats منٛز ژارِو “Most Compatible” (سارِوٕے کھۄتہٕ موافق)۔",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "یہِ فوٹو چھُ 15 MB کھۄتہٕ بوٚڈ۔ کیمرُک عام سیٹِنگ تھٲوِتھ تُلِو دوبارٕ فوٹو۔",
+  "Loading your photos":
+    "تُہٕنز فوٹو چھےٚ لوڈ گژھان",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "تُہُنٛد سیشن گوٚو ختم۔ جٲری تھاونہٕ خٲطرٕ کھولِو پنُن دوبارٕ شروع کرنُک لِنک، یا پنٕنہِ شرکت کار ID تہٕ موبائل نمبرٕ سٕتۍ کٔرِو لاگ اِن۔",
+  "We could not load your photos. Check your connection and try again.":
+    "أسۍ ہیٚکٕ نہٕ تُہٕنز فوٹو لوڈ کٔرِتھ۔ پنُن انٹرنیٹ کنکشن چیک کٔرِو تہٕ دوبارٕ کوشش کٔرِو۔",
+  "Try again":
+    "دوبارٕ کوشش کٔرِو",
+  "Thank you. A doctor will review your photos.":
+    "شُکریہ۔ اکھ ڈاکٹر کرِ تُہٕنزن فوٹون ہُنٛد جایزٕ۔",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "فوٹو ذٕریعہٕ جانٛچ سٕتۍ ہیٚکہِ نہٕ یہِ یقینی بَنٲوِتھ زِ آسس منٛز چھےٚ نہٕ کانٛہہ بیمٲری۔ اگر تۄہہِ زٕ ہفتن کھۄتہٕ زیادٕ وقتہٕ پیٚٹھہٕ زخم، گَنٛڑ، وۄزُل یا سفید داغ یا خون یِنُن چھُ، تیٚلہِ مہربٲنی کٔرِتھ پانہٕ گژھِتھ ڈاکٹرس ہاوِو۔ سانہِ پیغامُک انتظار مَہ کٔرِو۔",
+  "Photos you sent":
+    "تُہٕنز سوزمٕژ فوٹو",
+  "Your photo: {view}":
+    "تُہٕنز فوٹو: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "کانٛہہ سوال؟ {clinic} سٕتۍ کٔرِو {phone} پیٚٹھ رابطہٕ۔",
+  "Your progress":
+    "تُہٕنز پیش رفت",
+  "The doctor needs clearer photos.":
+    "ڈاکٹرس چھےٚ زیادٕ صاف فوٹو ضرورت۔",
+  "Retake the areas marked below, then submit again.":
+    "بۄنہٕ نشان کرنہٕ آمتیٚن حِصَن ہٕنز فوٹو تُلِو دوبارٕ، پَتہٕ سوزِو دوبارٕ۔",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "فوٹو گائیڈ وُچھِو دوبارٕ (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "شروع کرنہٕ برونٛہہ",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "دارِ منٛزٕ یِنہٕ وٲلۍ دۄہٕچ گاش یا تیز بَتی استعمال کٔرِو۔ اگر فلیشہٕ سٕتۍ فوٹو چمکان چھےٚ، تیٚلہِ مَہ کٔرِو فلیش استعمال۔",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "آبہٕ سٕتۍ کٔرِو آس صاف (کُلہٕ کٔرِو) تہٕ اگر ہیٚکِو، نقلی دَنٛد کڈِو۔",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "فون تھٲوِو مضبوٗط تہٕ پرٛتھ فوٹو تُلنہٕ برونٛہہ فوکس کرنہٕ خٲطرٕ کٔرِو سکرینس پیٚٹھ ٹیپ۔",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "یوٚتام ہیٚکِو، پوٗرٕ بُتھ مَہ اَنِو فوٹوس منٛز۔ صرف آسٕچ چھےٚ ضرورت۔",
+  "Who is taking the photos?":
+    "فوٹو کُس چھُ تُلان؟",
+  "I am (front camera)":
+    "بہٕ پانہٕ (برونٛہِم کیمرا)",
+  "Someone is helping me (back camera, clearer)":
+    "کانٛہہ چھُ میٲنۍ مدد کران (پَتِم کیمرا، زیادٕ صاف)",
+  "{done} of {total}":
+    "{total} منٛزٕ {done}",
+  "recommended photos added":
+    "تجویز کرنہٕ آمژٕ فوٹو شٲمِل",
+  "you can submit whenever your photos look clear":
+    "یوٚت تُہٕنز فوٹو صاف باسن، توٚہۍ ہیٚکِو کُنہِ تہِ وِزِ سوٗزِتھ",
+  "add at least one photo to submit":
+    "سوزنہٕ خٲطرٕ کٔرِو کم از کم اکھ فوٹو شٲمِل",
+  "Recommended":
+    "تجویز کرنہٕ آمُت",
+  "Added ✓":
+    "شٲمِل ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "ڈاکٹرن چھےٚ یتھ حِصس ہٕنز زیادٕ صاف فوٹو مَنٛگمٕژ۔ مہربٲنی کٔرِتھ تُلِو یہِ دوبارٕ۔",
+  "Watch how (short video): {view}":
+    "وُچھِو کِتھٕ پٲٹھۍ (لۄکُٹ ویڈیو): {view}",
+  "Remove":
+    "ہٹٲوِو",
+  "New photo, not yet saved: {view}":
+    "نٔو فوٹو، وۄنۍ تام محفوظ نہٕ: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "صاف چھےٚ باسان۔ وُچھِو زِ حِصہٕ چھُ نَظرِ یِوان، پَتہٕ کٔرِو محفوظ۔",
+  "Uploading {view}":
+    "{view} چھےٚ اپلوڈ گژھان",
+  "Use anyway":
+    "تیٚلہِ تہِ استعمال کٔرِو",
+  "Save photo":
+    "فوٹو محفوظ کٔرِو",
+  "Retake":
+    "دوبارٕ تُلِو",
+  "Retake photo":
+    "فوٹو دوبارٕ تُلِو",
+  "Take photo":
+    "فوٹو تُلِو",
+  "Choose from gallery":
+    "گیلری منٛزٕ ژارِو",
+  "Submit for doctor review":
+    "ڈاکٹرٕ سٕنٛدِ جایزٕ خٲطرٕ سوزِو",
+  "Need help?":
+    "مدد چھےٚ ضرورت؟",
+  "Not added yet: {views}.":
+    "وۄنۍ تام شٲمِل نہٕ: {views}۔",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "توٚہۍ ہیٚکِو پھِرِ تہِ سوٗزِتھ؛ ضرورت پیٚیہِ تہٕ ڈاکٹر مَنٛگِ مزید فوٹو۔ اگر توٚہۍ کانٛہہ فوٹو تُلِتھ ہیٚکِو نہٕ، تیٚلہِ ژارِو “مدد چھےٚ ضرورت؟”۔",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "أسۍ کوٚر نوٹ زِ تۄہہِ چھےٚ مدد ضرورت۔ توٚہۍ ہیٚکِو {phone} پیٚٹھ {clinic} فون تہِ کٔرِتھ۔ وۄنۍ ہیٚکِو توٚہۍ یِم فوٹو تۄہہِ نِش چھےٚ، تِم سوٗزِتھ۔",
+  "Tell us what is difficult (optional)":
+    "وَنِیو اَسہِ کیاہ چھُ مُشکِل (اختیٲری)",
+  "e.g. I cannot photograph under my tongue":
+    "مثلاً: بہٕ ہیٚکہٕ نہٕ پنٕنہِ زیٚوِ تَل فوٹو تُلِتھ",
+  "Request help":
+    "مدد مَنٛگِو",
+  "Or call {clinic} at {phone}.":
+    "یا {phone} پیٚٹھ کٔرِو {clinic} فون۔",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "قدم 1: فوٹو گائیڈ وُچھِو ({seconds} سیکنڈ)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "یہِ گائیڈ چھُ ہاوان زِ پنٕنہِ فونہٕ سٕتۍ کِتھٕ پٲٹھۍ تُلِو پانٛژ فوٹو۔ پنٕنۍ زبان ژارِو تہٕ یہِ وُچھِو، یا اگر تۄہہِ گۄڈے پتہٕ چھُ، تیٚلہِ ترٛٲوِو یہِ۔",
+  "Guide watched":
+    "گائیڈ وُچھ",
+  "Guide finished. You can start taking photos.":
+    "گائیڈ گوٚو مکمل۔ وۄنۍ ہیٚکِو توٚہۍ فوٹو تُلُن شروع کٔرِتھ۔",
+  "{seconds} of {total} seconds watched":
+    "{total} منٛزٕ {seconds} سیکنڈ وُچھمٕتۍ",
+  "Read the guide as text":
+    "گائیڈ لیٚکھِتھ پٔرِو",
+  "Start taking photos":
+    "فوٹو تُلُن شروع کٔرِو",
+  "Skip video":
+    "ویڈیو ترٛٲوِو",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "یہِ گائیڈ چھُ صرف فوٹو تُلنُک طریقہٕ ہاوان۔ یہِ چھُ نہٕ رضامندی فارم۔",
+  "Virtual screening":
+    "ورچوئل اسکریننگ",
+  "Your mouth photos":
+    "تُہٕنز آسٕچ فوٹو",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "پرٛتھ حِصُک فوٹو تُلِو یا اپلوڈ کٔرِو۔ اکھ ڈاکٹر کرِ تُہٕنٛدین جوابن سٕتۍ یِمن ہُنٛد جایزٕ۔",
+  "Front view":
+    "برونٛہِم حِصہٕ",
+  "Face a window or bright light.":
+    "دارِ یا تیز گاشہِ کُن کٔرِو بُتھ۔",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "آس کھولِو کھۄلہٕ پٲٹھۍ تاکہ تُہٕنۍ دَنٛد، مسوڑٕ تہٕ زیٚو نَظرِ یِن۔",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "فون تھٲوِو آسہِ بِلکُل برونٛہہ کَنہِ سیٚود، لگ بگ اَکِس اَتھٕ کِس تلہِ ہیٚوٚ دوٗر۔",
+  "Left-side view":
+    "کھوٚوُر طرف",
+  "Open your mouth wide.":
+    "آس کھولِو کھۄلہٕ پٲٹھۍ۔",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "صاف اونٛگجِ یا چَمچہٕ سٕتۍ کھیٚنٛچِو پنُن کھوٚوُر گال نیٚبرٕ کُن۔",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "کیمرا کٔرِو تمہِ طرفٕچ گالہِ ہٕنز اَندرٕ کِنۍ، دَنٛدَن تہٕ مسوڑن کُن۔",
+  "Right-side view":
+    "دٔچھُن طرف",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "صاف اونٛگجِ یا چَمچہٕ سٕتۍ کھیٚنٛچِو پنُن دٔچھُن گال نیٚبرٕ کُن۔",
+  "Upper mouth view":
+    "آسٕچ ہیٚرِم حِصہٕ",
+  "Tilt your head back and open wide.":
+    "کَلہٕ کٔرِو پَتھ کُن تہٕ آس کھولِو کھۄلہٕ پٲٹھۍ۔",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "آسٕچ تالو (ہیٚرِم چھَت) تہٕ ہیٚرِم مسوڑٕ ہاونہٕ خٲطرٕ کٔرِو کیمرا ہیٚر کُن۔",
+  "A helper makes this easier.":
+    "کانٛہہ مدد گار آسہِ تہٕ چھُ یہِ آسان۔",
+  "Lower mouth view":
+    "آسٕچ بۄنِم حِصہٕ",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "آس کھولِو تہٕ زیٚوِ ہُنٛد اَگرٕ تُلِو تالوہس تام۔",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "زیٚوِ تَل، آسٕچ بۄنِم تَل تہٕ بۄنِم مسوڑٕ ہاونہٕ خٲطرٕ کٔرِو کیمرا بۄن کُن۔",
+  "Only as far as is comfortable.":
+    "صرف یوٚتام آرامہٕ سان ہیٚکِو۔",
+  "Any area that worries you":
+    "کانٛہہ تہِ حِصہٕ یُس تۄہہِ پریشان چھُ کران",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "اگر تُہٕنزِ آسہِ منٛز کُنہِ تہِ جاے زخم، داغ، گَنٛڑ یا دَگ چھُ، تیٚلہِ تُلِو تَمیُک نزدیٖکہٕ فوٹو۔",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "فوٹو تھٲوِو صاف: فوٹو تُلنہٕ برونٛہہ کٔرِو سکرینس پیٚٹھ تتھ حِصس ٹیپ۔",
+  "Waiting for photos":
+    "فوٹوہن ہُنٛد انتظار",
+  "Pending Review":
+    "جایزٕ باقی",
+  "In Review":
+    "جایزٕ جٲری",
+  "New photos requested":
+    "نٔو فوٹو مَنٛگنہٕ آمژٕ",
+  "Reviewed":
+    "جایزٕ گوٚو",
+  "Closed":
+    "بنٛد",
+  "Follow-up Required":
+    "فالو اپ ضروری",
+  "Unable to Assess":
+    "جانٛچ ہیٚچ نہٕ سپدِتھ",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "یہِ فوٹو چھےٚ واریاہ اَنِگٹ باسان۔ دارِ نِش گژھِو یا بَتی زالِو، پَتہٕ تُلِو دوبارٕ۔",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "یہِ فوٹو چھےٚ واریاہ چمکدار یا پھیکہٕ باسان۔ فلیش یا گاش مَہ کٔرِو سیٚود کیمرا کُن۔",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "یہِ فوٹو چھےٚ دُھنٛدلی باسان۔ فون تھٲوِو مضبوٗط، فوکس کرنہٕ خٲطرٕ کٔرِو سکرینس پیٚٹھ ٹیپ، پَتہٕ تُلِو دوبارٕ۔",
+  "Registered":
+    "رجسٹر گوٚو",
+  "Questionnaire Completed":
+    "سوالنامہٕ مکمل",
+  "Required Consents Recorded":
+    "ضروری رضامندی درج",
+  "Tutorial Skipped":
+    "گائیڈ ترٛووُن",
+  "Tutorial Completed":
+    "گائیڈ مکمل",
+  "Five Photos Captured":
+    "پانٛژ فوٹو تُلنہٕ آمژٕ",
+  "Photo Upload Completed":
+    "فوٹو اپلوڈ مکمل",
+  "Submitted for Doctor Review":
+    "ڈاکٹرٕ سٕنٛدِ جایزٕ خٲطرٕ سوزنہٕ آمُت",
+  "Doctor Review Started":
+    "ڈاکٹرٕ سُنٛد جایزٕ شروع",
+  "Doctor Review Completed":
+    "ڈاکٹرٕ سُنٛد جایزٕ مکمل",
+  "Follow-up Notification Sent":
+    "فالو اپ پیغام سوزنہٕ آمُت",
+  "Not yet":
+    "وۄنۍ نہٕ",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "کیمرُک اجازت آیہِ نہٕ دِنہٕ۔ براؤزرٕچ سیٹِنگ منٛز دِیِو کیمرُک اجازت، نتہٕ کٔرِو اگہِ پیٚٹھٕ موجود فوٹو اپلوڊ۔",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "یتھ ڈیوائسس پیٚٹھ چھُنہٕ کیمرا۔ تۅہۍ ہیٚکِو اگہِ پیٚٹھٕ موجود فوٹو اپلوڊ کٔرِتھ۔",
+  "Please choose an image file.":
+    "مہربٲنی کٔرِتھ ژارِو فوٹوُک فائل۔",
+  "That file is too large. Please choose a smaller photo.":
+    "یہِ فائل چھُ واریاہ بوٚڈ۔ مہربٲنی کٔرِتھ ژارِو لۄکٕٹ فوٹو۔",
+  "That photo could not be read. Please try another one.":
+    "یہِ فوٹو ہیوٚک نہٕ کھولِتھ۔ مہربٲنی کٔرِتھ ژارِو بیاکھ فوٹو۔",
+  "Upload failed. Please try again.":
+    "اپلوڊ گوٚو نہٕ۔ مہربٲنی کٔرِتھ دوبارٕ کوشش کٔرِو۔",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "رٕژ گاشہِ منٛز وُچھِو کیمرس کُن۔ کالہٕ عینک یا ہیلمٹ کڈِو۔",
+  "Uploading… {progress}%":
+    "اپلوڊ گژھان… {progress}%",
+  "Open camera":
+    "کیمرا کھولِو",
+  "Upload a photo":
+    "فوٹو اپلوڊ کٔرِو",
+  "Starting camera…":
+    "کیمرا چھُ شروع گژھان…",
+  "Cancel":
+    "منسوخ کٔرِو",
+  "Use this photo":
+    "یہِ فوٹو ورتٲوِو",
+  "Photo saved":
+    "فوٹو آو محفوظ کرنہٕ",
+  "Copy":
+    "کاپی کٔرِو",
+  "{what} copied to clipboard":
+    "{what} آو کاپی کرنہٕ",
+  "Could not copy automatically — select the text and copy it manually.":
+    "پانَس کاپی گوٚو نہٕ — لیکھت ژٲرِتھ کٔرِو پانہٕ کاپی۔",
+  "Copied":
+    "کاپی گوٚو",
+  "Participant ID":
+    "شرکت کار ID",
+  "Resume link":
+    "دوبارٕ شروع کرنُک لِنک",
+  "Register for virtual oral health screening":
+    "ٲسِچ ورچوئل اسکریننگ کرنہٕ خٲطرٕ رجسٹر کٔرِو",
+  "Register for free oral health screening":
+    "ٲسِچ مُفت جانٛچ کرنہٕ خٲطرٕ رجسٹر کٔرِو",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "رجسٹر کٔرِتھ تہٕ سوالنامہٕ کِس جواب دِنہٕ پتہٕ کرِ پروگرامٕچ ٹیٖم تۄہہِ سٕتۍ فون یا ویڈیو کالہِ پیٹھ رٲبطہٕ۔ مہربٲنی کٔرِتھ دِیو اکھ فون نمبر تاکہ اَسۍ ہیٚکو تۄہہِ سٕتۍ کتھ کٔرِتھ۔ اگر تۅہۍ تلہٕ کانٛہہ کیمپ ژٕنِو، تیٚلہٕ ژٕنِو پنُن سارِوٕے کھوتہٕ نزدیٖکی کیمپ، تاکہ اگر جانٛچ ضروری آسہِ تۅہۍ ہیٚکِو تَتِ گٔژھِتھ۔",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "تُہٕنزٕ فوٹو وُچھِتھ دِیہِ ڈاکٹر نتیجہٕ فون کالہِ پیٹھ، میسجہٕ سٕتۍ نہٕ۔ رجسٹر کرنہٕ پتہٕ یُس دوبارٕ شروع کرنُک لِنک ہاوٕنہٕ یِیہِ، سُہ تھٲوِو سنبٲلِتھ: اَتھ سٕتۍ ہیٚکِو تۅہۍ پنٕنِس فوٹوہن تام واپس یِتھ۔",
+  "About one minute to register and two minutes for the questionnaire.":
+    "رجسٹر کرنس لگان تقریباً اکھ منٹ تہٕ سوالنامس زٕ منٹ۔",
+  "Already registered? Use your resume link or":
+    "گۄڈے رجسٹر کوٚرمُت؟ پنُن دوبارٕ شروع کرنُک لِنک کھولِو یا",
+  "check your status":
+    "پنٕنۍ حالت وُچھِو",
 };
 export default d;

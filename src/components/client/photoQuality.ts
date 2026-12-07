@@ -2,13 +2,9 @@
 
 // Instant, on-device photo checks so the patient can retake before uploading. Same measures as
 // the server (mean brightness; variance of the Laplacian for focus). Advisory only.
-export type ClientFlag = "too_dark" | "too_bright" | "blurry";
+import type { ClientFlag } from "@/lib/shared/photo-flags";
+export { FLAG_MESSAGES, type ClientFlag } from "@/lib/shared/photo-flags";
 export const LIMITS = { darkBelow: 45, brightAbove: 235, blurryBelow: 6 };
-export const FLAG_MESSAGES: Record<ClientFlag, string> = {
-  too_dark: "This photo looks too dark. Move to a window or turn on a light, then retake it.",
-  too_bright: "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.",
-  blurry: "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.",
-};
 
 export async function checkPhoto(file: Blob): Promise<ClientFlag[]> {
   try {

@@ -16,8 +16,25 @@ type Ctx = {
 const LangContext = createContext<Ctx | null>(null);
 
 /** Participant pages only. Staff screens have no provider, so they always stay in English. */
-export function LangProvider({ approved, drafts, preview = false, children }: { approved: readonly LanguageCode[]; drafts: readonly LanguageCode[]; preview?: boolean; children: React.ReactNode }) {
-  const [lang, setLang] = useState<LanguageCode>("en");
+const STORE = "taoc.lang";
+
+/**
+ * remember: pages after registration (photos, status) start in the language chosen at registration
+ * on this device. The registration form starts in English and asks.
+ */
+export function LangProvider({ approved, drafts, preview = false, remember = false, children }: { approved: readonly LanguageCode[]; drafts: readonly LanguageCode[]; preview?: boolean; remember?: boolean; children: React.ReactNode }) {
+  const [lang, setLangState] = useState<LanguageCode>("en");
+  useEffect(() => {
+    if (!remember) return;
+    try {
+      const saved = localStorage.getItem(STORE);
+      if (saved && LANGUAGES.some((l) => l.code === saved)) setLangState(saved as LanguageCode);
+    } catch {}
+  }, [remember]);
+  const setLang = (l: LanguageCode) => {
+    setLangState(l);
+    try { localStorage.setItem(STORE, l); } catch {}
+  };
   const [loaded, setLoaded] = useState<{ lang: LanguageCode; dict: Dictionary | undefined }>({ lang: "en", dict: undefined });
   const shown = approved.includes(lang) || drafts.includes(lang);
   useEffect(() => {
@@ -27,7 +44,7 @@ export function LangProvider({ approved, drafts, preview = false, children }: { 
     return () => { live = false; };
   }, [lang, shown]);
   const dict = shown && loaded.lang === lang ? loaded.dict : undefined;
-  const value = useMemo(() => ({ lang, setLang, approved, drafts, preview, dict }), [lang, approved, drafts, preview, dict]);
+  const value = useMemo(() => ({ lang, setLang, approved, drafts, preview, dict }), [lang, approved, drafts, preview, dict]); // eslint-disable-line react-hooks/exhaustive-deps
   return <LangContext.Provider value={value}>{children}</LangContext.Provider>;
 }
 

@@ -323,5 +323,281 @@ const d: Dictionary = {
     "مسودو ترجمو — جائزي هيٺ. جيڪڏهن ڪا ڳالهه واضح نه هجي، ته انگريزي لکت لاڳو ٿيندي.",
   "English (official version):":
     "انگريزي (سرڪاري نسخو):",
+  "I agree to all the statements below":
+    "مان هيٺ ڏنل سڀني بيانن سان متفق آهيان",
+  "Please read them. You can untick any optional one.":
+    "مهرباني ڪري انهن کي پڙهو. توهان ڪنهن به اختياري نشان کي هٽائي سگهو ٿا.",
+  "Skip for now":
+    "هاڻي ڇڏيو",
+  "You skipped the questionnaire. You can finish it later from your status page, or camp staff will ask you the questions.":
+    "توهان سوالنامو ڇڏي ڏنو آهي. توهان ان کي پوءِ پنهنجي اسٽيٽس صفحي تان مڪمل ڪري سگهو ٿا، يا ڪيمپ جو عملو توهان کان اهي سوال پڇندو.",
+  "Registration complete":
+    "رجسٽريشن مڪمل ٿي وئي",
+  "Please use a JPEG, PNG or WebP photo. On iPhone, set Settings › Camera › Formats to “Most Compatible”.":
+    "مهرباني ڪري JPEG، PNG يا WebP فوٽو استعمال ڪريو. iPhone تي، Settings › Camera › Formats ۾ “Most Compatible” (سڀ کان وڌيڪ مطابقت وارو) چونڊيو.",
+  "This photo is larger than 15 MB. Take it again with the normal camera setting.":
+    "هي فوٽو 15 MB کان وڏو آهي. ڪئميرا جي عام سيٽنگ سان ٻيهر فوٽو ڪڍو.",
+  "Loading your photos":
+    "توهان جا فوٽو لوڊ ٿي رهيا آهن",
+  "Your session has ended. Open your resume link, or log in with your participant ID and mobile number to continue.":
+    "توهان جو سيشن ختم ٿي ويو آهي. جاري رکڻ لاءِ پنهنجي ٻيهر شروع ڪرڻ واري لنڪ کوليو، يا پنهنجي شرڪت ڪندڙ ID ۽ موبائل نمبر سان لاگ ان ڪريو.",
+  "We could not load your photos. Check your connection and try again.":
+    "اسان توهان جا فوٽو لوڊ نه ڪري سگهياسين. پنهنجو انٽرنيٽ ڪنيڪشن چيڪ ڪريو ۽ ٻيهر ڪوشش ڪريو.",
+  "Try again":
+    "ٻيهر ڪوشش ڪريو",
+  "Thank you. A doctor will review your photos.":
+    "مهرباني. هڪ ڊاڪٽر توهان جي فوٽن جو جائزو وٺندو.",
+  "Photo screening cannot rule out oral disease. If you have an ulcer, lump, red or white patch or bleeding that lasts more than two weeks, please see a doctor in person. Do not wait for our message.":
+    "فوٽو ذريعي جاچ سان اها پڪ نٿي ڪري سگهجي ته وات جي ڪا بيماري ناهي. جيڪڏهن توهان کي ٻن هفتن کان وڌيڪ عرصي کان ڦٽ، ڳنڍ، ڳاڙهو يا اڇو داغ يا رت وهڻ هجي، ته مهرباني ڪري پاڻ وڃي ڊاڪٽر کي ڏيکاريو. اسان جي پيغام جو انتظار نه ڪريو.",
+  "Photos you sent":
+    "توهان جا موڪليل فوٽو",
+  "Your photo: {view}":
+    "توهان جو فوٽو: {view}",
+  "Questions? Contact {clinic} at {phone}.":
+    "ڪو سوال آهي؟ {clinic} سان {phone} تي رابطو ڪريو.",
+  "Your progress":
+    "توهان جي پيش رفت",
+  "The doctor needs clearer photos.":
+    "ڊاڪٽر کي وڌيڪ صاف فوٽو گهرجن.",
+  "Retake the areas marked below, then submit again.":
+    "هيٺ نشان لڳل حصن جا فوٽو ٻيهر ڪڍو، پوءِ ٻيهر موڪليو.",
+  "Watch the photo guide again (English, తెలుగు, हिन्दी)":
+    "فوٽو گائيڊ ٻيهر ڏسو (English, తెలుగు, हिन्दी)",
+  "Before you start":
+    "شروع ڪرڻ کان اڳ",
+  "Use daylight from a window or a bright light. Avoid the flash if it makes the photo shiny.":
+    "دريءَ مان ايندڙ ڏينهن جي روشني يا تيز بتي استعمال ڪريو. جيڪڏهن فليش سان فوٽو چمڪي ٿو ته فليش استعمال نه ڪريو.",
+  "Rinse your mouth with water and remove dentures if you can.":
+    "پاڻيءَ سان ڪُرلي ڪريو ۽ جيڪڏهن ٿي سگهي ته نقلي ڏند ڪڍي ڇڏيو.",
+  "Hold the phone steady and tap the screen to focus before you take each photo.":
+    "فون کي مضبوطيءَ سان جهليو ۽ هر فوٽو ڪڍڻ کان اڳ فوڪس ڪرڻ لاءِ اسڪرين تي ٽيپ ڪريو.",
+  "Keep your whole face out of the photo where possible. Only the mouth is needed.":
+    "جيترو ٿي سگهي، سڄو منهن فوٽو ۾ نه اچڻ ڏيو. رڳو وات جي ضرورت آهي.",
+  "Who is taking the photos?":
+    "فوٽو ڪير ڪڍي رهيو آهي؟",
+  "I am (front camera)":
+    "مان پاڻ (اڳيون ڪئميرا)",
+  "Someone is helping me (back camera, clearer)":
+    "ڪو منهنجي مدد ڪري رهيو آهي (پويون ڪئميرا، وڌيڪ صاف)",
+  "{done} of {total}":
+    "{total} مان {done}",
+  "recommended photos added":
+    "تجويز ڪيل فوٽو شامل ڪيا ويا",
+  "you can submit whenever your photos look clear":
+    "جڏهن توهان جا فوٽو صاف لڳن، توهان ڪڏهن به موڪلي سگهو ٿا",
+  "add at least one photo to submit":
+    "موڪلڻ لاءِ گهٽ ۾ گهٽ هڪ فوٽو شامل ڪريو",
+  "Recommended":
+    "تجويز ڪيل",
+  "Added ✓":
+    "شامل ✓",
+  "The doctor asked for a clearer photo of this area. Please take it again.":
+    "ڊاڪٽر هن حصي جو وڌيڪ صاف فوٽو گهريو آهي. مهرباني ڪري ٻيهر ڪڍو.",
+  "Watch how (short video): {view}":
+    "ڪيئن ڪڍجي، ڏسو (ننڍي وڊيو): {view}",
+  "Remove":
+    "هٽايو",
+  "New photo, not yet saved: {view}":
+    "نئون فوٽو، اڃا محفوظ ناهي ٿيو: {view}",
+  "Looks clear. Check the area is visible, then save.":
+    "صاف لڳي ٿو. ڏسو ته اهو حصو نظر اچي ٿو، پوءِ محفوظ ڪريو.",
+  "Uploading {view}":
+    "{view} اپلوڊ ٿي رهيو آهي",
+  "Use anyway":
+    "تڏهن به استعمال ڪريو",
+  "Save photo":
+    "فوٽو محفوظ ڪريو",
+  "Retake":
+    "ٻيهر ڪڍو",
+  "Retake photo":
+    "فوٽو ٻيهر ڪڍو",
+  "Take photo":
+    "فوٽو ڪڍو",
+  "Choose from gallery":
+    "گيلريءَ مان چونڊيو",
+  "Submit for doctor review":
+    "ڊاڪٽر جي جائزي لاءِ موڪليو",
+  "Need help?":
+    "مدد گهرجي؟",
+  "Not added yet: {views}.":
+    "اڃا شامل ناهن: {views}.",
+  "You can still submit; the doctor will ask for more photos if needed. If you cannot take one, choose “Need help?”.":
+    "توهان اڃا به موڪلي سگهو ٿا؛ ضرورت پوڻ تي ڊاڪٽر وڌيڪ فوٽو گهرندو. جيڪڏهن توهان ڪو فوٽو نٿا ڪڍي سگهو، ته “مدد گهرجي؟” چونڊيو.",
+  "We have noted that you need help. You can also call {clinic} at {phone}. You may now submit the photos you have.":
+    "اسان نوٽ ڪيو آهي ته توهان کي مدد گهرجي. توهان {clinic} کي {phone} تي فون به ڪري سگهو ٿا. هاڻي توهان وٽ جيڪي فوٽو آهن، اهي موڪلي سگهو ٿا.",
+  "Tell us what is difficult (optional)":
+    "اسان کي ٻڌايو ته ڇا ڏکيو آهي (اختياري)",
+  "e.g. I cannot photograph under my tongue":
+    "مثال: مان پنهنجي ڄڀ هيٺان فوٽو نٿو ڪڍي سگهان",
+  "Request help":
+    "مدد گهرو",
+  "Or call {clinic} at {phone}.":
+    "يا {clinic} کي {phone} تي فون ڪريو.",
+  "Step 1: Watch the photo guide ({seconds} seconds)":
+    "قدم 1: فوٽو گائيڊ ڏسو ({seconds} سيڪنڊ)",
+  "The guide shows how to take the five photos with your own phone. Choose your language and watch it, or skip it if you already know how.":
+    "هي گائيڊ ڏيکاري ٿي ته پنهنجي فون سان پنج فوٽو ڪيئن ڪڍجن. پنهنجي ٻولي چونڊيو ۽ ان کي ڏسو، يا جيڪڏهن توهان کي اڳ ۾ ئي خبر آهي ته ان کي ڇڏي ڏيو.",
+  "Guide watched":
+    "گائيڊ ڏٺي وئي",
+  "Guide finished. You can start taking photos.":
+    "گائيڊ پوري ٿي وئي. هاڻي توهان فوٽو ڪڍڻ شروع ڪري سگهو ٿا.",
+  "{seconds} of {total} seconds watched":
+    "{total} مان {seconds} سيڪنڊ ڏٺا ويا",
+  "Read the guide as text":
+    "گائيڊ لکت ۾ پڙهو",
+  "Start taking photos":
+    "فوٽو ڪڍڻ شروع ڪريو",
+  "Skip video":
+    "وڊيو ڇڏيو",
+  "This guide only shows how to take the photos. It is not a consent form.":
+    "هي گائيڊ رڳو فوٽو ڪڍڻ جو طريقو ڏيکاري ٿي. هي رضامندي فارم ناهي.",
+  "Virtual screening":
+    "ورچوئل اسڪريننگ",
+  "Your mouth photos":
+    "توهان جي وات جا فوٽو",
+  "Take or upload a photo of each area. A doctor will review them with your answers.":
+    "هر حصي جو فوٽو ڪڍو يا اپلوڊ ڪريو. هڪ ڊاڪٽر توهان جي جوابن سان گڏ انهن جو جائزو وٺندو.",
+  "Front view":
+    "سامهون وارو حصو",
+  "Face a window or bright light.":
+    "دريءَ يا تيز روشنيءَ ڏانهن منهن ڪري ويهو.",
+  "Open your mouth wide so your teeth, gums and tongue show.":
+    "وات چڱيءَ طرح کوليو ته جيئن توهان جا ڏند، مسوڙا ۽ ڄڀ نظر اچن.",
+  "Hold the phone straight in front of your mouth, about a hand's length away.":
+    "فون کي پنهنجي وات جي بلڪل سامهون سڌو جهليو، لڳ ڀڳ هڪ هٿ جي تري جيترو پري.",
+  "Left-side view":
+    "کاٻو پاسو",
+  "Open your mouth wide.":
+    "وات چڱيءَ طرح کوليو.",
+  "Use a clean finger or spoon to pull your left cheek outwards.":
+    "صاف آڱر يا چمچي سان پنهنجي کاٻي ڳل کي ٻاهر ڏانهن ڇڪيو.",
+  "Point the camera at the inside of the cheek, teeth and gums on that side.":
+    "ڪئميرا کي ان پاسي جي ڳل جي اندرين حصي، ڏندن ۽ مسوڙن ڏانهن ڪريو.",
+  "Right-side view":
+    "ساڄو پاسو",
+  "Use a clean finger or spoon to pull your right cheek outwards.":
+    "صاف آڱر يا چمچي سان پنهنجي ساڄي ڳل کي ٻاهر ڏانهن ڇڪيو.",
+  "Upper mouth view":
+    "وات جو مٿيون حصو",
+  "Tilt your head back and open wide.":
+    "مٿو پوئتي جهڪايو ۽ وات چڱيءَ طرح کوليو.",
+  "Point the camera upwards to show the roof of your mouth and your upper gums.":
+    "وات جي ڇت (تارون) ۽ مٿيان مسوڙا ڏيکارڻ لاءِ ڪئميرا کي مٿي ڏانهن ڪريو.",
+  "A helper makes this easier.":
+    "ڪو مددگار هجي ته هي آسان ٿي ويندو آهي.",
+  "Lower mouth view":
+    "وات جو هيٺيون حصو",
+  "Open your mouth and lift the tip of your tongue to the roof of your mouth.":
+    "وات کوليو ۽ ڄڀ جي چوٽي کي مٿي وات جي ڇت تائين کڻو.",
+  "Point the camera downwards to show under your tongue, the floor of your mouth and your lower gums.":
+    "ڄڀ جي هيٺان، وات جو هيٺيون تَرو ۽ هيٺيان مسوڙا ڏيکارڻ لاءِ ڪئميرا کي هيٺ ڏانهن ڪريو.",
+  "Only as far as is comfortable.":
+    "رڳو اوترو، جيترو آرام سان ٿي سگهي.",
+  "Any area that worries you":
+    "ڪو به حصو جنهن جي توهان کي پريشاني آهي",
+  "If you have an ulcer, patch, lump or sore anywhere in your mouth, photograph it closely.":
+    "جيڪڏهن توهان جي وات ۾ ڪٿي به ڦٽ، داغ، ڳنڍ يا زخم آهي، ته ان جو ويجهو کان فوٽو ڪڍو.",
+  "Keep it in focus: tap the screen on the area before taking the photo.":
+    "فوٽو صاف رکو: فوٽو ڪڍڻ کان اڳ اسڪرين تي ان حصي تي ٽيپ ڪريو.",
+  "Waiting for photos":
+    "فوٽن جو انتظار",
+  "Pending Review":
+    "جائزو باقي",
+  "In Review":
+    "جائزو جاري",
+  "New photos requested":
+    "نوان فوٽو گهريا ويا",
+  "Reviewed":
+    "جائزو ٿي ويو",
+  "Closed":
+    "بند",
+  "Follow-up Required":
+    "فالو اپ ضروري",
+  "Unable to Assess":
+    "جاچ نه ٿي سگهي",
+  "This photo looks too dark. Move to a window or turn on a light, then retake it.":
+    "هي فوٽو تمام اونداهو لڳي ٿو. دريءَ وٽ وڃو يا بتي ٻاريو، پوءِ ٻيهر ڪڍو.",
+  "This photo looks too bright or washed out. Avoid pointing the flash or light straight at the camera.":
+    "هي فوٽو تمام چمڪندڙ يا ڦڪو لڳي ٿو. فليش يا روشني سڌو ڪئميرا ڏانهن نه ڪريو.",
+  "This photo looks blurry. Hold the phone steady, tap the screen to focus, then retake it.":
+    "هي فوٽو ڌنڌلو لڳي ٿو. فون مضبوطيءَ سان جهليو، فوڪس ڪرڻ لاءِ اسڪرين تي ٽيپ ڪريو، پوءِ ٻيهر ڪڍو.",
+  "Registered":
+    "رجسٽر ٿيو",
+  "Questionnaire Completed":
+    "سوالنامو مڪمل ٿيو",
+  "Required Consents Recorded":
+    "ضروري رضامنديون درج ٿيون",
+  "Tutorial Skipped":
+    "گائيڊ ڇڏي وئي",
+  "Tutorial Completed":
+    "گائيڊ مڪمل ٿي",
+  "Five Photos Captured":
+    "پنج فوٽو ڪڍيا ويا",
+  "Photo Upload Completed":
+    "فوٽو اپلوڊ مڪمل ٿيو",
+  "Submitted for Doctor Review":
+    "ڊاڪٽر جي جائزي لاءِ موڪليو ويو",
+  "Doctor Review Started":
+    "ڊاڪٽر جو جائزو شروع ٿيو",
+  "Doctor Review Completed":
+    "ڊاڪٽر جو جائزو مڪمل ٿيو",
+  "Follow-up Notification Sent":
+    "فالو اپ پيغام موڪليو ويو",
+  "Not yet":
+    "اڃا نه",
+  "Camera permission was denied. Allow camera access in the browser settings, or upload an existing image instead.":
+    "ڪئميرا جي اجازت نه ملي. برائوزر جي سيٽنگ ۾ ڪئميرا جي اجازت ڏيو، يا اڳ ۾ موجود فوٽو اپلوڊ ڪريو.",
+  "No camera is available on this device. You can upload an existing image instead.":
+    "هن ڊوائيس تي ڪئميرا ناهي. توهان اڳ ۾ موجود فوٽو اپلوڊ ڪري سگهو ٿا.",
+  "Please choose an image file.":
+    "مهرباني ڪري فوٽو واري فائل چونڊيو.",
+  "That file is too large. Please choose a smaller photo.":
+    "هيءَ فائل تمام وڏي آهي. مهرباني ڪري ننڍو فوٽو چونڊيو.",
+  "That photo could not be read. Please try another one.":
+    "هي فوٽو کلي نه سگهيو. مهرباني ڪري ٻيو فوٽو چونڊيو.",
+  "Upload failed. Please try again.":
+    "اپلوڊ نه ٿيو. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
+  "Face the camera in good light. Remove sunglasses or a helmet.":
+    "سٺي روشنيءَ ۾ ڪئميرا ڏانهن ڏسو. ڪارا چشما يا هيلمٽ لاهي ڇڏيو.",
+  "Uploading… {progress}%":
+    "اپلوڊ ٿي رهيو آهي… {progress}%",
+  "Open camera":
+    "ڪئميرا کوليو",
+  "Upload a photo":
+    "فوٽو اپلوڊ ڪريو",
+  "Starting camera…":
+    "ڪئميرا شروع ٿي رهيو آهي…",
+  "Cancel":
+    "رد ڪريو",
+  "Use this photo":
+    "هي فوٽو استعمال ڪريو",
+  "Photo saved":
+    "فوٽو محفوظ ٿي ويو",
+  "Copy":
+    "ڪاپي ڪريو",
+  "{what} copied to clipboard":
+    "{what} جي ڪاپي ٿي وئي",
+  "Could not copy automatically — select the text and copy it manually.":
+    "پاڻمرادو ڪاپي نه ٿي سگهي — لکت چونڊي پاڻ ڪاپي ڪريو.",
+  "Copied":
+    "ڪاپي ٿي وئي",
+  "Participant ID":
+    "شرڪت ڪندڙ ID",
+  "Resume link":
+    "ٻيهر شروع ڪرڻ واري لنڪ",
+  "Register for virtual oral health screening":
+    "وات جي صحت جي ورچوئل اسڪريننگ لاءِ رجسٽر ڪريو",
+  "Register for free oral health screening":
+    "وات جي صحت جي مفت جاچ لاءِ رجسٽر ڪريو",
+  "After you register and answer the questionnaire, the programme team will contact you by phone or video. Please give a phone number so we can reach you. If you choose a camp below, pick the one nearest to you in case an examination is needed.":
+    "رجسٽر ڪرڻ ۽ سوالنامي جا جواب ڏيڻ کان پوءِ، پروگرام جي ٽيم توهان سان فون يا وڊيو ڪال تي رابطو ڪندي. مهرباني ڪري فون نمبر ڏيو ته جيئن اسان توهان سان ڳالهائي سگهون. جيڪڏهن توهان هيٺ ڪو ڪيمپ چونڊيو ٿا، ته پنهنجي ويجهي ۾ ويجهو ڪيمپ چونڊيو، ته جيئن جاچ جي ضرورت پوڻ تي توهان اتي وڃي سگهو.",
+  "A doctor will give you the result of your photo review by phone call, not by message. Keep the resume link shown after you register: it is the way back to your photos.":
+    "توهان جا فوٽو ڏسي ڊاڪٽر نتيجو ميسيج ذريعي نه، پر فون ڪال تي ٻڌائيندو. رجسٽر ڪرڻ کان پوءِ ڏيکاريل ٻيهر شروع ڪرڻ واري لنڪ سنڀالي رکو: ان سان ئي توهان پنهنجن فوٽن ڏانهن واپس اچي سگهو ٿا.",
+  "About one minute to register and two minutes for the questionnaire.":
+    "رجسٽر ڪرڻ ۾ لڳ ڀڳ هڪ منٽ ۽ سوالنامي ۾ ٻه منٽ لڳن ٿا.",
+  "Already registered? Use your resume link or":
+    "اڳ ۾ ئي رجسٽر ٿيل آهيو؟ پنهنجي ٻيهر شروع ڪرڻ واري لنڪ کوليو يا",
+  "check your status":
+    "پنهنجي صورتحال ڏسو",
 };
 export default d;
