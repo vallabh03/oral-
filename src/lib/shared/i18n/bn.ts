@@ -323,5 +323,9 @@ const d: Dictionary = {
     "খসড়া অনুবাদ — পর্যালোচনা চলছে। কিছু অস্পষ্ট হলে ইংরেজি লেখাই প্রযোজ্য।",
   "English (official version):":
     "ইংরেজি (অফিশিয়াল সংস্করণ):",
+  "I agree to all the statements below":
+    "আমি নিচের সব বক্তব্যে সম্মত",
+  "Please read them. You can untick any optional one.":
+    "অনুগ্রহ করে এগুলো পড়ুন। যেকোনো ঐচ্ছিক টিক আপনি তুলে দিতে পারেন।",
 };
 export default d;

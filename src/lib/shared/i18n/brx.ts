@@ -323,5 +323,9 @@ const d: Dictionary = {
     "ड्राफ्ट राव सोलायनाय — नायफिन्नाय जागासिनो दं। जुदि मानबा बुजिनो जेंना जायोब्ला, इंराजि लिरनायखौ मानिगोन।",
   "English (official version):":
     "इंराजि (आफिसियाल भार्सन):",
+  "I agree to all the statements below":
+    "आं गाहायनि गासै बिथोनफोराव राजि जायो",
+  "Please read them. You can untick any optional one.":
+    "अननानै बेफोरखौ फरा। नों जायखिजायाबो ऐच्छिक टिकखौ होखारनो हागोन।",
 };
 export default d;

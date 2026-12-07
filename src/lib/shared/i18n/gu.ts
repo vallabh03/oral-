@@ -323,5 +323,9 @@ const d: Dictionary = {
     "ડ્રાફ્ટ અનુવાદ — સમીક્ષા હેઠળ. જો કંઈ સ્પષ્ટ ન હોય, તો અંગ્રેજી લખાણ માન્ય રહેશે.",
   "English (official version):":
     "અંગ્રેજી (સત્તાવાર આવૃત્તિ):",
+  "I agree to all the statements below":
+    "હું નીચેના બધા નિવેદનો સાથે સંમત છું",
+  "Please read them. You can untick any optional one.":
+    "કૃપા કરીને તે વાંચો. તમે કોઈપણ વૈકલ્પિક ટિક દૂર કરી શકો છો.",
 };
 export default d;

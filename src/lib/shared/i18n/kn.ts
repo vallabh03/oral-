@@ -323,5 +323,9 @@ const d: Dictionary = {
     "ಕರಡು ಅನುವಾದ — ಪರಿಶೀಲನೆಯಲ್ಲಿದೆ. ಏನಾದರೂ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲದಿದ್ದರೆ, ಇಂಗ್ಲಿಷ್ ಪಠ್ಯವೇ ಅನ್ವಯಿಸುತ್ತದೆ.",
   "English (official version):":
     "ಇಂಗ್ಲಿಷ್ (ಅಧಿಕೃತ ಆವೃತ್ತಿ):",
+  "I agree to all the statements below":
+    "ಕೆಳಗಿನ ಎಲ್ಲಾ ಹೇಳಿಕೆಗಳಿಗೆ ನಾನು ಒಪ್ಪುತ್ತೇನೆ",
+  "Please read them. You can untick any optional one.":
+    "ದಯವಿಟ್ಟು ಅವುಗಳನ್ನು ಓದಿ. ಐಚ್ಛಿಕವಾದ ಯಾವುದನ್ನಾದರೂ ನೀವು ತೆಗೆದುಹಾಕಬಹುದು.",
 };
 export default d;

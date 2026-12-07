@@ -323,5 +323,9 @@ const d: Dictionary = {
     "مسودو ترجمو — جائزي هيٺ. جيڪڏهن ڪا ڳالهه واضح نه هجي، ته انگريزي لکت لاڳو ٿيندي.",
   "English (official version):":
     "انگريزي (سرڪاري نسخو):",
+  "I agree to all the statements below":
+    "مان هيٺ ڏنل سڀني بيانن سان متفق آهيان",
+  "Please read them. You can untick any optional one.":
+    "مهرباني ڪري انهن کي پڙهو. توهان ڪنهن به اختياري نشان کي هٽائي سگهو ٿا.",
 };
 export default d;

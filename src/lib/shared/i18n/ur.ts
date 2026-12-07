@@ -323,5 +323,9 @@ const d: Dictionary = {
     "مسودہ ترجمہ — زیرِ جائزہ۔ اگر کچھ واضح نہ ہو تو انگریزی متن ہی معتبر ہے۔",
   "English (official version):":
     "انگریزی (سرکاری متن):",
+  "I agree to all the statements below":
+    "میں نیچے دیے گئے تمام بیانات سے متفق ہوں",
+  "Please read them. You can untick any optional one.":
+    "براہِ کرم انہیں پڑھیں۔ آپ کسی بھی اختیاری نشان کو ہٹا سکتے ہیں۔",
 };
 export default d;

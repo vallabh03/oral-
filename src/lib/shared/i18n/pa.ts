@@ -323,5 +323,9 @@ const d: Dictionary = {
     "ਡਰਾਫ਼ਟ ਅਨੁਵਾਦ — ਸਮੀਖਿਆ ਅਧੀਨ। ਜੇ ਕੁਝ ਸਪਸ਼ਟ ਨਹੀਂ ਹੈ, ਤਾਂ ਅੰਗਰੇਜ਼ੀ ਲਿਖਤ ਲਾਗੂ ਹੋਵੇਗੀ।",
   "English (official version):":
     "ਅੰਗਰੇਜ਼ੀ (ਅਧਿਕਾਰਤ ਸੰਸਕਰਣ):",
+  "I agree to all the statements below":
+    "ਮੈਂ ਹੇਠਾਂ ਦਿੱਤੇ ਸਾਰੇ ਕਥਨਾਂ ਨਾਲ ਸਹਿਮਤ ਹਾਂ",
+  "Please read them. You can untick any optional one.":
+    "ਕਿਰਪਾ ਕਰਕੇ ਇਹਨਾਂ ਨੂੰ ਪੜ੍ਹੋ। ਤੁਸੀਂ ਕੋਈ ਵੀ ਵਿਕਲਪਿਕ ਟਿੱਕ ਹਟਾ ਸਕਦੇ ਹੋ।",
 };
 export default d;

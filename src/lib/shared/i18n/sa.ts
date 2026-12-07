@@ -323,5 +323,9 @@ const d: Dictionary = {
     "प्रारूप-अनुवादः — समीक्षाधीनः। यदि किमपि अस्पष्टं, तर्हि आङ्ग्ल-पाठः मान्यः।",
   "English (official version):":
     "आङ्ग्लम् (आधिकारिकं संस्करणम्):",
+  "I agree to all the statements below":
+    "अहम् अधः दत्तेषु सर्वेषु कथनेषु सम्मतः अस्मि",
+  "Please read them. You can untick any optional one.":
+    "कृपया तानि पठन्तु। भवान् किमपि वैकल्पिकं चिह्नं निष्कासयितुं शक्नोति।",
 };
 export default d;

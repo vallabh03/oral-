@@ -323,5 +323,9 @@ const d: Dictionary = {
     "കരട് വിവർത്തനം — പരിശോധനയിലാണ്. എന്തെങ്കിലും വ്യക്തമല്ലെങ്കിൽ, ഇംഗ്ലീഷ് പാഠമാണ് ബാധകം.",
   "English (official version):":
     "ഇംഗ്ലീഷ് (ഔദ്യോഗിക പതിപ്പ്):",
+  "I agree to all the statements below":
+    "താഴെയുള്ള എല്ലാ പ്രസ്താവനകളോടും ഞാൻ യോജിക്കുന്നു",
+  "Please read them. You can untick any optional one.":
+    "ദയവായി അവ വായിക്കുക. ഓപ്ഷണൽ ആയ ഏതും നിങ്ങൾക്ക് ഒഴിവാക്കാം.",
 };
 export default d;

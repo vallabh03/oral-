@@ -323,5 +323,9 @@ const d: Dictionary = {
     "मसौदा अनुवाद — समीक्षा अधीन। जेकर किश साफ नेईं होऐ, तां अंग्रेज़ी पाठ लागू होग।",
   "English (official version):":
     "अंग्रेज़ी (आधिकारिक वर्जन):",
+  "I agree to all the statements below":
+    "मैं हेठ दित्ते गेदे सारे कथनें कन्नै सैहमत आं",
+  "Please read them. You can untick any optional one.":
+    "किरपा करियै इʼनें गी पढ़ो। तुस कोई बी ऐच्छिक टिक हटाई सकदे ओ।",
 };
 export default d;

@@ -323,5 +323,9 @@ const d: Dictionary = {
     "ᱰᱨᱟᱯᱷᱴ ᱛᱚᱨᱡᱚᱢᱟ — ᱧᱮᱞ ᱠᱟᱱᱟ᱾ ᱡᱩᱫᱤ ᱪᱮᱫ ᱦᱚ ᱯᱷᱟᱨᱪᱟ ᱵᱟᱝ ᱠᱷᱟᱱ, ᱤᱝᱞᱤᱥ ᱚᱞ ᱜᱮ ᱢᱟᱱᱟᱣᱚᱜᱼᱟ᱾",
   "English (official version):":
     "ᱤᱝᱞᱤᱥ (ᱢᱩᱞ ᱵᱷᱟᱨᱥᱚᱱ):",
+  "I agree to all the statements below":
+    "ᱞᱟᱛᱟᱨ ᱨᱮᱭᱟᱜ ᱥᱟᱱᱟᱢ ᱠᱟᱛᱷᱟ ᱥᱟᱶ ᱤᱧ ᱨᱟᱡᱤ ᱜᱮᱭᱟᱹᱧ",
+  "Please read them. You can untick any optional one.":
+    "ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱱᱚᱶᱟ ᱯᱟᱲᱦᱟᱣ ᱢᱮ᱾ ᱡᱟᱦᱟᱸ ᱜᱮ ᱟᱯᱱᱟᱨ ᱠᱩᱥᱤ ᱨᱮᱭᱟᱜ ᱴᱤᱠ ᱟᱢ ᱚᱪᱚᱜ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾",
 };
 export default d;

@@ -323,5 +323,9 @@ const d: Dictionary = {
     "খচৰা অনুবাদ — পৰ্যালোচনাধীন। কিবা অস্পষ্ট হ'লে, ইংৰাজী লিখনিটোৱেই প্ৰযোজ্য হ'ব।",
   "English (official version):":
     "ইংৰাজী (আনুষ্ঠানিক সংস্কৰণ):",
+  "I agree to all the statements below":
+    "মই তলৰ সকলো বক্তব্যত সন্মত",
+  "Please read them. You can untick any optional one.":
+    "অনুগ্ৰহ কৰি এইবোৰ পঢ়ক। যিকোনো ঐচ্ছিক টিক আপুনি আঁতৰাব পাৰে।",
 };
 export default d;

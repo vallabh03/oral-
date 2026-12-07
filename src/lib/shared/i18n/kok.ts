@@ -323,5 +323,9 @@ const d: Dictionary = {
     "मसुदो अणकार – आढावो चालू आसा. कितेंय स्पश्ट नासल्यार इंग्लीश मजकूर लागू जातलो.",
   "English (official version):":
     "इंग्लीश (अधिकृत आवृत्ती):",
+  "I agree to all the statements below":
+    "हांव सकयल्या सगळ्या विधानांक मान्यताय दिता",
+  "Please read them. You can untick any optional one.":
+    "उपकार करून तीं वाचात. खंयचीय ऐच्छीक खूण तुमी काडूंक शकतात.",
 };
 export default d;

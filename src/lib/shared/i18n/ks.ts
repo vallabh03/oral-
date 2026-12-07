@@ -323,5 +323,9 @@ const d: Dictionary = {
     "مسودٕ ترجمہٕ — جایزٕ تحت۔ اگر کانٛہہ کَتھ صاف نہٕ آسہِ، تیٚلہِ چھُ انگریٖزی متن لاگو۔",
   "English (official version):":
     "انگریٖزی (سرکٲری ورژن):",
+  "I agree to all the statements below":
+    "بہٕ چھُس بۄنہٕ دِتمتین سارنی بیانن سٕتۍ متفق",
+  "Please read them. You can untick any optional one.":
+    "مہربٲنی کٔرِتھ پرٛٮ۪ہِو یِم۔ توٚہۍ ہیٚکِو کانٛہہ تہِ اختیٲری نشان ہٹٲوِتھ۔",
 };
 export default d;

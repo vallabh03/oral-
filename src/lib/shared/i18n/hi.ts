@@ -323,5 +323,9 @@ const d: Dictionary = {
     "ड्राफ़्ट अनुवाद — समीक्षा जारी है। कुछ भी साफ़ न हो तो अंग्रेज़ी पाठ ही मान्य है।",
   "English (official version):":
     "अंग्रेज़ी (आधिकारिक पाठ):",
+  "I agree to all the statements below":
+    "मैं नीचे दिए गए सभी कथनों से सहमत हूँ",
+  "Please read them. You can untick any optional one.":
+    "कृपया इन्हें पढ़ें। आप कोई भी वैकल्पिक टिक हटा सकते हैं।",
 };
 export default d;

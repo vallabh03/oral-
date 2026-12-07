@@ -323,5 +323,9 @@ const d: Dictionary = {
     "मसुदा भाषांतर – तपासणी सुरू आहे. काही स्पष्ट नसल्यास इंग्रजी मजकूर लागू होईल.",
   "English (official version):":
     "इंग्रजी (अधिकृत आवृत्ती):",
+  "I agree to all the statements below":
+    "मी खालील सर्व विधानांना सहमत आहे",
+  "Please read them. You can untick any optional one.":
+    "कृपया ती वाचा. कोणतीही ऐच्छिक खूण तुम्ही काढू शकता.",
 };
 export default d;

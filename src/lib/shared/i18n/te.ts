@@ -323,5 +323,9 @@ const d: Dictionary = {
     "ముసాయిదా అనువాదం — సమీక్షలో ఉంది. ఏదైనా స్పష్టంగా లేకపోతే, ఇంగ్లీష్ పాఠమే వర్తిస్తుంది.",
   "English (official version):":
     "ఇంగ్లీష్ (అధికారిక పాఠం):",
+  "I agree to all the statements below":
+    "కింద ఉన్న అన్ని ప్రకటనలకు నేను అంగీకరిస్తున్నాను",
+  "Please read them. You can untick any optional one.":
+    "దయచేసి వాటిని చదవండి. ఐచ్ఛికమైన వాటిలో దేనినైనా తీసివేయవచ్చు.",
 };
 export default d;

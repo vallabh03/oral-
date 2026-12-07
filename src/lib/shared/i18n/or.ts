@@ -323,5 +323,9 @@ const d: Dictionary = {
     "ଡ୍ରାଫ୍ଟ ଅନୁବାଦ — ସମୀକ୍ଷା ଚାଲିଛି। କିଛି ସ୍ପଷ୍ଟ ନ ହେଲେ, ଇଂରାଜୀ ଲେଖା ପ୍ରଯୁଜ୍ୟ।",
   "English (official version):":
     "ଇଂରାଜୀ (ସରକାରୀ ସଂସ୍କରଣ):",
+  "I agree to all the statements below":
+    "ମୁଁ ତଳେ ଥିବା ସମସ୍ତ ବକ୍ତବ୍ୟରେ ସହମତ",
+  "Please read them. You can untick any optional one.":
+    "ଦୟାକରି ଏଗୁଡ଼ିକ ପଢ଼ନ୍ତୁ। ଆପଣ ଯେକୌଣସି ଇଚ୍ଛାଧୀନ ଟିକ୍ ହଟାଇପାରିବେ।",
 };
 export default d;

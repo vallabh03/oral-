@@ -323,5 +323,9 @@ const d: Dictionary = {
     "मस्यौदा अनुवाद – समीक्षा हुँदैछ। केही स्पष्ट नभए अङ्ग्रेजी पाठ लागू हुन्छ।",
   "English (official version):":
     "अङ्ग्रेजी (आधिकारिक संस्करण):",
+  "I agree to all the statements below":
+    "म तलका सबै कथनमा सहमत छु",
+  "Please read them. You can untick any optional one.":
+    "कृपया यी पढ्नुहोस्। तपाईं कुनै पनि ऐच्छिक चिन्ह हटाउन सक्नुहुन्छ।",
 };
 export default d;
